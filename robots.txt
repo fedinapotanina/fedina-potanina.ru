@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Поисковые и ИИ-роботы: явно разрешаем
+User-agent: Yandex
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://fedina-potanina.ru/sitemap.xml
