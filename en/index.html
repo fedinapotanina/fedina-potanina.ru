@@ -188,7 +188,23 @@ figure.photo{position:relative}
 .form input:focus,.form select:focus,.form textarea:focus{outline:2px solid #6B5BFF;outline-offset:1px;border-color:transparent}
 .form .row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .form .hp{position:absolute;left:-9999px}
-.form button{justify-self:start;border:0;cursor:pointer;font:500 17px var(--fb)}
+.form button.btn{justify-self:start;border:0;cursor:pointer;font:500 17px var(--fb)}
+.form .dd-native{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden}
+.dd{position:relative}
+.dd-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;cursor:pointer;font:400 17px var(--fb);color:var(--ink);padding:14px 16px;border:1px solid #D9D6D0;border-radius:12px;background:#fff;transition:border-color .15s}
+.dd-btn:hover{border-color:#B9B5AE}
+.dd-btn:focus-visible{outline:2px solid #6B5BFF;outline-offset:1px;border-color:transparent}
+.dd.open .dd-btn{border-color:var(--ink)}
+.dd-val{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dd-arrow{flex:none;width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.dd.open .dd-arrow{transform:rotate(180deg)}
+.dd-list{display:none;position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(17,17,17,.12);max-height:280px;overflow:auto}
+.dd.open .dd-list{display:block}
+.dd-list li{padding:11px 12px 11px 36px;border-radius:9px;cursor:pointer;font:400 16px var(--fb);color:var(--ink);position:relative}
+.dd-list li.on{background:var(--soft)}
+.dd-list li[aria-selected=true]{font-weight:500}
+.dd-list li[aria-selected=true]::before{content:"";position:absolute;left:14px;top:50%;width:10px;height:5px;border-left:1.8px solid var(--accent);border-bottom:1.8px solid var(--accent);transform:translateY(-70%) rotate(-45deg)}
+.form .dd-btn:disabled{opacity:.6;cursor:default}
 .form .note{font-size:14px;color:var(--muted);margin:0}
 .form .msg-ok,.form .msg-err{display:none;padding:18px 20px;border-radius:12px;margin:0}
 .form .msg-ok{background:#EEF8F0;color:#1E5B2E}.form .msg-err{background:#FBEDEA;color:#8A2E1C}
