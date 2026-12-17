@@ -90,17 +90,27 @@
     data['Язык страницы'] = lang;
     var btn = f.querySelector('button[type=submit]');
     btn.disabled = true;
+    var label = btn.textContent;
+    btn.textContent = { ru: 'Отправляем…', en: 'Sending…', es: 'Enviando…' }[lang];
+    // FormSubmit иногда отвечает по минуте: дольше 60 с не ждём, показываем запасные контакты
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 60000);
     fetch('https://formsubmit.co/ajax/fedina.sabe@gmail.com', {
       method: 'POST',
+      signal: ctrl ? ctrl.signal : undefined,
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(data)
     }).then(function (r) { return r.json(); }).then(function (j) {
+      clearTimeout(timer);
       if (String(j.success) !== 'true') throw new Error(j.message || 'fail');
+      btn.textContent = label;
       f.classList.add('sent');
       f.querySelectorAll('input,select,textarea,button').forEach(function (el) { el.disabled = true; });
       if (window.ym) ym(115141225, 'reachGoal', 'lead_form_' + lang);
     }).catch(function () {
+      clearTimeout(timer);
       f.classList.add('err');
+      btn.textContent = label;
       btn.disabled = false;
     });
   });
