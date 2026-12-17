@@ -191,6 +191,8 @@ figure.photo{position:relative}
 .form button.btn{justify-self:start;border:0;cursor:pointer;font:500 17px var(--fb)}
 .form .dd-native{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden}
 .dd{position:relative}
+.form .row2>label,.price .offer>*{min-width:0}
+.price .sum small{white-space:nowrap}
 .dd-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;cursor:pointer;font:400 17px var(--fb);color:var(--ink);padding:14px 16px;border:1px solid #D9D6D0;border-radius:12px;background:#fff;transition:border-color .15s}
 .dd-btn:hover{border-color:#B9B5AE}
 .dd-btn:focus-visible{outline:2px solid #6B5BFF;outline-offset:1px;border-color:transparent}
@@ -407,6 +409,14 @@ figure.photo{position:relative}
 </section>
 
 <section>
+  <div class="w narrow">
+    <h2>Outsourced marketing, <em>every month</em></h2>
+    <p>If you need marketing every month rather than a one-off project, we can take it on as a whole: strategy, ads, website, email and analytics. AI handles the routine, so there's no big team to pay for.</p>
+    <p><a href="/en/growth-marketing/">More about outsourced marketing</a></p>
+  </div>
+</section>
+
+<section>
   <div class="w">
     <p class="quote">We don't give advice at random. First we check that a solution <em>works for you</em>, and only then close the project.</p>
   </div>
@@ -474,7 +484,7 @@ figure.photo{position:relative}
     <form class="form" id="lead" data-lang="en" novalidate>
       <div class="row2">
         <label>Your name *<input name="Name" required autocomplete="name"></label>
-        <label>Email or Telegram (for our reply) *<input name="Contact" required autocomplete="email"></label>
+        <label>Email or Telegram (so we can reply) *<input name="Contact" required autocomplete="email"></label>
       </div>
       <label>Website or link to your business<input name="Website" type="text" inputmode="url" placeholder="optional"></label>
       <div class="row2">
@@ -482,8 +492,9 @@ figure.photo{position:relative}
           <select name="Interest">
             <option>Consultation, 1 hour (€180)</option>
             <option>Marketing audit</option>
+            <option>Outsourced marketing, every month</option>
             <option>AI in marketing</option>
-            <option>Economics and pricing</option>
+            <option>Unit economics and pricing</option>
             <option>Not sure yet</option>
           </select></label>
         <label>Monthly marketing spend
@@ -497,8 +508,8 @@ figure.photo{position:relative}
       <label>Tell us about your business and what you need *<textarea name="Task" required placeholder="What you do, what you've tried, what worries you"></textarea></label>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Send</button>
-      <p class="note">We'll reply using the contact you give us. We use the data from the form only to reply to you, see the <a href="/en/legal/#privacy">privacy policy</a>.</p>
-      <p class="msg-ok">Thank you! Your request has been sent, we'll get back to you soon.</p>
+      <p class="note">We'll reply using the contact you give us. We use the details from this form only to reply to you. See the <a href="/en/legal/#privacy">privacy policy</a>.</p>
+      <p class="msg-ok">Thank you! Your request has been sent and we'll get back to you soon.</p>
       <p class="msg-err">Something went wrong. Please write to us on <a href="https://t.me/fablethread">Telegram</a> or at <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
     </form>
     <p class="alt">Prefer to contact us directly? <a href="https://t.me/fablethread">Telegram</a> · <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></p>
@@ -506,7 +517,7 @@ figure.photo{position:relative}
 </section>
 </main>
 
-<footer><span class="upd" style="margin:0;width:100%">Updated December 17, 2026</span><div><a href="https://t.me/fablethread">Telegram</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a><a href="/en/about/">About Ana</a><a href="/en/legal/">Legal notice · Privacy · Cookies</a></div><span>© 2026 Fedina-Potanina · marketing audit for small and medium businesses</span><span style="width:100%;font-size:13px">This site uses Yandex Metrica cookies to count visits, but only with your consent.</span></footer>
+<footer><span class="upd" style="margin:0;width:100%">Updated December 17, 2026</span><div><a href="https://t.me/fablethread">Telegram</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a><a href="/en/growth-marketing/">Outsourced marketing</a><a href="/en/about/">About Ana</a><a href="/en/legal/">Legal notice · Privacy · Cookies</a></div><span>© 2026 Fedina-Potanina · marketing audit for small and medium businesses</span><span style="width:100%;font-size:13px">This site uses Yandex Metrica cookies to count visits, but only with your consent.</span></footer>
 
 <script>
 if (location.protocol === 'http:' && location.hostname === 'localhost') {
