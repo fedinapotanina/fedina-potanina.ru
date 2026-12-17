@@ -3,10 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/lang.js"></script>
 <title>Маркетинговый аудит для малого и среднего бизнеса · Федина-Потанина</title>
 <meta name="description" content="Маркетинговый аудит для малого и среднего бизнеса простыми словами: куда уходят деньги на рекламу и что приносит клиентов. Сдаем проект, когда он работает.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://fedina-potanina.ru/">
+<link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/">
+<link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/">
+<link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/">
+<link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Федина-Потанина">
 <meta property="og:title" content="Маркетинговый аудит для малого и среднего бизнеса">
@@ -116,6 +121,15 @@
     "itemListElement": [
      {
       "@type": "Offer",
+      "price": "15000",
+      "priceCurrency": "RUB",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Консультация по маркетингу, 1 час"
+      }
+     },
+     {
+      "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
        "name": "Маркетинговый аудит"
@@ -206,7 +220,7 @@
      "name": "Сколько стоит маркетинговый аудит?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Маркетинговый аудит стоит фиксированную сумму, без почасовой оплаты. Цену мы называем после анкеты, когда понятен объем работы."
+      "text": "Маркетинговый аудит стоит фиксированную сумму, без почасовой оплаты. Цену мы называем после анкеты, когда понятен объем работы. Начать можно с часовой консультации за 15 000 ₽."
      }
     },
     {
@@ -375,17 +389,42 @@ figure.photo{position:relative}
 .chat .note{position:relative;font:400 12px var(--fm);color:#8A8A99;margin-top:8px}
 .rev{opacity:0;transform:translateY(22px);transition:1s cubic-bezier(.2,.7,.1,1)}.rev.on{opacity:1;transform:none}
 @media(max-width:860px){.chip{font-size:11px;padding:7px 12px 7px 9px}.finds{left:4%;right:4%;top:auto;bottom:5%;max-width:none}.find:nth-child(n+3){display:none}.ai{grid-template-columns:1fr;gap:30px}}
+/* --- lang, price, form --- */
+.lang{position:absolute;top:22px;right:28px;display:flex;gap:4px;font:500 12px var(--fm);letter-spacing:.06em;z-index:2}
+.lang a,.lang span{padding:6px 10px;border-radius:999px;text-decoration:none;color:var(--muted)}
+.lang span{background:rgba(17,17,17,.08);color:var(--ink)}
+.lang a:hover{color:var(--ink)}
+.price .offer{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
+.price .card{border:1px solid var(--line);border-radius:18px;padding:34px 32px;background:#fff}
+.price .card.main{background:linear-gradient(160deg,#F4F1FF,#FFF4F8);border-color:rgba(107,91,255,.25)}
+.price .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#6B5BFF}
+.price .sum{font:400 clamp(44px,5vw,68px)/1 var(--fd);letter-spacing:-.04em;margin:14px 0 6px}
+.price .sum small{font:400 18px var(--fb);letter-spacing:0;color:var(--muted)}
+.price ul{margin:18px 0 26px;padding-left:20px;color:#333}.price li{margin-bottom:6px}
+.price .card p{color:#333;margin:0 0 14px}
+.form{max-width:720px;margin:0 auto;text-align:left;display:grid;gap:18px}
+.form label{display:grid;gap:6px;font-size:15px;color:var(--muted)}
+.form input,.form select,.form textarea{font:400 17px var(--fb);color:var(--ink);padding:14px 16px;border:1px solid #D9D6D0;border-radius:12px;background:#fff;width:100%}
+.form textarea{min-height:130px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid #6B5BFF;outline-offset:1px;border-color:transparent}
+.form .row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form .hp{position:absolute;left:-9999px}
+.form button{justify-self:start;border:0;cursor:pointer;font:500 17px var(--fb)}
+.form .note{font-size:14px;color:var(--muted);margin:0}
+.form .msg-ok,.form .msg-err{display:none;padding:18px 20px;border-radius:12px;margin:0}
+.form .msg-ok{background:#EEF8F0;color:#1E5B2E}.form .msg-err{background:#FBEDEA;color:#8A2E1C}
+.form.sent .msg-ok{display:block}.form.err .msg-err{display:block}
+.alt{margin-top:26px;color:var(--muted);font-size:16px}
+@media(max-width:860px){.price .offer,.form .row2{grid-template-columns:1fr}.lang{top:14px;right:12px}}
 </style>
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=115141225','ym');ym(115141225,'init',{clickmap:false,trackLinks:true,accurateTrackBounce:true,webvisor:false});</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/115141225" style="position:absolute;left:-9999px" alt=""></div></noscript>
-<!-- /Yandex.Metrika counter -->
+<script src="/consent.js" defer></script>
 </head>
 <body>
 
 <main>
 <div class="hero">
   <canvas id="aurora" aria-hidden="true"></canvas>
+  <nav class="lang" aria-label="Язык"><span>RU</span><a href="/en/" hreflang="en" lang="en">EN</a><a href="/es/" hreflang="es" lang="es">ES</a></nav>
   <div class="chip"><i></i>ИИ разбирает данные, выводы проверяем&nbsp;мы</div>
   <div class="kicker">Федина-Потанина · для малого и среднего бизнеса</div>
   <h1>Маркетинговый<br><span class="grad">аудит</span></h1>
@@ -594,6 +633,31 @@ figure.photo{position:relative}
   </div>
 </section>
 
+<section class="price" id="cena">
+  <div class="w">
+    <h2>Сколько стоит: <em>начните с консультации</em></h2>
+    <p class="lead">Не нужно сразу заказывать большой проект. За час разберем вашу ситуацию и поймем, нужен ли вам аудит и какой.</p>
+    <div class="offer">
+      <div class="card main">
+        <div class="tag">Консультация</div>
+        <div class="sum">15 000 ₽ <small>· 1 час</small></div>
+        <ul>
+          <li>онлайн-созвон с Анастасией</li>
+          <li>разбираем рекламу, сайт и цифры, которые вы покажете</li>
+          <li>отвечаем на ваши вопросы о маркетинге и ИИ</li>
+          <li>говорим, с чего начать и нужен ли аудит</li>
+        </ul>
+        <a class="btn" href="#anketa">Записаться на консультацию</a>
+      </div>
+      <div class="card">
+        <div class="tag">Маркетинговый аудит и внедрение</div>
+        <div class="sum" style="font-size:clamp(30px,3vw,40px)">Фиксированная цена</div>
+        <p>Цену аудита называем после анкеты и разговора, когда понятен объем работы. Платите за проект целиком, без почасовой оплаты.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="faq">
   <div class="w">
     <h2>Вопросы о маркетинговом аудите</h2>
@@ -601,7 +665,7 @@ figure.photo{position:relative}
     <details><summary>Нужно ли разбираться в маркетинге, чтобы заказать маркетинговый аудит?</summary><p>Разбираться в маркетинге, чтобы заказать маркетинговый аудит, не нужно. Мы объясняем выводы простыми словами, без терминов.</p></details>
     <details><summary>Какие доступы нужны для маркетингового аудита?</summary><p>Для маркетингового аудита нужны как минимум рекламные кабинеты и аналитика сайта. Чем глубже доступ (к заявкам, продажам, повторным покупкам и себестоимости), тем точнее выводы. Где можно, мы просим доступ только на просмотр.</p></details>
     <details><summary>Сколько длится маркетинговый аудит?</summary><p>Сколько длится маркетинговый аудит, зависит от размера бизнеса и числа каналов. Срок мы называем после анкеты и короткого разговора.</p></details>
-    <details><summary>Сколько стоит маркетинговый аудит?</summary><p>Маркетинговый аудит стоит фиксированную сумму, без почасовой оплаты. Цену мы называем после анкеты, когда понятен объем работы.</p></details>
+    <details><summary>Сколько стоит маркетинговый аудит?</summary><p>Маркетинговый аудит стоит фиксированную сумму, без почасовой оплаты. Цену мы называем после анкеты, когда понятен объем работы. Начать можно с часовой консультации за 15 000 ₽.</p></details>
     <details><summary>Что будет, если предложения после аудита не сработают?</summary><p>Если предложения после аудита не сработают на вашем бизнесе, мы их поменяем. Проект мы сдаем только тогда, когда видно, что решения работают.</p></details>
     <details><summary>Чем маркетинговый аудит отличается от работы агентства?</summary><p>Маркетинговый аудит отличается от обычной работы агентства тем, что мы не заинтересованы в росте вашего рекламного бюджета. Наша задача: найти, где деньги уходят впустую, и оставить работающие инструменты.</p></details>
     <details><summary>Можно ли заказать аудит отдела маркетинга?</summary><p>Заказать аудит отдела маркетинга можно: мы смотрим, как команда планирует работу, на что тратит бюджет и как отчитывается о результатах. Отдельно отмечаем задачи, которые выгоднее отдать ИИ.</p></details>
@@ -613,13 +677,43 @@ figure.photo{position:relative}
 <section class="final" id="anketa">
   <div class="w">
     <h2>Расскажите о своем бизнесе</h2>
-    <p class="lead" style="margin:0 auto 34px">Чем занимаетесь, сколько тратите на маркетинг и что уже пробовали. Мы ответим, сможем ли помочь.</p>
-    <a class="btn" href="https://t.me/fablethread">Написать в Telegram</a>
+    <p class="lead" style="margin:0 auto 34px">Чем занимаетесь, сколько тратите на маркетинг и что уже пробовали. Мы ответим, сможем ли помочь, и предложим время для консультации.</p>
+    <form class="form" id="lead" data-lang="ru" novalidate>
+      <div class="row2">
+        <label>Как вас зовут *<input name="Имя" required autocomplete="name"></label>
+        <label>Email или Telegram для ответа *<input name="Контакт" required autocomplete="email"></label>
+      </div>
+      <label>Сайт или ссылка на бизнес<input name="Сайт" type="text" inputmode="url" placeholder="необязательно"></label>
+      <div class="row2">
+        <label>Что вас интересует
+          <select name="Интерес">
+            <option>Консультация, 1 час (15 000 ₽)</option>
+            <option>Маркетинговый аудит</option>
+            <option>Внедрение ИИ в маркетинг</option>
+            <option>Экономика и цены</option>
+            <option>Пока не знаю</option>
+          </select></label>
+        <label>Сколько в месяц тратите на маркетинг
+          <select name="Бюджет">
+            <option>Не знаю</option>
+            <option>До 100 000 ₽</option>
+            <option>100 000 – 500 000 ₽</option>
+            <option>Больше 500 000 ₽</option>
+          </select></label>
+      </div>
+      <label>Расскажите о бизнесе и задаче *<textarea name="Задача" required placeholder="Чем занимаетесь, что уже пробовали, что беспокоит"></textarea></label>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить</button>
+      <p class="note">Ответим туда, куда вы укажете. Данные из формы используем только для ответа вам.</p>
+      <p class="msg-ok">Спасибо! Заявка ушла, скоро ответим.</p>
+      <p class="msg-err">Не получилось отправить. Напишите, пожалуйста, в <a href="https://t.me/fablethread">Telegram</a> или на <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
+    </form>
+    <p class="alt">Удобнее сразу написать? <a href="https://t.me/fablethread">Telegram</a> · <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></p>
   </div>
 </section>
 </main>
 
-<footer><span class="upd" style="margin:0;width:100%">Обновлено 16 декабря 2026</span><div><a href="https://t.me/fablethread">Telegram</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></div><span>© 2026 Федина-Потанина · маркетинговый аудит для малого и среднего бизнеса</span><span style="width:100%;font-size:13px">Чтобы считать заходы, сайт использует Яндекс Метрику и ее cookie.</span></footer>
+<footer><span class="upd" style="margin:0;width:100%">Обновлено 16 декабря 2026</span><div><a href="https://t.me/fablethread">Telegram</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></div><span>© 2026 Федина-Потанина · маркетинговый аудит для малого и среднего бизнеса</span><span style="width:100%;font-size:13px">Чтобы считать заходы, сайт использует Яндекс Метрику и ее cookie, но только с вашего согласия.</span></footer>
 
 <script>
 if (location.protocol === 'http:' && location.hostname === 'localhost') {
@@ -643,5 +737,6 @@ requestAnimationFrame(f)}requestAnimationFrame(f)})();
 const el=document.getElementById('typed'),chat=document.getElementById('chat');let done=false;
 const io=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!done){done=true;chat.classList.add('on');let i=0;const s=setInterval(()=>{el.textContent=txt.slice(0,++i);if(i>=txt.length)clearInterval(s)},22)}},{threshold:.4});io.observe(chat)})();
 </script>
+<script src="/form.js" defer></script>
 </body>
 </html>
