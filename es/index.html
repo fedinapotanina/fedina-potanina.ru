@@ -326,7 +326,11 @@ figure.photo{position:relative}
 .dd-btn:hover{border-color:#B9B5AE}
 .dd-btn:focus-visible{outline:2px solid #6B5BFF;outline-offset:1px;border-color:transparent}
 .dd.open .dd-btn{border-color:var(--ink)}
-.dd-val{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dd,.dd-btn,.dd-val{min-width:0}
+.dd-val{overflow-wrap:anywhere}
+.steps>div{min-width:0}
+@media(min-width:861px){.form .row2:has(.dd){grid-template-columns:3fr 2fr}}
+@media(max-width:400px){.steps{grid-template-columns:1fr}}
 .dd-arrow{flex:none;width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
 .dd.open .dd-arrow{transform:rotate(180deg)}
 .dd-list{display:none;position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(17,17,17,.12);max-height:280px;overflow:auto}
