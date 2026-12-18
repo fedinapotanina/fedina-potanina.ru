@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Набросок главной Legacy Online School от Ana</title>
+<style>
+:root{
+  --ink:#1c2533; --muted:#5b6575; --line:#e6e8ec; --bg:#ffffff; --soft:#f7f8fa;
+  /* цвета логотипа, приглушенные */
+  --orange:#e8923a; --coral:#dd5a6b; --blue:#3a7cc9; --sky:#68b9da;
+  --orange-t:#fdf3e8; --coral-t:#fbecee; --blue-t:#ebf2fb; --sky-t:#eaf6fb;
+  --r:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;border:1.5px solid transparent;transition:.15s}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:#2c3a50}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-ghost:hover{border-color:var(--ink)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
+/* заметки для себя */
+.note{display:block;margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--orange);background:#fffaf3;font:13px/1.45 -apple-system,sans-serif;color:#6b4a1f;border-radius:0 8px 8px 0;max-width:640px}
+body.hide-notes .note{display:none}
+.sketch-bar{background:#1c2533;color:#fff;font:13.5px/1.4 -apple-system,sans-serif;text-align:center;padding:9px 16px}
+.intro{max-width:1200px;margin:28px auto 0;padding:0 32px}
+.intro .box{border:1px solid var(--line);border-radius:18px;padding:26px 30px;background:#fffaf3}
+.intro h2{font-size:24px;margin:0 0 8px}
+.intro p{margin:0 0 12px;color:#4a4f58;font-size:15.5px;max-width:860px}
+.intro ol{margin:0;padding-left:20px;font-size:15px;color:#3a3f48}
+.intro li{margin:0 0 6px}
+.notes-toggle{position:fixed;right:18px;bottom:18px;z-index:50;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font:600 13px -apple-system,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+
+/* шапка */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:28px;height:72px}
+.logo img{height:40px;display:block}
+nav.main{display:flex;gap:4px;flex:1}
+.ni{position:relative}
+.ni>button{background:none;border:0;font:500 15px -apple-system,sans-serif;color:var(--ink);padding:10px 12px;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.ni>button:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.5}
+.ni:hover>button,.ni.open>button{background:var(--soft)}
+.mega{position:absolute;top:calc(100% + 10px);left:-12px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 48px rgba(28,37,51,.12);padding:24px;display:none;gap:28px}
+.ni:hover .mega,.ni.open .mega{display:flex}
+.ni:hover .mega:before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.col{min-width:200px}
+.col h6{margin:0 0 10px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:8px}
+.col h6 i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.col a{display:block;padding:7px 10px;margin:0 -10px;border-radius:8px;font-size:14.5px}
+.col a small{display:block;color:var(--muted);font-size:12.5px;line-height:1.35}
+.col a:hover{background:var(--soft)}
+.mega .promo{width:230px;border-radius:12px;padding:18px;background:var(--sky-t);display:flex;flex-direction:column;justify-content:space-between}
+.mega .promo b{font-size:15px}
+.mega .promo p{margin:6px 0 12px;font-size:13px;color:var(--muted)}
+.mega .promo a{font-weight:600;font-size:14px;color:var(--blue)}
+.hcta{display:flex;gap:10px;align-items:center}
+.hcta .link{font-weight:600;font-size:14.5px;padding:10px 12px}
+
+/* герой */
+.hero{padding:56px 0 40px}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+h1{font-size:50px;line-height:1.08;letter-spacing:-.02em;margin:10px 0 18px}
+.lead{font-size:19px;color:var(--muted);max-width:540px;margin:0 0 26px}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 24px;max-width:560px}
+.pc{border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;position:relative;overflow:hidden}
+.pc:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px}
+.pc.self:before{background:var(--sky)}
+.pc.live:before{background:var(--orange)}
+.pc .t{font-size:13.5px;color:var(--muted)}
+.pc .p{font-size:26px;font-weight:700;margin:2px 0}
+.pc .p span{font-size:14px;font-weight:500;color:var(--muted)}
+.pc .s{font-size:12.5px;color:var(--muted)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.ctas .hint{font-size:13.5px;color:var(--muted);width:100%;margin-top:6px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.trust b{display:block;color:var(--ink);font-size:14px}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:200px 200px;gap:12px}
+.collage figure{margin:0;border-radius:18px;overflow:hidden;position:relative}
+.collage img{width:100%;height:100%;object-fit:cover;display:block}
+.collage figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:600}
+.collage .tall{grid-row:span 2}
+
+/* секции */
+section{padding:64px 0}
+section.alt{background:var(--soft)}
+h2{font-size:34px;letter-spacing:-.015em;line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:620px;margin:0 0 32px;font-size:17px}
+.formats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.card .dot{width:36px;height:36px;border-radius:10px;margin-bottom:14px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.card .price{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px}
+.card .price b{font-size:18px}
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.g img{width:100%;height:170px;object-fit:cover;display:block}
+.g div{padding:16px 18px 18px}
+.g h3{margin:0 0 4px;font-size:17px}
+.g p{margin:0 0 10px;color:var(--muted);font-size:14px}
+.g a{font-weight:600;font-size:14px;color:var(--blue)}
+.g .bar{height:4px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
+.step:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:18px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.offer{margin-top:22px;border-radius:18px;padding:20px 24px;background:var(--orange-t);display:flex;justify-content:space-between;align-items:center;gap:20px}
+.offer p{margin:0;font-size:15px}
+.acc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.acc .card h3{font-size:16px}
+.acc .card p{font-size:14px;margin:0}
+.reviews{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.reviews img{width:100%;border-radius:18px;display:block}
+.final{background:var(--ink);color:#fff;border-radius:24px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:32px}
+.final h2{color:#fff;margin:0 0 6px}
+.final p{margin:0;color:#c3cad6}
+.final .btn-primary{background:#fff;color:var(--ink)}
+footer{padding:40px 0;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);margin-top:64px}
+</style>
+</head>
+<body>
+<div class="sketch-bar">Набросок от Ana (Анастасии Фединой), не официальный сайт Legacy Online School. Фото, логотип, цены и аккредитации взяты с legacyonlineschool.com.</div>
+<div class="intro"><div class="box">
+  <h2>Набросок главной legacyonlineschool.com</h2>
+  <p>Это не готовый дизайн, а быстрый эскиз на один вечер, чтобы показать направление. Тексты на английском черновые, их надо вычитать, а цифры сверить с вашими. Ниже на странице оранжевые заметки по-русски: что сейчас на сайте и что я поменяла. Их можно скрыть кнопкой справа внизу.</p>
+  <p><b>Что меняю и почему:</b></p>
+  <ol>
+    <li><b>Цена честно и сразу.</b> Сейчас «from just $149/Month» стоит рядом с «Live teaching», а $149 это самостоятельный формат при оплате за год. Здесь две цены рядом: самостоятельно и с живыми уроками. Родитель узнает цену до звонка, и лиды доходят до оплаты лучше.</li>
+    <li><b>Одно предложение вместо пяти.</b> Сейчас рядом «Save 20%», «This Week Only», «3 Live Classes» и «a full day». Оставила три бесплатных урока, а условие скидки написала прямо: 20% на вступительный взнос, с датой. Для школы доверие важнее срочности.</li>
+    <li><b>Разные дети и родитель на первом экране.</b> Сейчас главный образ школы один подросток. Здесь разные возрасты и родитель рядом, потому что решение принимает родитель.</li>
+    <li><b>Спокойные цвета логотипа.</b> Оранжевый, коралловый, синий и голубой остались, но как акценты. Сейчас ими залиты поля формы, плашки и карточки, и страница выглядит как распродажа.</li>
+    <li><b>Меню, в котором можно найти нужное.</b> Вместо списка из 20 строк колонки с заголовками: о школе, почему нам доверять, как все устроено.</li>
+    <li><b>Форматы и Dual Diploma на главной.</b> Родитель сравнивает форматы (группа, один на один, самостоятельно), а Dual Diploma главный продукт для семей за пределами США.</li>
+    <li><b>Отзывы вместо «As seen on».</b> Ваша статья с разбором отзывов, включая критику, убеждает сильнее логотипов СМИ.</li>
+  </ol>
+</div></div>
+<button class="notes-toggle" onclick="document.body.classList.toggle('hide-notes')">Заметки вкл/выкл</button>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#"><img src="img/site-logo.png" alt="Legacy Online School"></a>
+    <nav class="main">
+      <div class="ni"><button>About</button>
+        <div class="mega">
+          <div class="col"><h6><i style="background:var(--blue)"></i>Our school</h6>
+            <a href="#">School profile<small>Who we are, in one page</small></a>
+            <a href="#">Our teachers</a><a href="#">Leadership & founder</a><a href="#">Mission and values</a></div>
+          <div class="col"><h6><i style="background:var(--orange)"></i>Why trust us</h6>
+            <a href="#">Accreditation<small>WASC, College Board, NCAA</small></a>
+            <a href="#">Reviews<small>Including the critical ones</small></a>
+            <a href="#">Partnerships</a><a href="#">Anti-bullying policy</a></div>
+          <div class="col"><h6><i style="background:var(--sky)"></i>How it works</h6>
+            <a href="#">A day at Legacy</a><a href="#">International students</a><a href="#">Technology requirements</a><a href="#">FAQ</a></div>
+        </div></div>
+      <div class="ni"><button>Programs</button>
+        <div class="mega">
+          <div class="col"><h6><i style="background:var(--sky)"></i>By grade</h6>
+            <a href="#">Kindergarten</a><a href="#">Elementary school<small>Grades 1-5</small></a><a href="#">Middle school<small>Grades 6-8</small></a><a href="#">High school<small>Grades 9-12</small></a></div>
+          <div class="col"><h6><i style="background:var(--orange)"></i>Ways to study</h6>
+            <a href="#">Live group classes</a><a href="#">One-on-one</a><a href="#">Self-paced</a><a href="#">Part-time and à la carte</a></div>
+          <div class="col"><h6><i style="background:var(--coral)"></i>Extra</h6>
+            <a href="#">AP and Honors</a><a href="#">STEM</a><a href="#">Gifted and talented</a><a href="#">IEP and special education</a><a href="#">Summer school</a></div>
+        </div></div>
+      <div class="ni"><button>Admissions</button>
+        <div class="mega">
+          <div class="col"><h6><i style="background:var(--blue)"></i>Enroll</h6>
+            <a href="#">How to enroll<small>3 steps</small></a><a href="#">Tuition and fees</a><a href="#">Open houses</a><a href="#">Dual Diploma<small>Stay in your school, add a US diploma</small></a></div>
+          <div class="col"><h6><i style="background:var(--orange)"></i>Pay less</h6>
+            <a href="#">Scholarships by state<small>ESA, Step Up and 10 more</small></a><a href="#">Sibling, military and educator discounts</a></div>
+          <div class="promo"><div><b>Try 3 live classes free</b><p>Join real lessons with a teacher before you decide.</p></div><a href="#">Book a free class →</a></div>
+        </div></div>
+      <div class="ni"><button>College</button>
+        <div class="mega">
+          <div class="col"><h6><i style="background:var(--blue)"></i>Get ready</h6>
+            <a href="#">College guidance</a><a href="#">SAT and ACT prep</a><a href="#">Dual enrollment</a><a href="#">NCAA eligibility</a></div>
+          <div class="col"><h6><i style="background:var(--coral)"></i>Apply</h6>
+            <a href="#">Choosing universities</a><a href="#">Essays and personal statements</a><a href="#">Interview prep</a><a href="#">Financial aid</a></div>
+        </div></div>
+      <div class="ni"><button>Community</button>
+        <div class="mega">
+          <div class="col"><h6><i style="background:var(--sky)"></i>Student life</h6>
+            <a href="#">Clubs and activities</a><a href="#">Virtual field trips</a><a href="#">Graduation</a><a href="#">Student stories</a></div>
+          <div class="col"><h6><i style="background:var(--orange)"></i>For families</h6>
+            <a href="#">Referral program</a><a href="#">Contact us</a><a href="#">Technical support</a><a href="#">Request a transcript</a></div>
+        </div></div>
+    </nav>
+    <div class="hcta"><a class="link" href="#">Enroll</a><a class="btn btn-primary" href="#">Try 3 classes free</a></div>
+  </div>
+</header>
+<div class="wrap"><span class="note">Шапка: 5 пунктов вместо 6 («Contact Us» ушел в Community); вместо списка из 20 строк меню разбиты на 2-3 колонки с заголовками. Цвета логотипа остались, но только точками у заголовков колонок. Справа одна главная кнопка (пробные уроки), «Enroll» текстом, без «20% OFF».</span></div>
+
+<section class="hero">
+  <div class="wrap hgrid">
+    <div>
+      <div class="eyebrow">Accredited online school · Grades K-12</div>
+      <h1>A US school your child can join from anywhere</h1>
+      <p class="lead">Live classes with certified teachers or self-paced learning. Graduates receive a US diploma and transcripts they can use to apply to college.</p>
+      <div class="prices">
+        <div class="pc self"><div class="t">Self-paced</div><div class="p">$149<span> / month</span></div><div class="s">billed yearly · $165 month-to-month</div></div>
+        <div class="pc live"><div class="t">Live group classes</div><div class="p">$399<span> / month</span></div><div class="s">with a teacher, in real time</div></div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#">Try 3 live classes free</a>
+        <a class="btn btn-ghost" href="#">See all tuition options</a>
+        <div class="hint">An advisor calls after the third class to answer questions.</div>
+      </div>
+      <div class="trust">
+        <div><b>WASC</b>accredited</div>
+        <div><b>College Board</b>AP courses</div>
+        <div><b>NCAA</b>47 approved courses</div>
+        <div><b>BBB</b>accredited business</div>
+      </div>
+    </div>
+    <div class="collage">
+      <figure class="tall"><img src="img/aboutphoto.jpg" alt=""><figcaption>Parents stay in the loop</figcaption></figure>
+      <figure><img src="img/elementary-school.jpg" alt=""><figcaption>Elementary</figcaption></figure>
+      <figure><img src="img/stem.jpg" alt=""><figcaption>High school STEM</figcaption></figure>
+    </div>
+  </div>
+  <div class="wrap"><span class="note">Первый экран: обе цены рядом и честно (за год / помесячно / с живыми уроками). Одно предложение, 3 бесплатных урока, без «This Week Only» и без 20% на кнопках. Вместо одного мальчика коллаж: разные возрасты и родитель рядом, потому что решение принимает родитель. Цвет только в тонких полосках у цен.</span></div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Three ways to study</div>
+    <h2>Pick the format, not just the price</h2>
+    <p class="sub">Every format leads to the same accredited diploma.</p>
+    <div class="formats">
+      <div class="card"><div class="dot" style="background:var(--orange-t)"></div><h3>Live group classes</h3><p>Real-time lessons with a teacher and classmates.</p><ul><li>Fixed schedule</li><li>Group discussions and projects</li><li>Clubs and activities</li></ul><div class="price">from <b>$399</b> / month</div></div>
+      <div class="card"><div class="dot" style="background:var(--coral-t)"></div><h3>One-on-one</h3><p>A personal teacher and a schedule built around your child.</p><ul><li>Flexible time</li><li>Pace set by the student</li></ul><div class="price">See tuition page</div></div>
+      <div class="card"><div class="dot" style="background:var(--sky-t)"></div><h3>Self-paced</h3><p>Study on your own schedule, with a personal learning support specialist.</p><ul><li>Study any time</li><li>Lowest price</li></ul><div class="price">from <b>$149</b> / month, billed yearly</div></div>
+    </div>
+    <span class="note">Сейчас форматы спрятаны в абзаце «Flexible Learning Programs». Родитель сравнивает именно форматы, поэтому они отдельным блоком, с ценой внизу каждой карточки. Цену индивидуальных уроков я не знаю, поэтому ссылка на страницу цен.</span>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Grades</div>
+    <h2>From kindergarten to a US diploma</h2>
+    <p class="sub">Each stage has its own curriculum, teachers and support.</p>
+    <div class="grades">
+      <div class="g"><img src="img/elementary-school.jpg" alt=""><div class="bar" style="background:var(--sky)"></div><div><h3>Elementary</h3><p>K to grade 5</p><a href="#">Curriculum →</a></div></div>
+      <div class="g"><img src="img/middle-schol.jpg" alt=""><div class="bar" style="background:var(--blue)"></div><div><h3>Middle school</h3><p>Grades 6 to 8</p><a href="#">Curriculum →</a></div></div>
+      <div class="g"><img src="img/high-school.jpg" alt=""><div class="bar" style="background:var(--orange)"></div><div><h3>High school</h3><p>Grades 9 to 12, AP and Honors</p><a href="#">Curriculum →</a></div></div>
+      <div class="g"><img src="img/dual-diploma-teen.jpg" alt="" style="object-position:center 30%"><div class="bar" style="background:var(--coral)"></div><div><h3>Dual Diploma</h3><p>Stay in your school, add a US diploma</p><a href="#">How it works →</a></div></div>
+    </div>
+    <span class="note">Было: три заливки во всю карточку (голубая, синяя, оранжевая) и по три кнопки в каждой. Стало: фото, тонкая полоса цвета и одна ссылка. Dual Diploma вынесен на главную, это главный продукт для семей за пределами США.</span>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">How to start</div>
+    <h2>Enrollment in three steps</h2>
+    <div class="steps">
+      <div class="step"><h3>Try 3 live classes</h3><p>Your child joins real lessons with a teacher. Free.</p></div>
+      <div class="step"><h3>Talk to an advisor</h3><p>We go through grade placement, format, schedule and time zone.</p></div>
+      <div class="step"><h3>Enroll and start</h3><p>Submit documents online and start.</p></div>
+    </div>
+    <div class="offer"><p><b>Enrolling online?</b> You get 20% off the enrollment fee. Tuition is not discounted. Offer valid until [date].</p><a class="btn btn-ghost" href="#">Enrollment details</a></div>
+    <span class="note">Условие скидки написано прямо: 20% на вступительный взнос, а не на обучение, и с датой вместо «This Week Only». Лид будет чуть дороже, зато без разочарования на звонке.</span>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Accreditation</div>
+    <h2>Recognized where it matters</h2>
+    <div class="acc">
+      <div class="card"><h3>WASC</h3><p>Accredited by the Western Association of Schools and Colleges.</p></div>
+      <div class="card"><h3>College Board</h3><p>AP courses reviewed and approved by the College Board.</p></div>
+      <div class="card"><h3>NCAA</h3><p>47 approved core courses for student-athletes.</p></div>
+      <div class="card"><h3>Florida DOE</h3><p>Registered private school.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap reviews">
+    <div>
+      <div class="eyebrow">Reviews</div>
+      <h2>What families say, including the hard parts</h2>
+      <p class="sub">We read every review. Here is what parents praised, what they criticized and what we changed after it.</p>
+      <a class="btn btn-ghost" href="#">Read the full review breakdown</a>
+    </div>
+    <img src="img/middle-schol.jpg" alt="">
+  </div>
+  <div class="wrap"><span class="note">Сюда их сильная статья про отзывы, которая сейчас лежит по случайному адресу и закрыта от поиска. Вместо логотипов Forbes, Medium и Yahoo («As seen on») честный разбор отзывов: родителю он важнее.</span></div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="final">
+      <div><h2>See it before you decide</h2><p>Three free live classes. An advisor answers questions after the third one.</p></div>
+      <a class="btn btn-primary" href="#">Try 3 classes free</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Набросок Ana (Анастасия Федина), декабрь 2026. Основа: legacyonlineschool.com на 18.12.2026, фото и логотип оттуда же. Цена индивидуальных уроков и дата скидки не указаны, тексты карточек форматов и шагов записи черновые.</div></footer>
+
+<script>
+document.querySelectorAll('.ni>button').forEach(function(b){b.addEventListener('click',function(e){var n=b.parentNode,o=n.classList.contains('open');document.querySelectorAll('.ni.open').forEach(function(x){x.classList.remove('open')});if(!o)n.classList.add('open');e.stopPropagation();});});
+document.addEventListener('click',function(){document.querySelectorAll('.ni.open').forEach(function(x){x.classList.remove('open')});});
+</script>
+</body>
+</html>
