@@ -36,7 +36,7 @@
    {"@type": "Question", "name": "Чем AI-first growth-маркетинг отличается от обычного?", "acceptedAnswer": {"@type": "Answer", "text": "AI-first growth-маркетинг отличается тем, что повторяющуюся работу (отчеты, сбор данных, черновики текстов, проверку цен конкурентов) с первого дня делает ИИ. Время уходит на проверку гипотез и рост, а не на рутину, и вам не нужен большой штат."}},
    {"@type": "Question", "name": "Сколько стоит ведение маркетинга?", "acceptedAnswer": {"@type": "Answer", "text": "Ведение маркетинга стоит от 150 000 ₽ в месяц. Точную сумму называю после разговора, когда понятно, сколько каналов и задач. Рекламный бюджет оплачивается отдельно. Начать можно с часовой консультации за 15 000 ₽."}},
    {"@type": "Question", "name": "На какой срок заключается договор на ведение маркетинга?", "acceptedAnswer": {"@type": "Answer", "text": "Договор на ведение маркетинга я заключаю минимум на 3 месяца. За меньший срок рост не успевает проявиться в цифрах: первый месяц уходит на разбор и запуск, дальше видно, что работает."}},
-   {"@type": "Question", "name": "Нужен ли аудит перед ведением маркетинга?", "acceptedAnswer": {"@type": "Answer", "text": "Отдельный аудит перед ведением маркетинга не нужен: разбор ваших цифр входит в первый месяц работы. Если вы уже делали у меня аудит, сразу начинаем с плана."}},
+   {"@type": "Question", "name": "Нужен ли аудит перед ведением маркетинга?", "acceptedAnswer": {"@type": "Answer", "text": "Отдельный аудит перед ведением маркетинга не нужен: разбор ваших цифр входит в первый месяц работы. Если вы прошли у меня аудит и запуск решений, продолжаем с того, на чем закончили 6 недель: месяц на разбор не нужен."}},
    {"@type": "Question", "name": "С кем я буду общаться при ведении маркетинга?", "acceptedAnswer": {"@type": "Answer", "text": "При ведении маркетинга вы общаетесь со мной напрямую: на старте мы вместе договариваемся о целях и плане. Когда задач и общения становится больше, подключается персональный менеджер на удобном вам языке для вопросов, пожеланий и текущей рутины. Руководить работой, проверять и отвечать за результат по-прежнему буду я, поэтому доверяете вы мне, а не менеджеру."}},
    {"@type": "Question", "name": "Что остается у бизнеса, если ведение маркетинга закончится?", "acceptedAnswer": {"@type": "Answer", "text": "Если ведение маркетинга закончится, у вас останется все: рекламные кабинеты, аналитика, отчеты, настроенные ИИ-рутины и инструкции к ним. Все настраиваю на ваших аккаунтах."}}
   ]}
@@ -81,6 +81,17 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
 .pains li:before{content:"· ";color:var(--accent)}
+.pipe{display:grid;grid-template-columns:1fr 1fr 1fr 2.2fr 1fr 1.2fr;column-gap:14px;row-gap:12px}
+.pipe .span{grid-column:2/6;border:1px solid var(--accent);border-bottom:0;height:16px;position:relative;margin-top:8px}
+.pipe .span span{position:absolute;left:50%;top:-11px;transform:translateX(-50%);background:#fff;padding:0 12px;font:500 13px var(--fm);letter-spacing:.04em;color:var(--accent);white-space:nowrap}
+.pipe .ph{grid-row:2;border-top:4px solid var(--ink);padding-top:16px;min-width:0}
+.pipe .ph h3{margin:6px 0 8px}
+.pipe .ph p{margin:0;color:var(--muted);font-size:16px;line-height:1.45}
+.pipe .wk{font:500 12px var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pipe .pre,.pipe .next{border-top:4px dashed var(--line)}
+.pipe .key{border-top-color:var(--accent)}.pipe .key h3{color:var(--accent)}
+.pipe .end{border-top-color:var(--accent)}
+@media(max-width:860px){.pipe{grid-template-columns:1fr}.pipe .span{display:none}.pipe .ph{grid-row:auto;border-top:0;border-left:4px solid var(--ink);padding:0 0 4px 16px}.pipe .pre,.pipe .next{border-left:4px dashed var(--line)}.pipe .key,.pipe .end{border-left-color:var(--accent)}}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
 .steps div{border-top:1px solid var(--ink);padding-top:22px}
 .steps div:before{counter-increment:s;content:"0" counter(s);display:block;font-size:14px;color:var(--muted);margin-bottom:14px}
@@ -157,7 +168,7 @@ figure.photo{position:relative}
 .find b{display:flex;align-items:center;gap:8px;font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#6B5BFF;margin-bottom:4px}
 .find b:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
 .find.warn b{color:#C2533A}
-.finds small{font:400 11px var(--fm);color:rgba(17,17,17,.55);padding-left:4px}
+.finds small{font:500 13px var(--fm);color:rgba(17,17,17,.75);padding-left:4px}
 .ai{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
 .chat{background:#0F0F14;border-radius:22px;padding:26px;color:#EDEDF2;font-size:16px;box-shadow:0 40px 90px rgba(20,15,50,.25);position:relative;overflow:hidden}
 .chat:before{content:"";position:absolute;width:420px;height:420px;right:-160px;top:-200px;background:radial-gradient(circle,rgba(107,91,255,.45),transparent 65%);filter:blur(20px)}
@@ -271,7 +282,7 @@ figure.photo{position:relative}
     <ul class="pains">
       <li>Своего маркетолога нет, и маркетингом занимается владелец по вечерам</li>
       <li>Реклама, сайт и рассылки у разных подрядчиков, а общей картины нет ни у кого</li>
-      <li>После аудита понятно, что делать, но некому это внедрять</li>
+      <li>Решения запущены, но вести маркетинг дальше каждый месяц некому</li>
       <li>Маркетолог ушел, и все остановилось</li>
       <li>Хотите расти, но не готовы нанимать отдел из нескольких человек</li>
       <li>Отчеты есть, а решений по ним никто не принимает</li>
@@ -416,7 +427,7 @@ figure.photo{position:relative}
       <div class="card">
         <div class="tag">Консультация</div>
         <div class="sum">15 000 ₽ <small>· 1 час</small></div>
-        <p>Не уверены, что вам нужно ведение? За час разберем вашу ситуацию, и я скажу, с чего начать: с аудита, с ведения или хватит пары исправлений.</p>
+        <p>Не уверены, что вам нужно ведение? За час разберем вашу ситуацию, и я скажу, с чего начать: с аудита и запуска решений, с ведения или хватит пары исправлений.</p>
       </div>
     </div>
   </div>
@@ -430,7 +441,7 @@ figure.photo{position:relative}
     <details><summary>Чем AI-first growth-маркетинг отличается от обычного?</summary><p>AI-first growth-маркетинг отличается тем, что повторяющуюся работу (отчеты, сбор данных, черновики текстов, проверку цен конкурентов) с первого дня делает ИИ. Время уходит на проверку гипотез и рост, а не на рутину, и вам не нужен большой штат.</p></details>
     <details><summary>Сколько стоит ведение маркетинга?</summary><p>Ведение маркетинга стоит от 150 000 ₽ в месяц. Точную сумму называю после разговора, когда понятно, сколько каналов и задач. Рекламный бюджет оплачивается отдельно. Начать можно с часовой консультации за 15 000 ₽.</p></details>
     <details><summary>На какой срок заключается договор на ведение маркетинга?</summary><p>Договор на ведение маркетинга я заключаю минимум на 3 месяца. За меньший срок рост не успевает проявиться в цифрах: первый месяц уходит на разбор и запуск, дальше видно, что работает.</p></details>
-    <details><summary>Нужен ли аудит перед ведением маркетинга?</summary><p>Отдельный аудит перед ведением маркетинга не нужен: разбор ваших цифр входит в первый месяц работы. Если вы уже делали у меня аудит, сразу начинаем с плана.</p></details>
+    <details><summary>Нужен ли аудит перед ведением маркетинга?</summary><p>Отдельный аудит перед ведением маркетинга не нужен: разбор ваших цифр входит в первый месяц работы. Если вы прошли у меня аудит и запуск решений, продолжаем с того, на чем закончили 6 недель: месяц на разбор не нужен.</p></details>
     <details><summary>С кем я буду общаться при ведении маркетинга?</summary><p>При ведении маркетинга вы общаетесь со мной напрямую: на старте мы вместе договариваемся о целях и плане. Когда задач и общения становится больше, подключается персональный менеджер на удобном вам языке для вопросов, пожеланий и текущей рутины. Руководить работой, проверять и отвечать за результат по-прежнему буду я, поэтому доверяете вы мне, а не менеджеру.</p></details>
     <details><summary>Что остается у бизнеса, если ведение маркетинга закончится?</summary><p>Если ведение маркетинга закончится, у вас останется все: рекламные кабинеты, аналитика, отчеты, настроенные ИИ-рутины и инструкции к ним. Все настраиваю на ваших аккаунтах.</p></details>
   </div>
