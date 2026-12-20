@@ -70,6 +70,13 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
 .list div{padding:24px 0;border-top:1px solid var(--line)}
 .list p,.cards p,.steps p{margin:0;color:var(--muted)}
+.pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pgroups>div{background:var(--soft);padding:30px 28px;border-radius:4px}
+.pgroups h3{margin:0 0 14px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0}
+.pgroups li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.pgroups li:first-child{border-top:0;padding-top:0}
+@media(max-width:860px){.pgroups{grid-template-columns:1fr}}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
 .pains li:before{content:"· ";color:var(--accent)}
@@ -222,7 +229,7 @@ figure.photo{position:relative}
   <canvas id="aurora" aria-hidden="true"></canvas>
   <nav class="lang" aria-label="Language"><a href="/vedenie-marketinga/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/marketing-de-crecimiento/" hreflang="es" lang="es">ES</a></nav>
   <div class="chip"><i></i>My AI agents handle the routine, I make the&nbsp;calls</div>
-  <div class="kicker">Fedina-Potanina · marketing run with AI</div>
+  <div class="kicker">marketing run with AI</div>
   <h1>Outsourced<br><span class="grad">marketing</span></h1>
   <p>I run your marketing month after month: strategy, ads, website, email and analytics. AI handles the repetitive work, so you pay for growth, not for a big team.</p>
   <a class="btn" href="#anketa">Let's talk about your marketing</a>
@@ -241,8 +248,8 @@ figure.photo{position:relative}
 <section class="def" id="chto-takoe">
   <div class="w box">
     <div>
-      <h2>AI-first growth marketing in plain English</h2>
-      <p class="lead" style="margin:0">Growth marketing is about sales, not nice-looking reports: I test ideas against your numbers, keep what makes money and switch off the rest. AI-first means AI does the repetitive work from day one, while a person sets the tasks, checks the output and makes the decisions.</p>
+      <h2>Marketing with AI in plain words</h2>
+      <p class="lead" style="margin:0">This kind of marketing is about sales, not nice-looking reports: I test ideas against your numbers, keep what makes money and switch off the rest. AI-first means AI does the repetitive work from day one, while a person sets the tasks, checks the output and makes the decisions.</p>
     </div>
     <dl>
       <dt>Who it's for</dt><dd>Small and medium-sized businesses that need marketing but not a marketing department</dd>
@@ -378,7 +385,7 @@ figure.photo{position:relative}
   <div class="w about">
     <h2>Who will run your marketing</h2>
     <div>
-      <p>I'm Anastasia (Ana) Fedina, and I'll be the one running your marketing. For seven years I led marketing and product for three brands in international e-commerce. Before that I was Senior Marketing Manager at Yandex, and I started my career at Mail.Ru Group.</p>
+      <p>I'm Anastasia (Ana) Fedina, and I'll be the one running your marketing. For seven years I led marketing and product for three brands in international e-commerce. Before that I was Senior Marketing Manager at Yandex, and before that I worked at Mail.Ru Group.</p>
       <p><b>Over the past year I moved marketing work over to AI agents.</b> Agents handled data collection, reports, emails, articles and posts, and the team spent the time saved on testing ideas and strategy. Data collection and reports alone saved up to 8 hours of work a week.</p>
       <p>I can do every part of the work myself: strategy, ad setup, landing pages, emails, analytics and unit economics. That's why I know exactly what good work looks like, and I check every decision and every number before it reaches you.</p>
       <p><b>At the start, you work with me directly.</b> Together we go over the numbers, goals and plan and agree on what to do. I lead the work: I set the tasks, check everything and I'm accountable for the results.</p>

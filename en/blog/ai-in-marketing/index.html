@@ -66,6 +66,13 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
 .list div{padding:24px 0;border-top:1px solid var(--line)}
 .list p,.cards p,.steps p{margin:0;color:var(--muted)}
+.pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pgroups>div{background:var(--soft);padding:30px 28px;border-radius:4px}
+.pgroups h3{margin:0 0 14px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0}
+.pgroups li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.pgroups li:first-child{border-top:0;padding-top:0}
+@media(max-width:860px){.pgroups{grid-template-columns:1fr}}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
 .pains li:before{content:"· ";color:var(--accent)}
@@ -218,9 +225,9 @@ figure.photo{position:relative}
   <canvas id="aurora" aria-hidden="true"></canvas>
   <nav class="lang" aria-label="Language"><a href="/blog/ii-v-marketinge/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/blog/ia-en-marketing/" hreflang="es" lang="es">ES</a></nav>
   <div class="chip"><i></i><a href="/en/blog/" style="color:inherit">Blog</a> · December 17, 2026</div>
-  <div class="kicker">Fedina-Potanina · AI in marketing</div>
+  <div class="kicker">AI in marketing</div>
   <h1>AI in marketing:<br><span class="grad">what it actually does</span></h1>
-  <p>For the past year, I've run marketing together with AI agents. Inside the company, they worked with our data: the customer database, analytics, email campaigns, articles and the website. Outside, they went online and kept track of what was going on around us: competitors' prices and terms, reviews of us and of them, market news. Here's what works, where AI gets it wrong and how a small business can bring it into its marketing.</p>
+  <p>For the past year, I've run marketing together with AI agents. Inside the company, they worked with our data: the customer database, analytics, email campaigns, articles and the website. Outside, they went online and kept track of what was going on around us: competitors' prices and terms, reviews of the company and of its competitors, market news. Here's what works, where AI gets it wrong and how a small business can bring it into its marketing.</p>
   <a class="btn" href="#kak-vnedrit">How to start, step by step</a>
 </div>
 
@@ -245,8 +252,8 @@ figure.photo{position:relative}
     <p class="lead">These are tasks I handed to AI agents in real work. They all come up every week and eat up time, but none of them call for decisions.</p>
     <div class="list">
       <div><h3>Reports and analytics</h3><p>Every Monday, the agent pulls the most important numbers from analytics, ad accounts, email campaigns and the database, and writes a report in plain language. Reports and data collection alone saved up to 8 hours of work a week.</p></div>
-      <div><h3>Email</h3><p>AI goes through your email history and finds what brings in money. For example, it analyzed 500 emails to see whether it's worth resending an email to people who didn't open it. A resend brings in almost three times less revenue than the first send, yet causes almost as many unsubscribes. The takeaway: never resend more than once, and give the resend a new subject line.</p></div>
-      <div><h3>Social media posts</h3><p>AI can do more than gather content for posts, come up with the design and publish them. It can also analyze which topics people like most and what they share. In one channel, a roundup of deals was forwarded to friends 75% more often than a regular post from the same month.</p></div>
+      <div><h3>Email</h3><p>AI goes through your email history and finds what brings in money. For example, it analyzed 500 emails to see whether it's worth resending an email to people who didn't open it. A resend brings in almost three times less revenue than the first send, yet causes almost as many unsubscribes. The takeaway: never resend more than once.</p></div>
+      <div><h3>Social media posts</h3><p>AI can do more than gather content for posts, come up with the design and publish them. It can also analyze which topics people like most and what they share. In one channel, a roundup of deals was forwarded to friends 60% more often than a regular post from the same month.</p></div>
       <div><h3>SEO and your website</h3><p>The agent crawls your site and finds broken links, duplicate pages and pages that nothing links to. It adds internal links to new pages, submits them to Google and other search engines on its own, and then checks whether they've been indexed.</p></div>
       <div><h3>Search demand and content</h3><p>AI compares search demand data (for example, from Google Keyword Planner) with the pages on your site and shows which questions you don't answer yet. I wrote this article after running that check on my own site.</p></div>
       <div><h3>Competitor prices</h3><p>On a schedule, the agent checks competitors' prices and terms and lets you know when something changes.</p></div>
@@ -260,7 +267,7 @@ figure.photo{position:relative}
     <p class="lead">Measure what AI saves in hours and in money, not in gut feeling. Here's what I've seen in real work.</p>
     <div class="cards">
       <div><h3>Team time</h3><p>Reports and data collection alone saved up to 8 hours of work a week, roughly one working day every week. That time goes into hypotheses and decisions instead of data exports.</p></div>
-      <div><h3>Headcount</h3><p>Agents take care of the routine, so a small company doesn't need a whole marketing department, and your own marketer has time for what matters instead of pulling exports. <a href="/en/growth-marketing/">Outsourced marketing</a> with AI agents costs from €1,800 a month, noticeably less than an in-house head of marketing.</p></div>
+      <div><h3>Headcount</h3><p>Agents take care of the routine, so a small company doesn't need a whole marketing department, and your own marketer has time for what matters instead of pulling exports.</p></div>
       <div><h3>Mistakes that cost money</h3><p>The agent catches what a person would miss: one resend too many that makes people unsubscribe, or fake reactions you shouldn't base decisions on.</p></div>
     </div>
   </div>
@@ -283,7 +290,7 @@ figure.photo{position:relative}
     <h2>Where AI gets it wrong</h2>
     <p class="lead">I've seen these mistakes in real data. Each one looked like a reasonable conclusion until a person checked it.</p>
     <div class="cards">
-      <div><h3>It mistakes fake engagement for interest</h3><p>In one Telegram channel, some of the reactions came from bots that the social media manager had set up to make their work look more productive: 105 out of 505 posts carried the bots' set of emoji. If we hadn't filtered out the bots, AI would have concluded that people loved exactly the posts that were being boosted.</p></div>
+      <div><h3>It mistakes fake engagement for interest</h3><p>In one Telegram channel, some of the reactions came from bots: 105 out of 505 posts carried the bots' set of emoji. If we hadn't filtered out the bots, AI would have concluded that people loved exactly the posts that were being boosted.</p></div>
       <div><h3>It gets the cause wrong</h3><p>Monday posts looked weak. But Monday was when a templated post went out, and the problem was the post, not the day of the week.</p></div>
       <div><h3>It trusts small samples</h3><p>Five successful emails don't make a rule. AI is quick to draw a conclusion from five examples, so check whether it's just random variation.</p></div>
       <div><h3>It makes up numbers</h3><p>When there's no data, a model may write down a number that sounds plausible. The agent has to pull every number in a report from a source, and a person should spot-check them.</p></div>
@@ -293,15 +300,14 @@ figure.photo{position:relative}
 
 <section id="vahty">
   <div class="w">
-    <h2>Shifts: <em>how to keep agents from messing up</em></h2>
-    <p class="lead">Setting up an agent once isn't enough. We hand long jobs to an agent as a shift: a stretch of work with its own rulebook, a check before it starts, and a person who has to sign off before any money is spent.</p>
+    <h2>Rules for agents: <em>how to keep them from screwing up</em></h2>
+    <p class="lead">Setting up an agent once isn't enough. We hand long jobs to an agent along with a list of rules, a check before it starts, and a person who has to sign off before any money is spent.</p>
     <div class="cards">
-      <div><h3>A rulebook built from mistakes</h3><p>Every mistake a person catches goes into the shift's rulebook as a rule. The agent reads the rulebook before it starts, so a person explains each mistake once, not every day.</p></div>
-      <div><h3>A check before it starts</h3><p>Before the shift, the agent solves a couple of tasks we already know the answers to. If the answers don't match, the shift doesn't start: we fix things first.</p></div>
-      <div><h3>Rereading the rulebook along the way</h3><p>On long jobs, the agent forgets how things started. So every few tasks, it reads the rulebook again.</p></div>
-      <div><h3>Someone else's number is a hypothesis</h3><p>If another script or agent came up with a total, the shift recalculates it from scratch and shows where each number comes from. Anything that hasn't been checked is marked as an assumption.</p></div>
+      <div><h3>Rules built from mistakes</h3><p>Every mistake a person catches goes into the list of rules. The agent reads it before it starts work, so a person explains each mistake once, not every day.</p></div>
+      <div><h3>A check before it starts</h3><p>Before it starts work, the agent solves a couple of tasks we already know the answers to. If the answers don't match, the work doesn't start: we fix things first.</p></div>
+      <div><h3>Rereading the rules along the way</h3><p>On long jobs, the agent forgets how things started. So every few tasks, it rereads the rules.</p></div>
+      <div><h3>Someone else's number is a hypothesis</h3><p>If another script or agent came up with a total, the agent recalculates it from scratch and shows where each number comes from. Anything that hasn't been checked is marked as an assumption.</p></div>
       <div><h3>Money goes through a person</h3><p>The agent brings each decision as a card: the gist, what's already done, what needs deciding. Spending money, emailing customers and anything else that can't be undone happens only after a person says yes.</p></div>
-      <div><h3>One shift, one window</h3><p>One job is run by one agent session, and that session hands parallel tasks to its own helpers. Otherwise a person ends up jumping between a dozen chats and losing track.</p></div>
     </div>
   </div>
 </section>

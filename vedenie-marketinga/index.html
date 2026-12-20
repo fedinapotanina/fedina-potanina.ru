@@ -71,6 +71,13 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
 .list div{padding:24px 0;border-top:1px solid var(--line)}
 .list p,.cards p,.steps p{margin:0;color:var(--muted)}
+.pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pgroups>div{background:var(--soft);padding:30px 28px;border-radius:4px}
+.pgroups h3{margin:0 0 14px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0}
+.pgroups li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.pgroups li:first-child{border-top:0;padding-top:0}
+@media(max-width:860px){.pgroups{grid-template-columns:1fr}}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
 .pains li:before{content:"· ";color:var(--accent)}
@@ -223,7 +230,7 @@ figure.photo{position:relative}
   <canvas id="aurora" aria-hidden="true"></canvas>
   <nav class="lang" aria-label="Язык"><span>RU</span><a href="/en/growth-marketing/" hreflang="en" lang="en">EN</a><a href="/es/marketing-de-crecimiento/" hreflang="es" lang="es">ES</a></nav>
   <div class="chip"><i></i>Рутину делают мои ИИ-агенты, решения принимаю&nbsp;я</div>
-  <div class="kicker">Федина-Потанина · ведение маркетинга с ИИ</div>
+  <div class="kicker">ведение маркетинга с ИИ</div>
   <h1>Ведение<br><span class="grad">маркетинга</span></h1>
   <p>Возьму маркетинг вашего бизнеса на аутсорс и буду вести его постоянно: стратегия, реклама, сайт, рассылки и аналитика. Повторяющуюся работу делают мои ИИ-агенты, поэтому вы платите за рост, а не за большой штат.</p>
   <a class="btn" href="#anketa">Обсудить ваш маркетинг</a>
@@ -242,8 +249,8 @@ figure.photo{position:relative}
 <section class="def" id="chto-takoe">
   <div class="w box">
     <div>
-      <h2>AI-first growth-маркетинг простыми словами</h2>
-      <p class="lead" style="margin:0">Growth-маркетинг отвечает за рост продаж, а не за красивые отчеты: проверяю идеи на ваших цифрах, оставляю то, что приносит деньги, и выключаю остальное. AI-first значит, что повторяющуюся работу с первого дня делает ИИ, а человек ставит задачи, проверяет и решает.</p>
+      <h2>Маркетинг с ИИ простыми словами</h2>
+      <p class="lead" style="margin:0">Такой маркетинг отвечает за рост продаж, а не за красивые отчеты: проверяю идеи на ваших цифрах, оставляю то, что приносит деньги, и выключаю остальное. AI-first значит, что повторяющуюся работу с первого дня делает ИИ, а человек ставит задачи, проверяет и решает.</p>
     </div>
     <dl>
       <dt>Для кого</dt><dd>Малый и средний бизнес, которому нужен маркетинг, но не нужен свой отдел маркетинга</dd>
@@ -379,7 +386,7 @@ figure.photo{position:relative}
   <div class="w about">
     <h2>Кто будет вести ваш маркетинг</h2>
     <div>
-      <p>Маркетинг веду я, Анастасия Федина. Семь лет я руководила маркетингом и продуктом трех брендов в международной интернет-торговле, а до этого работала старшим маркетологом в Яндексе и начинала в Mail.Ru Group.</p>
+      <p>Маркетинг веду я, Анастасия Федина. Семь лет я руководила маркетингом и продуктом трех брендов в международной интернет-торговле, а до этого работала старшим маркетологом в Яндексе, а еще раньше в Mail.Ru Group.</p>
       <p><b>За последний год я перевела маркетинг на ИИ-агентов.</b> Сбор данных, отчеты, рассылки, статьи и посты делали агенты, а команда тратила освободившееся время на гипотезы и стратегию. Только на сборе данных и отчетах это экономило до 8 человеко-часов в неделю.</p>
       <p>Любой этап я умею делать сама: стратегию, настройку Яндекс Директа, лендинги, письма, аналитику и расчет экономики. Поэтому я точно знаю, как выглядит хорошая работа, и проверяю каждое решение и каждую цифру, прежде чем они дойдут до вас.</p>
       <p><b>На старте вы общаетесь со мной напрямую.</b> Вместе разбираем цифры, цели и план и договариваемся, что делаем. Руковожу работой я: ставлю задачи, все проверяю и отвечаю за результат.</p>

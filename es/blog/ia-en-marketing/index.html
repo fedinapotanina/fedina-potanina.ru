@@ -66,6 +66,13 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
 .list div{padding:24px 0;border-top:1px solid var(--line)}
 .list p,.cards p,.steps p{margin:0;color:var(--muted)}
+.pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pgroups>div{background:var(--soft);padding:30px 28px;border-radius:4px}
+.pgroups h3{margin:0 0 14px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0}
+.pgroups li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.pgroups li:first-child{border-top:0;padding-top:0}
+@media(max-width:860px){.pgroups{grid-template-columns:1fr}}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
 .pains li:before{content:"· ";color:var(--accent)}
@@ -218,9 +225,9 @@ figure.photo{position:relative}
   <canvas id="aurora" aria-hidden="true"></canvas>
   <nav class="lang" aria-label="Idioma"><a href="/blog/ii-v-marketinge/" hreflang="ru" lang="ru">RU</a><a href="/en/blog/ai-in-marketing/" hreflang="en" lang="en">EN</a><span>ES</span></nav>
   <div class="chip"><i></i><a href="/es/blog/" style="color:inherit">Blog</a> · 17 de diciembre de 2026</div>
-  <div class="kicker">Fedina-Potanina · IA en marketing</div>
+  <div class="kicker">IA en marketing</div>
   <h1>IA en marketing:<br><span class="grad">qué hace en la práctica</span></h1>
-  <p>Durante el último año llevé el marketing junto con agentes de IA. Dentro de la empresa trabajaban con los datos: la base de clientes, la analítica, los emails, los artículos y la web. Fuera, salían a internet y recogían lo que pasaba alrededor: precios y condiciones de la competencia, opiniones sobre nosotros y sobre ellos, novedades del mercado. Te cuento qué funciona, dónde se equivoca la IA y cómo implementarla en el marketing de una empresa pequeña.</p>
+  <p>Durante el último año llevé el marketing junto con agentes de IA. Dentro de la empresa trabajaban con los datos: la base de clientes, la analítica, los emails, los artículos y la web. Fuera, salían a internet y recogían lo que pasaba alrededor: precios y condiciones de la competencia, opiniones sobre la empresa y sobre la competencia, novedades del mercado. Te cuento qué funciona, dónde se equivoca la IA y cómo implementarla en el marketing de una empresa pequeña.</p>
   <a class="btn" href="#kak-vnedrit">Cómo implementarla paso a paso</a>
 </div>
 
@@ -245,8 +252,8 @@ figure.photo{position:relative}
     <p class="lead">Estas son las tareas que he dado a agentes de IA en el trabajo real. Todas se repiten cada semana y se comen tiempo, pero no exigen tomar decisiones.</p>
     <div class="list">
       <div><h3>Informes y analítica</h3><p>Cada lunes, el agente reúne las cifras más importantes de la analítica, las cuentas publicitarias, los emails y la base de clientes, y escribe un informe con palabras sencillas. Solo los informes y la recogida de datos nos ahorraban hasta 8 horas de trabajo a la semana.</p></div>
-      <div><h3>Email</h3><p>La IA analiza el historial de envíos y encuentra qué trae dinero. Por ejemplo, revisó 500 emails para ver si valía la pena reenviar un email a quienes no lo habían abierto. El reenvío trae casi tres veces menos ingresos que el primer envío, pero provoca casi las mismas bajas. Conclusión: no más de un reenvío, y siempre con otro asunto.</p></div>
-      <div><h3>Redes sociales</h3><p>La IA no solo puede reunir contenido para las publicaciones, proponer el diseño y publicarlas, sino también analizar qué secciones gustan más o cuáles se comparten. En un canal, las recopilaciones de ofertas se reenviaban a amigos un 75&nbsp;% más que una publicación normal del mismo mes.</p></div>
+      <div><h3>Email</h3><p>La IA analiza el historial de envíos y encuentra qué trae dinero. Por ejemplo, revisó 500 emails para ver si valía la pena reenviar un email a quienes no lo habían abierto. El reenvío trae casi tres veces menos ingresos que el primer envío, pero provoca casi las mismas bajas. Conclusión: no más de un reenvío.</p></div>
+      <div><h3>Redes sociales</h3><p>La IA no solo puede reunir contenido para las publicaciones, proponer el diseño y publicarlas, sino también analizar qué secciones gustan más o cuáles se comparten. En un canal, las recopilaciones de ofertas se reenviaban a amigos un 60&nbsp;% más que una publicación normal del mismo mes.</p></div>
       <div><h3>SEO y web</h3><p>El agente rastrea la web y encuentra enlaces rotos, páginas duplicadas y páginas sin ningún enlace que lleve a ellas. A las páginas nuevas les pone enlaces internos, las envía él mismo a Google y a otros buscadores, y después comprueba si se han indexado.</p></div>
       <div><h3>Demanda y textos</h3><p>La IA cruza los datos de búsqueda (por ejemplo, de Google Keyword Planner) con las páginas de la web y te enseña a qué preguntas no estás respondiendo. Escribí este artículo después de hacer esa comprobación en mi propia web.</p></div>
       <div><h3>Precios de la competencia</h3><p>El agente revisa con regularidad los precios y las condiciones de la competencia y avisa si algo cambia.</p></div>
@@ -260,7 +267,7 @@ figure.photo{position:relative}
     <p class="lead">El ahorro de la IA hay que medirlo en horas y en dinero, no en sensaciones. Esto es lo que se ve en el trabajo real.</p>
     <div class="cards">
       <div><h3>Tiempo del equipo</h3><p>Solo los informes y la recogida de datos nos ahorraban hasta 8 horas de trabajo a la semana, es decir, más o menos una jornada cada semana. Ese tiempo se dedica a hipótesis y decisiones, no a exportar datos.</p></div>
-      <div><h3>Equipo</h3><p>La rutina la hacen los agentes, así que una empresa pequeña no necesita todo un departamento de marketing, y la persona de marketing que ya tienes se dedica a lo importante en vez de a exportar datos. El <a href="/es/marketing-de-crecimiento/">marketing externalizado</a> con agentes de IA cuesta desde 1.800 € al mes, bastante menos que un director de marketing contratado a tiempo completo.</p></div>
+      <div><h3>Equipo</h3><p>La rutina la hacen los agentes, así que una empresa pequeña no necesita todo un departamento de marketing, y la persona de marketing que ya tienes se dedica a lo importante en vez de a exportar datos.</p></div>
       <div><h3>Dinero perdido en errores</h3><p>El agente detecta lo que a una persona se le escaparía: un reenvío de más que hace que la gente se dé de baja, o reacciones infladas que no sirven para tomar decisiones.</p></div>
     </div>
   </div>
@@ -283,7 +290,7 @@ figure.photo{position:relative}
     <h2>Dónde se equivoca la IA</h2>
     <p class="lead">Estos errores los vi con datos reales. Cada uno parecía una conclusión razonable hasta que lo revisó una persona.</p>
     <div class="cards">
-      <div><h3>Confunde interacciones infladas con interés</h3><p>En un canal de Telegram, parte de las reacciones las ponían bots que había configurado el community manager para demostrar lo productivo que era: de 505 publicaciones, 105 tenían su combinación de emojis. Sin quitar los bots, la IA habría concluido que a la gente le gustaba justo lo que se estaba inflando.</p></div>
+      <div><h3>Confunde interacciones infladas con interés</h3><p>En un canal de Telegram, parte de las reacciones las ponían bots: de 505 publicaciones, 105 tenían su combinación de emojis. Sin quitar los bots, la IA habría concluido que a la gente le gustaba justo lo que se estaba inflando.</p></div>
       <div><h3>Se equivoca de causa</h3><p>Las publicaciones de los lunes parecían flojas. Pero ese día salía una publicación de plantilla, y el problema era ella, no el día de la semana.</p></div>
       <div><h3>Se fía de muestras pequeñas</h3><p>Cinco emails que salieron bien no son una regla. La IA saca conclusiones de cinco ejemplos sin pestañear, así que comprueba si no es simple casualidad.</p></div>
       <div><h3>Se inventa cifras</h3><p>Si no hay datos, el modelo puede escribir un número que suena creíble. El agente tiene que sacar cada cifra del informe de una fuente, y una persona tiene que comprobar algunas al azar.</p></div>
@@ -293,15 +300,14 @@ figure.photo{position:relative}
 
 <section id="vahty">
   <div class="w">
-    <h2>Guardias: <em>cómo conseguir que los agentes no metan la pata</em></h2>
-    <p class="lead">No basta con configurar un agente una vez. Cuando le damos un trabajo largo, lo organizamos como una guardia: tiene su reglamento, una prueba al empezar y una persona sin cuyo visto bueno no se gasta dinero.</p>
+    <h2>Reglas para agentes: <em>cómo evitar que metan la pata</em></h2>
+    <p class="lead">No basta con configurar un agente una vez. Los trabajos largos se los damos al agente junto con una lista de reglas, una prueba al empezar y una persona sin cuyo visto bueno no se gasta dinero.</p>
     <div class="cards">
-      <div><h3>Un reglamento hecho de errores</h3><p>Cada error que detecta una persona lo apuntamos como regla en el reglamento de la guardia. El agente lo lee antes de empezar, y así cada error se explica una vez, no todos los días.</p></div>
-      <div><h3>Prueba al empezar</h3><p>Antes de la guardia, el agente resuelve un par de tareas cuya respuesta ya conocemos. Si no acierta, la guardia no empieza: primero se arregla.</p></div>
-      <div><h3>Releer el reglamento por el camino</h3><p>En un trabajo largo, el agente olvida el principio. Por eso, cada pocas tareas vuelve a leer el reglamento.</p></div>
-      <div><h3>Una cifra ajena es una hipótesis</h3><p>Si un importe lo ha calculado otro script u otro agente, la guardia lo vuelve a calcular desde cero y muestra de dónde sale cada cifra. Lo que no está comprobado se marca como suposición.</p></div>
+      <div><h3>Reglas sacadas de los errores</h3><p>Cada error que detecta una persona lo apuntamos en la lista de reglas. El agente la lee antes de ponerse a trabajar, y así cada error se explica una vez, no todos los días.</p></div>
+      <div><h3>Prueba al empezar</h3><p>Antes de ponerse a trabajar, el agente resuelve un par de tareas cuya respuesta ya conocemos. Si no acierta, el trabajo no empieza: primero se arregla.</p></div>
+      <div><h3>Releer las reglas por el camino</h3><p>En un trabajo largo, el agente olvida el principio. Por eso, cada pocas tareas vuelve a leer las reglas.</p></div>
+      <div><h3>Una cifra ajena es una hipótesis</h3><p>Si un importe lo ha calculado otro script u otro agente, el agente lo vuelve a calcular desde cero y muestra de dónde sale cada cifra. Lo que no está comprobado se marca como suposición.</p></div>
       <div><h3>El dinero, solo con una persona</h3><p>El agente presenta cada decisión en una ficha: de qué se trata, qué está hecho y qué hay que decidir. El dinero, los emails a clientes y todo lo que no se puede deshacer solo lo hace cuando una persona da el visto bueno.</p></div>
-      <div><h3>Una guardia, una ventana</h3><p>Cada trabajo lo lleva una sola sesión del agente, y las tareas en paralelo las reparte entre ayudantes dentro de esa misma sesión. Si no, la persona salta entre una docena de chats y pierde el hilo.</p></div>
     </div>
   </div>
 </section>

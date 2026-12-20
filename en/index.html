@@ -53,7 +53,8 @@
    },
    "availableLanguage": [
     "en",
-    "ru"
+    "ru",
+    "es"
    ],
    "audience": {
     "@type": "BusinessAudience",
@@ -227,6 +228,13 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
 .list div{padding:24px 0;border-top:1px solid var(--line)}
 .list p,.cards p,.steps p{margin:0;color:var(--muted)}
+.pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pgroups>div{background:var(--soft);padding:30px 28px;border-radius:4px}
+.pgroups h3{margin:0 0 14px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0}
+.pgroups li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.pgroups li:first-child{border-top:0;padding-top:0}
+@media(max-width:860px){.pgroups{grid-template-columns:1fr}}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
 .pains li:before{content:"· ";color:var(--accent)}
@@ -378,8 +386,7 @@ figure.photo{position:relative}
 <div class="hero">
   <canvas id="aurora" aria-hidden="true"></canvas>
   <nav class="lang" aria-label="Language"><a href="/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/" hreflang="es" lang="es">ES</a></nav>
-  <div class="chip"><i></i>My AI agents go through the data, I check the conclusions</div>
-  <div class="kicker">Fedina-Potanina · marketing consulting for SMEs</div>
+  <div class="kicker">marketing consulting for SMEs</div>
   <h1>Marketing<br><span class="grad">audit</span></h1>
   <p>I show you in plain language where your marketing money goes and what actually brings customers. I test the solutions on your business first, and only then hand over the project.</p>
   <a class="btn" href="#anketa">Tell me about your business</a>
@@ -405,8 +412,8 @@ figure.photo{position:relative}
       <dt>Who it's for</dt><dd>Owners of small and medium businesses who spend money on marketing and want to know what works</dd>
       <dt>What I do</dt><dd>Marketing audit, unit economics and pricing, AI for routine marketing work, setting up ads and websites after the audit, growth strategy</dd>
       <dt>What makes me different</dt><dd>I test each solution against your numbers for 6 weeks before I hand over the project</dd>
-      <dt>Format</dt><dd>Remote, for clients anywhere in the world, in English and Russian</dd>
-      <dt>Team</dt><dd>Small: just me, or me with a few assistants. During the audit you work with me directly</dd>
+      <dt>Format</dt><dd>Remote, for clients anywhere in the world, in Russian, English and Spanish</dd>
+      <dt>Team</dt><dd>I work on my own. During the audit you work with me directly</dd>
       <dt>Who leads</dt><dd>Me, Anastasia (Ana) Fedina: seven years as head of marketing and product in international e-commerce, before that Yandex and Mail.Ru Group. I handle every stage myself, from strategy to setting up ad campaigns, by hand and with AI</dd>
     </dl>
   </div>
@@ -416,24 +423,11 @@ figure.photo{position:relative}
   <div class="w">
     <h2>Who needs a marketing audit</h2>
     <p class="lead">You need a marketing audit when you spend money on marketing but aren't sure it works. If even one of these sounds familiar, it's time.</p>
-    <ul class="pains">
-      <li>You pay for ads, but your customer base isn't growing</li>
-      <li>Your marketer or agency sends reports, and you can't tell what's good or bad in them</li>
-      <li>You have one marketer doing everything, and they can't keep up</li>
-      <li>You have a marketing department, but you can't see how its work connects to revenue</li>
-      <li>You don't know which channel really brings sales</li>
-      <li>Customers buy once and never come back</li>
-      <li>Your team spends hours on reports, posts and emails by hand</li>
-      <li>Your marketer left, and nobody knows what was set up where</li>
-      <li>The agency asks for a bigger budget, and you don't know if it's worth it</li>
-      <li>People visit the website, but almost nobody gets in touch</li>
-      <li>Discounts and promotions eat your profit, and sales don't grow</li>
-      <li>Competitors are more visible or cheaper, and you don't know why</li>
-      <li>You're afraid to switch ads off in case sales stop</li>
-      <li>Budget decisions are made on gut feeling, not numbers</li>
-      <li>You don't know what one customer costs you</li>
-      <li>You've heard AI saves money but don't know where to start</li>
-    </ul>
+    <div class="pgroups">
+      <div><h3>Ads and budget</h3><ul><li>You pay for ads, but your customer base isn't growing</li><li>You don't know which channel really brings sales</li><li>The agency asks for a bigger budget, and you don't know if it's worth it</li><li>You're afraid to switch ads off in case sales stop</li><li>Budget decisions are made on gut feeling, not numbers</li></ul></div>
+      <div><h3>Sales and customers</h3><ul><li>People visit the website, but almost nobody gets in touch</li><li>Customers buy once and never come back</li><li>Discounts and promotions eat your profit, and sales don't grow</li><li>You don't know what one customer costs you</li><li>Competitors are more visible or cheaper, and you don't know why</li></ul></div>
+      <div><h3>Team and routine</h3><ul><li>Your marketer or agency sends reports, and you can't tell what's good or bad in them</li><li>You have one marketer doing everything, and they can't keep up</li><li>You have a marketing department, but you can't see how its work connects to revenue</li><li>Your marketer left, and nobody knows what was set up where</li><li>Your team spends hours on reports, posts and emails by hand</li><li>You've heard AI saves money but don't know where to start</li></ul></div>
+    </div>
   </div>
 </section>
 
@@ -456,7 +450,7 @@ figure.photo{position:relative}
   <div class="w ai">
     <div>
       <h2>How AI helps in a&nbsp;<em>marketing audit</em></h2>
-      <p class="lead">In a few hours my AI agents go through ads, leads and sales. That would take a person weeks. I check every conclusion and explain it in plain language.</p>
+      <p class="lead">My AI agents go through ads, leads and sales faster and in more detail than a person can by hand. I check every conclusion and explain it in plain language.</p>
       <p>The audit gets faster and more detailed, but the decisions are still mine, and I'm accountable for the results.</p>
     </div>
     <div class="chat rev" id="chat">
@@ -521,7 +515,7 @@ figure.photo{position:relative}
     <div class="cards">
       <div><h3>A clear plan</h3><p>What to keep, what to switch off and where to move the money. No jargon.</p></div>
       <div><h3>Working tools</h3><p>Reports and rules that show what brings customers, even after the project ends.</p></div>
-      <div><h3>AI set up for you</h3><p>AI takes over repetitive work, so you don't need to hire more people.</p></div>
+      <div><h3>Tasks for AI</h3><p>A list of repetitive work you can hand over to AI, so you don't need to hire more people.</p></div>
     </div>
   </div>
 </section>
@@ -542,7 +536,7 @@ figure.photo{position:relative}
     <div class="grid3">
       <div><h3>Ads</h3><p>I set up and run ads the way we decided in the audit: cut what wastes money and boost what brings buyers.</p></div>
       <div><h3>Website and landing pages</h3><p>I build or rebuild the pages where visitors were leaving without getting in touch.</p></div>
-      <div><h3>Checking the result</h3><p>I compare your numbers before and after, and continue only if the work pays off.</p></div>
+      <div><h3>Checking the result</h3><p>For 6 weeks I compare your numbers before and after, using the metrics in our contract. If a solution doesn't work, I change it within that period at no extra cost.</p></div>
     </div>
   </div>
 </section>
@@ -585,13 +579,11 @@ figure.photo{position:relative}
   <div class="w about">
     <h2>About me</h2>
     <div>
-      <p>I'm Anastasia Fedina (please call me Ana), and I lead every project. For seven years I was responsible for marketing and product of three brands in international e-commerce. Before that I was a senior marketer at Yandex, and I started at Mail.Ru Group.</p>
+      <p>I'm Anastasia Fedina (please call me Ana), and I lead every project. For seven years I was responsible for marketing and product of three brands in international e-commerce. Before that I was a senior marketer at Yandex, and before that I worked at Mail.Ru Group.</p>
       <p><b>I don't just come up with ideas, I do the work.</b> I can handle any stage of marketing hands-on: build a strategy and set up ad campaigns right away, make a landing page, write email campaigns, set up analytics and calculate whether each channel pays off. My AI agents help me do this many times faster, while I keep the decisions and the final check.</p>
+      <p>That's why my recommendations are tested in practice, not taken from a textbook: I only suggest what I can do myself. I build marketing from the economics, not from trends: first I calculate what pays off, then we decide where to invest.</p>
       <p><a href="/en/about/">More about my experience</a></p>
-      <p><b>The compact team is a deliberate choice.</b> I work on my own or with a few assistants. Each person handles only a few tasks, so it's always clear who is responsible for what and when the result will be ready.</p>
       <p><b>During the audit, you work with me directly.</b> I prepare the reports, make the decisions and check them, and I'm accountable for the results. And you don't pay for a large team, endless meetings or rounds of approval.</p>
-      <p><b>Have your own marketing department?</b> I'll audit it: I'll show which spending brings in revenue, where the department loses money and which numbers to ask your head of marketing for every month.</p>
-      <p>My recommendations are tested in practice, not taken from a textbook: I only suggest what I can do myself. I build marketing from the economics, not from trends: first I calculate what pays off, then we decide where to invest.</p>
     </div>
   </div>
 </section>
@@ -615,9 +607,9 @@ figure.photo{position:relative}
         <a class="btn" href="#anketa">Book a consultation</a>
       </div>
       <div class="card">
-        <div class="tag">Marketing audit and implementation</div>
+        <div class="tag">Marketing audit</div>
         <div class="sum">from €1,200 <small>· 2–3 weeks</small></div>
-        <p>A fixed price for the whole project, not by the hour, under a written contract. Implementation and the 6-week test on your numbers are priced separately. I'll give you a quote after the audit. I quote the exact amount after the form and a call, once the scope is clear.</p>
+        <p>A fixed price for the whole project, not by the hour, under a written contract. I quote the exact amount after the form and a call, once the scope is clear. After the audit come implementation and a 6-week check on your numbers. They are paid separately, and I quote them after the audit.</p>
       </div>
     </div>
   </div>
@@ -629,7 +621,7 @@ figure.photo{position:relative}
     <details><summary>What is a marketing audit?</summary><p>A marketing audit is a review of what a business spends on marketing and which of that spending actually brings customers. After the audit you know what to keep, what to switch off and where to move the budget.</p></details>
     <details><summary>Do I need to understand marketing to order a marketing audit?</summary><p>You don't need to understand marketing to order a marketing audit. I explain my findings in plain language, without jargon.</p></details>
     <details><summary>What access does a marketing audit need?</summary><p>A marketing audit needs at least your ad accounts and website analytics. The deeper the access (leads, sales, repeat purchases, costs), the more precise the findings. Where possible, I ask for view-only access.</p></details>
-    <details><summary>How long does a marketing audit take?</summary><p>A marketing audit takes 2 to 3 weeks. The exact timeline depends on the size of the business and the number of channels, and I'll confirm it after the form and a short call.</p></details>
+    <details><summary>How long does a marketing audit take?</summary><p>A marketing audit takes 2 to 3 weeks. The exact timeline depends on the size of the business and the number of channels, and I'll confirm it after the form and a short call. After the audit come implementation and a 6-week check on your numbers, which are paid separately.</p></details>
     <details><summary>How much does a marketing audit cost?</summary><p>A marketing audit starts at €1,200. It's a fixed price for the whole project, not an hourly rate, and I quote the exact amount after the form, once the scope is clear. You can start with a one-hour consultation for €180, and if you go on to order an audit, the fee counts toward it.</p></details>
     <details><summary>What if the recommendations don't work?</summary><p>If the recommendations don't work for your business, I replace them at no extra cost. Implementation is priced separately from the audit. Before we start, the 6-week test period and the target for each solution are written into the contract. If there are no results by the end of that period, I'll tell you straight and close the project. You won't pay anything extra to extend it.</p></details>
     <details><summary>How is a marketing audit different from working with an agency?</summary><p>Unlike an agency, I have no interest in growing your ad budget. My job is to find where money is wasted and keep the tools that work.</p></details>

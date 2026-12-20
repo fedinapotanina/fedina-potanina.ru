@@ -58,6 +58,13 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
 .list div{padding:24px 0;border-top:1px solid var(--line)}
 .list p,.cards p,.steps p{margin:0;color:var(--muted)}
+.pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pgroups>div{background:var(--soft);padding:30px 28px;border-radius:4px}
+.pgroups h3{margin:0 0 14px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0}
+.pgroups li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
+.pgroups li:first-child{border-top:0;padding-top:0}
+@media(max-width:860px){.pgroups{grid-template-columns:1fr}}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
 .pains li:before{content:"· ";color:var(--accent)}
@@ -209,7 +216,7 @@ figure.photo{position:relative}
 <div class="hero">
   <canvas id="aurora" aria-hidden="true"></canvas>
   <nav class="lang" aria-label="Idioma"><a href="/blog/" hreflang="ru" lang="ru">RU</a><a href="/en/blog/" hreflang="en" lang="en">EN</a><span>ES</span></nav>
-  <div class="kicker">Fedina-Potanina · blog</div>
+  <div class="kicker">blog</div>
   <h1>Blog sobre marketing<br><span class="grad">con IA</span></h1>
   <p>Escribo sobre lo que he comprobado con cifras reales: cómo ayuda la IA en el marketing y qué funciona en email, SEO y analítica.</p>
 </div>
