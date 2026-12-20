@@ -35,7 +35,7 @@
    {"@type": "Question", "name": "¿En qué se diferencia el growth marketing con IA?", "acceptedAnswer": {"@type": "Answer", "text": "El growth marketing con IA se diferencia en que la IA hace el trabajo repetitivo desde el primer día: informes, recogida de datos, borradores de textos y seguimiento de precios de la competencia. El tiempo se dedica a probar ideas y crecer, no a la rutina, y no necesitas un equipo grande."}},
    {"@type": "Question", "name": "¿Cuánto cuesta el marketing externalizado?", "acceptedAnswer": {"@type": "Answer", "text": "El marketing externalizado cuesta desde 1.800 € al mes. El precio exacto te lo doy después de una llamada, cuando sepa cuántos canales y tareas hay. La inversión en publicidad se paga aparte. Puedes empezar con una consulta de una hora por 180 €."}},
    {"@type": "Question", "name": "¿Cuál es la duración mínima?", "acceptedAnswer": {"@type": "Answer", "text": "La duración mínima es de 3 meses. El crecimiento tarda en notarse en los números: el primer mes lo dedico a revisar y ponerlo todo en marcha, y a partir de ahí se ve qué funciona."}},
-   {"@type": "Question", "name": "¿Necesito una auditoría antes?", "acceptedAnswer": {"@type": "Answer", "text": "No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya te he hecho una auditoría, empezamos directamente con el plan."}},
+   {"@type": "Question", "name": "¿Necesito una auditoría antes?", "acceptedAnswer": {"@type": "Answer", "text": "No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya hiciste conmigo la auditoría y puesta en marcha de 6 semanas, seguimos donde terminamos, sin un mes de revisión."}},
    {"@type": "Question", "name": "¿Con quién voy a hablar?", "acceptedAnswer": {"@type": "Answer", "text": "Vas a hablar directamente conmigo: al principio revisamos juntos los números, los objetivos y el plan. A medida que crecen las tareas y la comunicación, se incorpora un gestor personal que habla el idioma que prefieras y se ocupa del día a día. Yo sigo dirigiendo el trabajo, lo reviso todo y respondo de los resultados."}},
    {"@type": "Question", "name": "¿Con qué me quedo si dejamos de trabajar juntos?", "acceptedAnswer": {"@type": "Answer", "text": "Si dejamos de trabajar juntos, te quedas con todo: cuentas de publicidad, analítica, informes, los procesos con IA y sus instrucciones. Lo configuro todo en tus propias cuentas."}}
   ]}
@@ -71,11 +71,15 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .list div{padding:24px 0;border-top:1px solid var(--line)}
 .list p,.cards p,.steps p{margin:0;color:var(--muted)}
 .pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.pgroups>div{background:var(--soft);padding:30px 28px;border-radius:4px}
-.pgroups h3{margin:0 0 14px;font-size:22px}
-.pgroups ul{list-style:none;padding:0;margin:0}
-.pgroups li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
-.pgroups li:first-child{border-top:0;padding-top:0}
+.pgroups>div{--c:#6B5BFF;--bg:#F1EEFF;background:linear-gradient(160deg,var(--bg),#fff 85%);padding:30px 26px 26px;border-radius:22px;border:1px solid rgba(17,17,17,.05);transition:transform .25s,box-shadow .25s}
+.pgroups>div:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px var(--c)}
+.pgroups .g2{--c:#E0704F;--bg:#FFEDE6}.pgroups .g3{--c:#2E9E6E;--bg:#E3F5EC}
+.pgroups .pic{width:52px;height:52px;border-radius:16px;background:var(--c);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 10px 24px -10px var(--c)}
+.pgroups .pic svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pgroups h3{margin:0 0 16px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.pgroups li{position:relative;background:#fff;border-radius:14px;padding:12px 14px 12px 40px;font-size:16px;line-height:1.4;box-shadow:0 1px 0 rgba(17,17,17,.04)}
+.pgroups li:before{content:"";position:absolute;left:14px;top:17px;width:12px;height:12px;border-radius:50%;background:var(--c);opacity:.85}
 @media(max-width:860px){.pgroups{grid-template-columns:1fr}}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
@@ -281,7 +285,7 @@ figure.photo{position:relative}
     <ul class="pains">
       <li>No tienes a nadie de marketing y lo hace el dueño por las noches</li>
       <li>La publicidad, la web y los emails los llevan proveedores distintos y nadie tiene una visión de conjunto</li>
-      <li>Después de una auditoría sabes qué hacer, pero no tienes quién lo haga</li>
+      <li>Las soluciones ya están en marcha, pero no hay nadie que siga llevando el marketing cada mes</li>
       <li>Tu responsable de marketing se fue y todo se paró</li>
       <li>Quieres crecer, pero no quieres contratar un equipo</li>
       <li>Recibes informes, pero nadie decide nada a partir de ellos</li>
@@ -426,7 +430,7 @@ figure.photo{position:relative}
       <div class="card">
         <div class="tag">Consulta</div>
         <div class="sum">180 € <small>· 1 hora</small></div>
-        <p>¿No sabes si necesitas marketing externalizado? En una hora vemos tu situación y te digo por dónde empezar: una auditoría, el marketing externalizado o solo unos cuantos ajustes.</p>
+        <p>¿No sabes si necesitas marketing externalizado? En una hora vemos tu situación y te digo por dónde empezar: la auditoría y puesta en marcha, el marketing externalizado o solo unos cuantos ajustes.</p>
       </div>
     </div>
   </div>
@@ -439,7 +443,7 @@ figure.photo{position:relative}
     <details><summary>¿En qué se diferencia el growth marketing con IA?</summary><p>El growth marketing con IA se diferencia en que la IA hace el trabajo repetitivo desde el primer día: informes, recogida de datos, borradores de textos y seguimiento de precios de la competencia. El tiempo se dedica a probar ideas y crecer, no a la rutina, y no necesitas un equipo grande.</p></details>
     <details><summary>¿Cuánto cuesta el marketing externalizado?</summary><p>El marketing externalizado cuesta desde 1.800 € al mes. El precio exacto te lo doy después de una llamada, cuando sepa cuántos canales y tareas hay. La inversión en publicidad se paga aparte. Puedes empezar con una consulta de una hora por 180 €.</p></details>
     <details><summary>¿Cuál es la duración mínima?</summary><p>La duración mínima es de 3 meses. El crecimiento tarda en notarse en los números: el primer mes lo dedico a revisar y ponerlo todo en marcha, y a partir de ahí se ve qué funciona.</p></details>
-    <details><summary>¿Necesito una auditoría antes?</summary><p>No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya te he hecho una auditoría, empezamos directamente con el plan.</p></details>
+    <details><summary>¿Necesito una auditoría antes?</summary><p>No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya hiciste conmigo la auditoría y puesta en marcha de 6 semanas, seguimos donde terminamos, sin un mes de revisión.</p></details>
     <details><summary>¿Con quién voy a hablar?</summary><p>Vas a hablar directamente conmigo: al principio revisamos juntos los números, los objetivos y el plan. A medida que crecen las tareas y la comunicación, se incorpora un gestor personal que habla el idioma que prefieras y se ocupa del día a día. Yo sigo dirigiendo el trabajo, lo reviso todo y respondo de los resultados.</p></details>
     <details><summary>¿Con qué me quedo si dejamos de trabajar juntos?</summary><p>Si dejamos de trabajar juntos, te quedas con todo: cuentas de publicidad, analítica, informes, los procesos con IA y sus instrucciones. Lo configuro todo en tus propias cuentas.</p></details>
   </div>

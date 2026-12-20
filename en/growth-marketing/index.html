@@ -35,7 +35,7 @@
    {"@type": "Question", "name": "How is AI-first growth marketing different?", "acceptedAnswer": {"@type": "Answer", "text": "AI-first growth marketing is different because AI handles the repetitive work from day one: reports, data collection, first drafts, competitor price checks. Time goes into testing ideas and growth rather than routine tasks, and you don't need a big team."}},
    {"@type": "Question", "name": "How much does outsourced marketing cost?", "acceptedAnswer": {"@type": "Answer", "text": "Outsourced marketing costs from €1,800 a month. I quote the exact price after a call, once I know how many channels and tasks are involved. Ad spend is paid separately. You can start with a one-hour consultation for €180."}},
    {"@type": "Question", "name": "What is the minimum term?", "acceptedAnswer": {"@type": "Answer", "text": "The minimum term is 3 months. It takes time for growth to show up in the numbers: the first month is spent on review and launch, and after that you can see what works."}},
-   {"@type": "Question", "name": "Do I need an audit first?", "acceptedAnswer": {"@type": "Answer", "text": "You don't need a separate audit first: reviewing your numbers is part of the first month. If I've already done an audit for you, we go straight to the plan."}},
+   {"@type": "Question", "name": "Do I need an audit first?", "acceptedAnswer": {"@type": "Answer", "text": "You don't need a separate audit first: reviewing your numbers is part of the first month. If you've already done the 6-week audit and launch with me, we pick up where those 6 weeks ended, with no review month needed."}},
    {"@type": "Question", "name": "Who will I be in touch with?", "acceptedAnswer": {"@type": "Answer", "text": "You will be in touch with me directly at the start, while we agree on goals and a plan. As the work grows, a personal manager who speaks your preferred language joins to handle day-to-day questions. I still lead the work and am accountable for the results."}},
    {"@type": "Question", "name": "What do I keep if we stop working together?", "acceptedAnswer": {"@type": "Answer", "text": "If we stop working together, you keep everything: ad accounts, analytics, reports, AI workflows and the instructions for them. I set it all up in your own accounts."}}
   ]}
@@ -71,11 +71,15 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .list div{padding:24px 0;border-top:1px solid var(--line)}
 .list p,.cards p,.steps p{margin:0;color:var(--muted)}
 .pgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.pgroups>div{background:var(--soft);padding:30px 28px;border-radius:4px}
-.pgroups h3{margin:0 0 14px;font-size:22px}
-.pgroups ul{list-style:none;padding:0;margin:0}
-.pgroups li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.45}
-.pgroups li:first-child{border-top:0;padding-top:0}
+.pgroups>div{--c:#6B5BFF;--bg:#F1EEFF;background:linear-gradient(160deg,var(--bg),#fff 85%);padding:30px 26px 26px;border-radius:22px;border:1px solid rgba(17,17,17,.05);transition:transform .25s,box-shadow .25s}
+.pgroups>div:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px var(--c)}
+.pgroups .g2{--c:#E0704F;--bg:#FFEDE6}.pgroups .g3{--c:#2E9E6E;--bg:#E3F5EC}
+.pgroups .pic{width:52px;height:52px;border-radius:16px;background:var(--c);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 10px 24px -10px var(--c)}
+.pgroups .pic svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pgroups h3{margin:0 0 16px;font-size:22px}
+.pgroups ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.pgroups li{position:relative;background:#fff;border-radius:14px;padding:12px 14px 12px 40px;font-size:16px;line-height:1.4;box-shadow:0 1px 0 rgba(17,17,17,.04)}
+.pgroups li:before{content:"";position:absolute;left:14px;top:17px;width:12px;height:12px;border-radius:50%;background:var(--c);opacity:.85}
 @media(max-width:860px){.pgroups{grid-template-columns:1fr}}
 .pains{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;font:300 clamp(24px,2.6vw,34px)/1.35 var(--fd)}
 .pains li{padding:18px 0;border-top:1px solid var(--line)}
@@ -281,7 +285,7 @@ figure.photo{position:relative}
     <ul class="pains">
       <li>You have no marketer, so the owner does it in the evenings</li>
       <li>Ads, website and email are handled by different contractors, and nobody sees the big picture</li>
-      <li>After an audit you know what to do, but there's nobody to do it</li>
+      <li>The fixes are live, but there's nobody to keep running your marketing month after month</li>
       <li>Your marketer left, and everything stopped</li>
       <li>You want to grow but aren't ready to hire a team</li>
       <li>You get reports, but nobody acts on them</li>
@@ -426,7 +430,7 @@ figure.photo{position:relative}
       <div class="card">
         <div class="tag">Consultation</div>
         <div class="sum">€180 <small>· 1 hour</small></div>
-        <p>Not sure you need outsourced marketing? In an hour we'll look at your situation, and I'll tell you where to start: an audit, ongoing work, or just a few fixes.</p>
+        <p>Not sure you need outsourced marketing? In an hour we'll look at your situation, and I'll tell you where to start: the audit and launch, ongoing marketing, or just a few fixes.</p>
       </div>
     </div>
   </div>
@@ -439,7 +443,7 @@ figure.photo{position:relative}
     <details><summary>How is AI-first growth marketing different?</summary><p>AI-first growth marketing is different because AI handles the repetitive work from day one: reports, data collection, first drafts, competitor price checks. Time goes into testing ideas and growth rather than routine tasks, and you don't need a big team.</p></details>
     <details><summary>How much does outsourced marketing cost?</summary><p>Outsourced marketing costs from €1,800 a month. I quote the exact price after a call, once I know how many channels and tasks are involved. Ad spend is paid separately. You can start with a one-hour consultation for €180.</p></details>
     <details><summary>What is the minimum term?</summary><p>The minimum term is 3 months. It takes time for growth to show up in the numbers: the first month is spent on review and launch, and after that you can see what works.</p></details>
-    <details><summary>Do I need an audit first?</summary><p>You don't need a separate audit first: reviewing your numbers is part of the first month. If I've already done an audit for you, we go straight to the plan.</p></details>
+    <details><summary>Do I need an audit first?</summary><p>You don't need a separate audit first: reviewing your numbers is part of the first month. If you've already done the 6-week audit and launch with me, we pick up where those 6 weeks ended, with no review month needed.</p></details>
     <details><summary>Who will I be in touch with?</summary><p>You will be in touch with me directly at the start, while we agree on goals and a plan. As the work grows, a personal manager who speaks your preferred language joins to handle day-to-day questions. I still lead the work and am accountable for the results.</p></details>
     <details><summary>What do I keep if we stop working together?</summary><p>If we stop working together, you keep everything: ad accounts, analytics, reports, AI workflows and the instructions for them. I set it all up in your own accounts.</p></details>
   </div>
