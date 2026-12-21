@@ -75,17 +75,14 @@
      },
      {
       "@type": "Offer",
-      "priceSpecification": {"@type": "PriceSpecification", "minPrice": "1800", "priceCurrency": "EUR"},
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": "1800",
+       "priceCurrency": "EUR"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Marketing audit and launch, 6 weeks"
-      }
-     },
-     {
-      "@type": "Offer",
-      "itemOffered": {
-       "@type": "Service",
-       "name": "Unit economics and pricing"
       }
      },
      {
@@ -97,13 +94,19 @@
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": "1800",
+       "priceCurrency": "EUR"
+      },
       "itemOffered": {
        "@type": "Service",
-       "name": "Growth strategy"
+       "name": "Outsourced marketing, 3 months minimum"
       }
      }
     ]
-   }
+   },
+   "description": "A marketing audit for small and medium businesses: in 6 weeks, the audit, the plan, the implementation and results in before-and-after numbers."
   },
   {
    "@type": "FAQPage",
@@ -113,7 +116,7 @@
      "name": "What is a marketing audit?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A marketing audit is a review of what a business spends on marketing and which of that spending actually brings customers. After the audit you know what to keep, what to switch off and where to move the budget."
+      "text": "A marketing audit shows what a business spends on marketing and which of that spending brings customers. After the audit you'll know what to keep, what to switch off and where to move the budget."
      }
     },
     {
@@ -129,7 +132,7 @@
      "name": "What access does a marketing audit need?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A marketing audit needs at least your ad accounts and website analytics. The deeper the access (leads, sales, repeat purchases, costs), the more precise the findings. For the audit I ask for view-only access, and for the launch I ask for edit rights only where I'll be making changes."
+      "text": "A marketing audit needs at least your ad accounts and website analytics. If you also show me your leads, sales, repeat purchases and costs, the findings will be more precise. For the audit, view-only access is enough, and I ask for edit rights only where I'll be launching something."
      }
     },
     {
@@ -161,7 +164,15 @@
      "name": "How is a marketing audit different from working with an agency?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Unlike an agency, I have no interest in growing your ad budget. My job is to find where money is wasted and keep the tools that work."
+      "text": "A marketing audit is different from working with an agency because I have no interest in growing your ad budget. My job is to find where money is wasted and keep what works."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you audit a marketing department?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "I can audit a marketing department: I look at how the team plans its work, what it spends the budget on and how it reports results. I also point out tasks that are cheaper to hand over to AI."
      }
     },
     {
@@ -169,7 +180,7 @@
      "name": "Do you look at marketplaces, dealers and offline sales?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Marketplaces, dealer sales and offline stores are outside my scope. I do marketing audits and run marketing for online channels: your website, ads, email, social media and analytics."
+      "text": "I don't look at marketplaces, dealer sales or offline stores. I do marketing audits and run marketing only for online channels: your website, ads, email, social media and analytics."
      }
     },
     {
@@ -177,7 +188,7 @@
      "name": "Can you teach our marketer to work with AI?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, I can teach your marketer to work with AI: that's what mentoring is for. Together we set up AI agents for your tasks, your marketer does the hands-on work, and I review it and go over the mistakes until they can run the routine with agents on their own. I quote the price after the form and the consultation."
+      "text": "I can teach your marketer to work with AI: that's what mentoring is for. We set up AI agents for your tasks together. Your marketer does all the work, and I review it and go over the mistakes until they can manage without me. I quote the price after the form and the consultation."
      }
     },
     {
@@ -185,7 +196,23 @@
      "name": "Where is our data processed?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We agree on where your data is processed, and in which services, before the work starts. I don't share your data with third parties, and I can sign a non-disclosure agreement."
+      "text": "Where your data is processed, and in which services, we agree before the work starts. I don't share your data with anyone, and I can sign a non-disclosure agreement."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you set up AI across a whole business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "I set up AI in a business only for marketing: reports, posts, emails, copy checks, competitor monitoring. I don't take on other company processes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you work out unit economics and pricing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "I can work out unit economics and pricing: I calculate the cost of each order, look for prices and promotions that lose you money, and work out how much you can pay for one new customer. This calculation is part of the 6-week audit and launch."
      }
     },
     {
@@ -193,7 +220,7 @@
      "name": "Who will I be in touch with during the project?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "For all 6 weeks, you will be in touch with me directly: the reports and decisions are mine. As the work grows, a personal manager who speaks your preferred language joins to handle questions and requests. I still lead the project and am accountable for the results."
+      "text": "For all 6 weeks, you will be in touch with me directly: the reports, the decisions and the accountability for results are all mine."
      }
     }
    ]
@@ -256,6 +283,14 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .pipe .end{background:#E3F5EC}.pipe .end .wk{color:#2E9E6E}
 .pipe .pre,.pipe .next{background:#fff;border:1.5px dashed #D9D6D0}.pipe .pre .wk,.pipe .next .wk{color:var(--muted)}
 @media(max-width:860px){.pipe{grid-template-columns:1fr 1fr}.pipe .span{display:none}.pipe .ph{grid-row:auto}.pipe .key,.pipe .pre{grid-column:1/-1}}
+.fixes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fix{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.fix:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(30,25,60,.35)}
+.fix .bad{margin:0;padding:22px 24px 18px;font:400 21px/1.3 var(--fd);letter-spacing:-.02em;color:var(--ink)}
+.fix .bad:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#E0704F;margin-right:10px;vertical-align:2px}
+.fix .good{margin:0;padding:16px 24px 20px;background:#E3F5EC;color:#1E4D36;font-size:16px;line-height:1.45;flex:1}
+.fix .good b{display:block;font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#2E9E6E;margin-bottom:4px}
+@media(max-width:860px){.fixes{grid-template-columns:1fr}.fix .bad{font-size:19px}}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .tiles>div{--c:#6B5BFF;--bg:#F1EEFF;background:var(--bg);border-radius:20px;padding:24px 24px 26px;transition:transform .25s}
 .tiles>div:hover{transform:translateY(-3px)}
@@ -428,180 +463,49 @@ figure.photo{position:relative}
   <nav class="lang" aria-label="Language"><a href="/" hreflang="ru" lang="ru">RU</a><span>EN</span><a href="/es/" hreflang="es" lang="es">ES</a></nav>
   <div class="kicker">marketing consulting for SMEs</div>
   <h1>Marketing<br><span class="grad">audit</span></h1>
-  <p>I explain in plain language where your marketing money goes and what actually brings customers.</p>
+  <p>I find where your marketing is losing money and fix it myself within 6 weeks.</p>
   <a class="btn" href="#anketa">Tell me about your business</a>
   <small>A short form first, then a consultation for €180</small>
 </div>
 
 <figure class="photo"><img src="/img/abs3.jpg" alt="Marketing audit with AI: glass interface panels" width="1600" height="900" fetchpriority="high">
   <div class="finds" aria-hidden="true">
-    <div class="find warn"><b>Wasted money</b>A third of the budget goes to ads that bring no buyers</div>
+    <div class="find warn"><b>Wasted money</b>Part of the budget goes to ads that bring no customers</div>
     <div class="find warn"><b>Losing money</b>A promotion brings orders, but you lose money on every one of them</div>
     <div class="find"><b>Money to be made</b>Nobody gives one-time buyers a reason to buy again</div>
   </div>
 </figure>
 
-<section class="def" id="what">
-  <div class="w box">
-    <div>
-      <h2>Marketing audit in plain words</h2>
-      <p class="lead" style="margin:0">A marketing audit shows where your marketing money goes and which of it brings customers. I go through ads, the website, leads and sales, launch the fixes myself and check against your numbers whether they work.</p>
-    </div>
-    <dl>
-      <dt>Who it's for</dt><dd>Owners of small and medium businesses who spend money on marketing and want to know what works</dd>
-      <dt>What I do</dt><dd>Audit and launch (ads, website, email), unit economics and pricing, AI for routine marketing work, growth strategy</dd>
-      <dt>What makes me different</dt><dd>I launch each solution myself and check it against your numbers within the same 6 weeks</dd>
-      <dt>Format</dt><dd>Remote, for clients anywhere in the world, in Russian, English and Spanish</dd>
-      <dt>Team</dt><dd>I work on my own. For all 6 weeks you work with me directly</dd>
-      <dt>Who leads</dt><dd>Me, Anastasia (Ana) Fedina: seven years as head of marketing and product in international e-commerce, before that Yandex and Mail.Ru Group. I handle every stage of marketing myself, from strategy to ads, by hand and with AI</dd>
-    </dl>
-  </div>
-</section>
-
 <section>
   <div class="w">
-    <h2>Who needs a marketing audit</h2>
-    <p class="lead">You need a marketing audit when you spend money on marketing but aren't sure it works. If even one of these sounds familiar, it's time.</p>
-    <div class="pgroups">
-      <div class="g1"><div class="pic"><svg viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div><h3>Ads and budget</h3><ul><li>You pay for ads, but your customer base isn't growing</li><li>You don't know which ads really bring sales</li><li>You're afraid to switch ads off in case sales stop</li><li>You don't know what one new customer costs you</li></ul></div>
-      <div class="g2"><div class="pic"><svg viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></div><h3>Sales and customers</h3><ul><li>People visit the website, but almost nobody gets in touch</li><li>Customers buy once and never come back</li><li>Discounts and promotions eat your profit, and sales don't grow</li><li>Customers go to competitors, and you don't know why</li></ul></div>
-      <div class="g3"><div class="pic"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Team and routine</h3><ul><li>Your marketer or agency sends reports, and you can't tell what's good or bad in them</li><li>You have one marketer doing everything, and they can't keep up</li><li>Your marketer left, and nobody knows what was set up where</li><li>Your team spends hours on reports, posts and emails by hand</li></ul></div>
+    <h2>Sound familiar?</h2>
+    <p class="lead">Small and medium businesses need a marketing audit when money goes into marketing but nobody is sure it works. Here is what people come to me with, and what I do about it.</p>
+    <div class="fixes">
+      <div class="fix"><p class="bad">You pay for ads, but you aren't getting more customers</p><p class="good"><b>What I do</b>I find the ads that waste money, switch them off and move the budget to where your customers come from</p></div>
+      <div class="fix"><p class="bad">You don't know which ads bring in sales</p><p class="good"><b>What I do</b>I show you which ads bring customers and which don't</p></div>
+      <div class="fix"><p class="bad">People visit your website, but hardly anyone gets in touch</p><p class="good"><b>What I do</b>I find where people drop off and rebuild those pages</p></div>
+      <div class="fix"><p class="bad">Customers buy once and never come back</p><p class="good"><b>What I do</b>I write and set up emails that bring customers back for another purchase</p></div>
+      <div class="fix"><p class="bad">Discounts and promotions eat into your profit</p><p class="good"><b>What I do</b>I work out what each order really costs you, show which prices and promotions lose money and what to change in them</p></div>
+      <div class="fix"><p class="bad">You can't make sense of your marketer's or agency's reports</p><p class="good"><b>What I do</b>I go through the reports and explain in plain language what works and what doesn't</p></div>
+      <div class="fix"><p class="bad">Your team spends hours on reports, posts and emails by hand</p><p class="good"><b>What I do</b>I move that routine <a href="/en/self-learning-marketing/">to AI</a> and write instructions for it. This is a separate service, not part of the 6 weeks</p></div>
+      <div class="fix"><p class="bad">Your marketer left, and nobody knows what they set up</p><p class="good"><b>What I do</b>I work out what is set up where and explain which parts of it work</p></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="w">
-    <h2>What a marketing audit covers</h2>
-    <p class="lead">I look at marketing as a whole, not at one channel: money is often lost between channels, where nobody is responsible for the result.</p>
-    <div class="tiles">
-      <div><span class="n">01</span><h3>Ads</h3><p>What one customer costs and which ads waste the budget</p></div>
-      <div><span class="n">02</span><h3>Website and leads</h3><p>Where visitors leave without getting in touch and what stops them from buying</p></div>
-      <div><span class="n">03</span><h3>Customers and repeat purchases</h3><p>Who comes back and who leaves after the first purchase</p></div>
-      <div><span class="n">04</span><h3>Prices and discounts</h3><p>Which promotions pay off and which eat into profit</p></div>
-      <div><span class="n">05</span><h3>Routine tasks</h3><p>What your team does by hand and what AI can take over</p></div>
-      <div><span class="n">06</span><h3>Competitors</h3><p>How the companies your customers choose instead of you sell, and what you can borrow</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="w ai">
-    <div>
-      <h2>How AI helps in a&nbsp;<em>marketing audit</em></h2>
-      <p class="lead">My AI agents go through ads, leads and sales faster and in more detail than a person can by hand. I check every conclusion and explain it in plain language.</p>
-      <p>The audit gets faster and more detailed, but the decisions are still mine, and I'm accountable for the results.</p>
-    </div>
-    <div class="chat rev" id="chat">
-      <div class="bar"><i></i><i></i><i></i></div>
-      <div class="msg u">We keep spending more on ads, but leads aren't growing. What's wrong?</div>
-      <div class="msg a"><span class="who">Analysis</span><span id="typed" data-full="I looked at three months of ads. Almost a third of the money goes to impressions for people who don't buy: the ads target search terms that are too broad and show in the wrong region. I switch those off and move the budget to where leads already come from. In two weeks I'll compare the numbers.">I looked at three months of ads. Almost a third of the money goes to impressions for people who don't buy: the ads target search terms that are too broad and show in the wrong region. I switch those off and move the budget to where leads already come from. In two weeks I'll compare the numbers.</span><span class="caret"></span></div>
-      <div class="note">An example dialogue. Real findings come once I've audited your data.</div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="w">
-    <h2>Six weeks: <em>from audit to results</em></h2>
-    <p class="lead">The audit, the plan and the launch come at one price. You pay for ad spend separately.</p>
+    <h2>Six weeks: <em>from audit to results in numbers</em></h2>
+    <p class="lead">I find where the money is being lost, and I fix it myself. You pay for ad spend separately.</p>
     <div class="pipe">
       <div class="span"><span>6 weeks · from €1,800</span></div>
       <div class="ph pre"><span class="wk">Before we start</span><h3>Consultation</h3><p>A one-hour call about your goals and data access</p></div>
-      <div class="ph"><span class="wk">Week 1</span><h3>Audit</h3><p>I find where the money goes</p></div>
+      <div class="ph"><span class="wk">Week 1</span><h3>Audit</h3><p>With the help of AI, I find where the money goes</p></div>
       <div class="ph p2"><span class="wk">Week 2</span><h3>Plan</h3><p>What to switch off, what to boost and which number to check</p></div>
-      <div class="ph key"><span class="wk">Weeks 3–6</span><h3>Implementation</h3><p>I launch ads, pages and emails. Anything that doesn't work, I change at no extra cost within these 6 weeks</p></div>
+      <div class="ph key"><span class="wk">Weeks 3–6</span><h3>Implementation</h3><p>I launch ads, pages and emails. If something doesn't work, I change it at no extra cost within the same 6 weeks</p></div>
       <div class="ph end"><span class="wk">End of week 6</span><h3>Results</h3><p>Numbers before and after: what worked and what didn't</p></div>
       <div class="ph next"><span class="wk">Next, if you need it</span><h3>Outsourced marketing</h3><p><a href="/en/growth-marketing/">from €1,800 a month</a>, 3 months minimum</p></div>
     </div>
-  </div>
-</section>
-
-<section class="impl">
-  <div class="w">
-    <h2>What I implement: <em>ads, website pages and email</em></h2>
-    <p class="lead">Whoever found the problem fixes it, so you don't need to find a contractor and explain everything again.</p>
-    <div class="tiles four">
-      <div><span class="n">01</span><h3>Ads</h3><p>I cut what doesn't bring buyers and boost what does</p></div>
-      <div><span class="n">02</span><h3>Website pages</h3><p>I rebuild the pages visitors were leaving without getting in touch</p></div>
-      <div><span class="n">03</span><h3>Email</h3><p>I write emails that bring customers back to buy again</p></div>
-      <div><span class="n">04</span><h3>Checking the result</h3><p>I compare the numbers before and after the launch</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="dark">
-  <div class="w">
-    <h2>What you keep</h2>
-    <div class="keep">
-      <div><span class="n">01</span><h3>A clear plan</h3><p>What to keep, what to switch off and where to move the money. No jargon</p></div>
-      <div><span class="n">02</span><h3>Working tools</h3><p>Ad accounts, settings and reports stay with you, so you can still see what brings customers after the project</p></div>
-      <div><span class="n">03</span><h3>Tasks for AI</h3><p>A list of routine work AI can take over instead of new hires</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="access">
-  <div class="w">
-    <h2>Data access: the deeper, the <em>more precise</em></h2>
-    <p class="lead">The audit runs on your data. Without numbers you only get generic advice, the kind you find in any article. The more I see, the more precisely I find where money is lost.</p>
-    <div class="levels">
-      <div class="lv"><div class="tag">Minimum</div><h3>Ads and website</h3>
-        <ul><li>ad accounts</li><li>website analytics: Google Analytics, Yandex Metrica</li></ul>
-        <div class="meter"><i class="on"></i><i></i><i></i></div>
-        <p class="see"><b>What I'll see:</b> what a lead costs and which ads bring it.</p></div>
-      <div class="lv"><div class="tag">More</div><h3>+ leads and sales</h3>
-        <ul><li>CRM or an orders spreadsheet</li><li>what happened to each lead</li></ul>
-        <div class="meter"><i class="on"></i><i class="on"></i><i></i></div>
-        <p class="see"><b>What I'll see:</b> which leads turned into purchases and what a buyer really costs.</p></div>
-      <div class="lv deep"><div class="tag">Everything</div><h3>+ money and customers</h3>
-        <ul><li>repeat purchases</li><li>prices, discounts, costs</li><li>email marketing and customer retention</li></ul>
-        <div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i></div>
-        <p class="see"><b>What I'll see:</b> where you make money and where you lose it, and where the next euro pays off best.</p></div>
-    </div>
-    <div class="two">
-      <div class="warn">
-        <h3>If access is limited</h3>
-        <p>I won't be able to dig deep and will draw conclusions only where there's enough data. Where there are no numbers, I'll say so plainly instead of guessing.</p>
-        <p>That's why we agree on access before we start: you'll know in advance how detailed the audit will be.</p>
-      </div>
-      <div>
-        <h3>How I handle access</h3>
-        <p>For the audit I ask for view-only access. For the launch I ask for edit rights only in the accounts where I'll be making changes.</p>
-        <p>I don't share your data with third parties and can sign an NDA before we start.</p>
-        <p>You can revoke access right after the project.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="impl" id="economics">
-  <div class="w">
-    <h2>Unit economics and pricing: <em>where you really make money</em></h2>
-    <p class="lead">Sometimes sales grow, but profit doesn't. I calculate your economics from actual costs and show where prices, discounts and ads lose you money.</p>
-    <div class="tiles four plain">
-      <div><span class="n">01</span><h3>Costs</h3><p>What each order really costs you: goods, delivery, fees, ads</p></div>
-      <div><span class="n">02</span><h3>Prices</h3><p>What you sell at a loss and where you can raise prices without losing buyers</p></div>
-      <div><span class="n">03</span><h3>Promotions and discounts</h3><p>I check whether a promotion will pay off before it launches, not after</p></div>
-      <div><span class="n">04</span><h3>What a new customer costs</h3><p>How much you can pay for a new buyer and still make a profit on ads</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="w">
-    <h2>AI, growth strategy and outsourced marketing</h2>
-    <div class="tiles">
-      <div><span class="n">AI</span><h3>AI for routine marketing work</h3><p>I move the work that repeats every week to AI: reports, posts, copy checks, competitor prices. You get a ready workflow and instructions for it. <a href="/en/self-learning-marketing/">How self-learning marketing works</a></p></div>
-      <div><span class="n">Growth</span><h3>Growth strategy</h3><p>Optional, after the 6 weeks: a growth plan based on your numbers, with the channels to add and what they cost</p></div>
-      <div><span class="n">Monthly</span><h3>Outsourced marketing, every month</h3><p>I run your online marketing as a whole: ads, website, email, social media and analytics. AI handles the routine, so you don't need a big team. <a href="/en/growth-marketing/">More about outsourced marketing</a></p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="w">
-    <p class="quote">I don't give advice at random. I check every solution <em>against your numbers</em>: if it doesn't work, I change it, and at the end I show you what worked.</p>
   </div>
 </section>
 
@@ -609,12 +513,11 @@ figure.photo{position:relative}
   <div class="w about">
     <h2>About me</h2>
     <div>
-      <div class="stats"><span><b>7 years</b> in marketing and product</span><span><b>3 brands</b> in international e-commerce</span><span><b>3 working languages</b></span></div>
-      <p>I'm Anastasia Fedina (please call me Ana), and I lead every project. For seven years I was responsible for marketing and product of three brands in international e-commerce. Before that I was a senior marketer at Yandex, and before that I worked at Mail.Ru Group.</p>
-      <p><b>I don't just come up with ideas, I do the work.</b> I build the strategy and launch the ad campaigns right away, make the landing pages for them, write email campaigns, set up analytics and calculate whether each channel pays off. AI makes the work many times faster, while I keep the decisions and the final check.</p>
-      <p>That's why my recommendations are tested in practice, not taken from a textbook: I only suggest what I can do myself. I build marketing from the economics, not from trends: first I calculate what pays off, then we decide where to invest.</p>
+      <div class="stats"><span><b>7 years</b> in marketing and product</span><span><b>3 brands</b> in international e-commerce</span><span><b>3 languages:</b> English, Spanish, Russian</span></div>
+      <p>I'm Anastasia Fedina, but please call me Ana. For seven years I was responsible for marketing and product at three international e-commerce brands. Before that I was a senior marketer at Yandex, and before that I worked at Mail.Ru Group.</p>
+      <p><b>I don't just give advice, I do the work myself:</b> ads, website pages, email and analytics. AI makes the work many times faster, while the decisions and the final check stay with me.</p>
+      <p><b>For all 6 weeks you work with me directly,</b> and I'm accountable for the results.</p>
       <p><a href="/en/about/">More about my experience</a></p>
-      <p><b>For all 6 weeks, you work with me directly.</b> I prepare the reports, make the decisions and check them, and I'm accountable for the results. And you don't pay for a large team, endless meetings or rounds of approval.</p>
     </div>
   </div>
 </section>
@@ -622,25 +525,33 @@ figure.photo{position:relative}
 <section class="price" id="price">
   <div class="w">
     <h2>Pricing: <em>start with a consultation</em></h2>
-    <p class="lead">You don't have to order a big project right away. In one hour we'll go through your situation and see whether you need the audit and launch.</p>
+    <p class="lead">You don't have to order a big project right away. In one hour we'll go through your situation and see whether you need an audit.</p>
     <div class="offer">
       <div class="card main">
         <div class="tag">Consultation</div>
         <div class="sum">€180 <small>· 1 hour</small></div>
         <ul>
           <li>a video call with me</li>
-          <li>we look at the ads, website and numbers you show me</li>
-          <li>answers to your questions about marketing and AI</li>
-          <li>where to start and whether you need an audit</li>
-          <li>after the call, I send you in writing where to start</li>
+          <li>I go through the ads, website and numbers you show me</li>
+          <li>I answer your questions about marketing and AI</li>
+          <li>after the call, I send you in writing where to start and whether you need an audit</li>
           <li>if you go on to order an audit, the consultation fee counts toward it</li>
         </ul>
         <a class="btn" href="#anketa">Book a consultation</a>
       </div>
       <div class="card">
-        <div class="tag">Audit and launch</div>
-        <div class="sum">from €1,800 <small>· 6 weeks</small></div>
-        <p>The audit, the plan and 4 weeks of implementation: ads, website pages and email. A fixed price for the whole project, not by the hour, under a written contract. I quote the exact amount after the form and the consultation, once the scope is clear. You pay for ad spend separately. After that, if you need it, I can <a href="/en/growth-marketing/">run your marketing</a> from €1,800 a month.</p>
+        <div class="tag">Marketing audit and launch · 6 weeks</div>
+        <div class="sum">from €1,800</div>
+        <ul>
+          <li>audit with unit economics and pricing</li>
+          <li>plan: what to switch off, what to boost and where to move the money</li>
+          <li>4 weeks of implementation: ads, website pages, email</li>
+          <li>results in before-and-after numbers</li>
+          <li>one price for the whole project; I quote the exact amount after the consultation</li>
+          <li>you pay for ad spend separately</li>
+          <li>I work under a written contract</li>
+        </ul>
+        <p>After that, if you need it, I can <a href="/en/growth-marketing/">run your marketing</a> from €1,800 a month, 3 months minimum.</p>
       </div>
     </div>
   </div>
@@ -649,20 +560,20 @@ figure.photo{position:relative}
 <section class="faq">
   <div class="w">
     <h2>Questions about the marketing audit</h2>
-    <details><summary>What is a marketing audit?</summary><p>A marketing audit is a review of what a business spends on marketing and which of that spending actually brings customers. After the audit you know what to keep, what to switch off and where to move the budget.</p></details>
+    <details><summary>What is a marketing audit?</summary><p>A marketing audit shows what a business spends on marketing and which of that spending brings customers. After the audit you'll know what to keep, what to switch off and where to move the budget.</p></details>
     <details><summary>Do I need to understand marketing to order a marketing audit?</summary><p>You don't need to understand marketing to order a marketing audit. I explain my findings in plain language, without jargon.</p></details>
-    <details><summary>What access does a marketing audit need?</summary><p>A marketing audit needs at least your ad accounts and website analytics. The deeper the access (leads, sales, repeat purchases, costs), the more precise the findings. For the audit I ask for view-only access, and for the launch I ask for edit rights only where I'll be making changes.</p></details>
+    <details><summary>What access does a marketing audit need?</summary><p>A marketing audit needs at least your ad accounts and website analytics. If you also show me your leads, sales, repeat purchases and costs, the findings will be more precise. For the audit, view-only access is enough, and I ask for edit rights only where I'll be launching something.</p></details>
     <details><summary>How long does a marketing audit take?</summary><p>A marketing audit with implementation takes 6 weeks: one week for the audit, one for the plan and 4 weeks for implementation. At the end I show you the results in numbers.</p></details>
     <details><summary>How much does a marketing audit cost?</summary><p>A marketing audit, including the plan and implementation, starts at €1,800. It's a fixed price for all 6 weeks, not an hourly rate. I quote the exact amount after the form and the consultation, once the scope is clear. You can start with a one-hour consultation for €180, and if you go on to order an audit, the fee counts toward it.</p></details>
     <details><summary>What if a solution doesn't work?</summary><p>If a solution I launch doesn't work, I change it within the same 6 weeks at no extra cost. Before the launch, we write into the plan which number will tell us the solution worked. If there are no results by the end of the 6 weeks, I'll tell you straight and close the project. You don't pay anything to extend it.</p></details>
-    <details><summary>How is a marketing audit different from working with an agency?</summary><p>Unlike an agency, I have no interest in growing your ad budget. My job is to find where money is wasted and keep the tools that work.</p></details>
-    <details><summary>Can you audit a marketing department?</summary><p>Yes, I can audit a marketing department: I look at how the team plans work, what it spends the budget on and how it reports results. I also point out tasks that are cheaper to hand over to AI.</p></details>
-    <details><summary>Do you look at marketplaces, dealers and offline sales?</summary><p>Marketplaces, dealer sales and offline stores are outside my scope. I do marketing audits and run marketing for online channels: your website, ads, email, social media and analytics.</p></details>
-    <details><summary>Can you teach our marketer to work with AI?</summary><p>Yes, I can teach your marketer to work with AI: that's what mentoring is for. Together we set up AI agents for your tasks, your marketer does the hands-on work, and I review it and go over the mistakes until they can run the routine with agents on their own. I quote the price after the form and the consultation.</p></details>
-    <details><summary>Where is our data processed?</summary><p>We agree on where your data is processed, and in which services, before the work starts. I don't share your data with third parties, and I can sign a non-disclosure agreement.</p></details>
-    <details><summary>Do you set up AI across a whole business?</summary><p>I only use AI for marketing tasks: reports, posts, emails, text checks, competitor monitoring. I don't implement AI in other company processes.</p></details>
-    <details><summary>Can you work out unit economics and pricing?</summary><p>Yes, I can work out unit economics and pricing: I calculate the cost of each order, check for loss-making prices and promotions, and work out how much you can pay for one new customer.</p></details>
-    <details><summary>Who will I be in touch with during the project?</summary><p>For all 6 weeks, you will be in touch with me directly: the reports and decisions are mine. As the work grows, a personal manager who speaks your preferred language joins to handle questions and requests. I still lead the project and am accountable for the results.</p></details>
+    <details><summary>How is a marketing audit different from working with an agency?</summary><p>A marketing audit is different from working with an agency because I have no interest in growing your ad budget. My job is to find where money is wasted and keep what works.</p></details>
+    <details><summary>Can you audit a marketing department?</summary><p>I can audit a marketing department: I look at how the team plans its work, what it spends the budget on and how it reports results. I also point out tasks that are cheaper to hand over to AI.</p></details>
+    <details><summary>Do you look at marketplaces, dealers and offline sales?</summary><p>I don't look at marketplaces, dealer sales or offline stores. I do marketing audits and run marketing only for online channels: your website, ads, email, social media and analytics.</p></details>
+    <details><summary>Can you teach our marketer to work with AI?</summary><p>I can teach your marketer to work with AI: that's what mentoring is for. We set up AI agents for your tasks together. Your marketer does all the work, and I review it and go over the mistakes until they can manage without me. I quote the price after the form and the consultation.</p></details>
+    <details><summary>Where is our data processed?</summary><p>Where your data is processed, and in which services, we agree before the work starts. I don't share your data with anyone, and I can sign a non-disclosure agreement.</p></details>
+    <details><summary>Do you set up AI across a whole business?</summary><p>I set up AI in a business only for marketing: reports, posts, emails, copy checks, competitor monitoring. I don't take on other company processes.</p></details>
+    <details><summary>Can you work out unit economics and pricing?</summary><p>I can work out unit economics and pricing: I calculate the cost of each order, look for prices and promotions that lose you money, and work out how much you can pay for one new customer. This calculation is part of the 6-week audit and launch.</p></details>
+    <details><summary>Who will I be in touch with during the project?</summary><p>For all 6 weeks, you will be in touch with me directly: the reports, the decisions and the accountability for results are all mine.</p></details>
   </div>
 </section>
 
@@ -683,8 +594,7 @@ figure.photo{position:relative}
             <option>Marketing audit</option>
             <option>Outsourced marketing, every month</option>
             <option>AI in marketing</option>
-            <option>Unit economics and pricing</option>
-            <option>Mentoring for your marketer: lighten the load and bring in AI</option>
+            <option>Teach our marketer to work with AI</option>
             <option>Not sure yet</option>
           </select></label>
         <label>Monthly marketing spend
@@ -699,7 +609,7 @@ figure.photo{position:relative}
       <label>Tell me about your business and what you need *<textarea name="Task" required placeholder="What you do, what you've tried, what worries you"></textarea></label>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Send</button>
-      <p class="note">You don't have to be the owner: a company's marketer can get in touch too. I'll reply using the contact you give me. I use the details from this form only to reply to you. See the <a href="/en/legal/#privacy">privacy policy</a>.</p>
+      <p class="note">Both business owners and in-house marketers can get in touch. I'll reply using the contact you give me. I use the details from this form only to reply to you. See the <a href="/en/legal/#privacy">privacy policy</a>.</p>
       <p class="msg-ok">Thank you! Your request has been sent and I'll get back to you soon.</p>
       <p class="msg-err">Something went wrong. Please write to me on <a href="https://t.me/fablethread">Telegram</a>, <a href="https://wa.me/34625775405">WhatsApp</a> or at <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
     </form>
@@ -727,10 +637,6 @@ const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,`rgba(${b.c},.5
 requestAnimationFrame(f)}requestAnimationFrame(f)})();
 // finds sequence
 (function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});io.observe(document.querySelector('figure.photo'))})();
-// chat typing
-(function(){const el0=document.getElementById('typed');const txt=el0.dataset.full;el0.textContent='';
-const el=document.getElementById('typed'),chat=document.getElementById('chat');let done=false;
-const io=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!done){done=true;chat.classList.add('on');let i=0;const s=setInterval(()=>{el.textContent=txt.slice(0,++i);if(i>=txt.length)clearInterval(s)},22)}},{threshold:.4});io.observe(chat)})();
 </script>
 <script src="/form.js" defer></script>
 </body>

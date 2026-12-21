@@ -36,7 +36,7 @@
    {"@type": "Question", "name": "¿Cuánto cuesta el marketing externalizado?", "acceptedAnswer": {"@type": "Answer", "text": "El marketing externalizado cuesta desde 1.800 € al mes. El precio exacto te lo doy después de una llamada, cuando sepa cuántos canales y tareas hay. La inversión en publicidad se paga aparte. Puedes empezar con una consulta de una hora por 180 €."}},
    {"@type": "Question", "name": "¿Cuál es la duración mínima?", "acceptedAnswer": {"@type": "Answer", "text": "La duración mínima es de 3 meses. El crecimiento tarda en notarse en los números: el primer mes lo dedico a revisar y ponerlo todo en marcha, y a partir de ahí se ve qué funciona."}},
    {"@type": "Question", "name": "¿Necesito una auditoría antes?", "acceptedAnswer": {"@type": "Answer", "text": "No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya hiciste conmigo la auditoría y puesta en marcha de 6 semanas, seguimos donde terminamos, sin un mes de revisión."}},
-   {"@type": "Question", "name": "¿Con quién voy a hablar?", "acceptedAnswer": {"@type": "Answer", "text": "Vas a hablar directamente conmigo: al principio revisamos juntos los números, los objetivos y el plan. A medida que crecen las tareas y la comunicación, se incorpora un gestor personal que habla el idioma que prefieras y se ocupa del día a día. Yo sigo dirigiendo el trabajo, lo reviso todo y respondo de los resultados."}},
+   {"@type": "Question", "name": "¿Con quién voy a hablar?", "acceptedAnswer": {"@type": "Answer", "text": "Vas a hablar directamente conmigo todo el tiempo, desde los números, los objetivos y el plan del principio hasta los informes de cada mes. Yo dirijo el trabajo y respondo de los resultados."}},
    {"@type": "Question", "name": "¿Con qué me quedo si dejamos de trabajar juntos?", "acceptedAnswer": {"@type": "Answer", "text": "Si dejamos de trabajar juntos, te quedas con todo: cuentas de publicidad, analítica, informes, los procesos con IA y sus instrucciones. Lo configuro todo en tus propias cuentas."}}
   ]}
  ]
@@ -97,6 +97,14 @@ h3{font:500 20px/1.35 var(--fb);margin:0 0 8px}
 .pipe .end{background:#E3F5EC}.pipe .end .wk{color:#2E9E6E}
 .pipe .pre,.pipe .next{background:#fff;border:1.5px dashed #D9D6D0}.pipe .pre .wk,.pipe .next .wk{color:var(--muted)}
 @media(max-width:860px){.pipe{grid-template-columns:1fr 1fr}.pipe .span{display:none}.pipe .ph{grid-row:auto}.pipe .key,.pipe .pre{grid-column:1/-1}}
+.fixes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fix{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.fix:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(30,25,60,.35)}
+.fix .bad{margin:0;padding:22px 24px 18px;font:400 21px/1.3 var(--fd);letter-spacing:-.02em;color:var(--ink)}
+.fix .bad:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#E0704F;margin-right:10px;vertical-align:2px}
+.fix .good{margin:0;padding:16px 24px 20px;background:#E3F5EC;color:#1E4D36;font-size:16px;line-height:1.45;flex:1}
+.fix .good b{display:block;font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#2E9E6E;margin-bottom:4px}
+@media(max-width:860px){.fixes{grid-template-columns:1fr}.fix .bad{font-size:19px}}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .tiles>div{--c:#6B5BFF;--bg:#F1EEFF;background:var(--bg);border-radius:20px;padding:24px 24px 26px;transition:transform .25s}
 .tiles>div:hover{transform:translateY(-3px)}
@@ -468,7 +476,7 @@ figure.photo{position:relative}
     <details><summary>¿Cuánto cuesta el marketing externalizado?</summary><p>El marketing externalizado cuesta desde 1.800 € al mes. El precio exacto te lo doy después de una llamada, cuando sepa cuántos canales y tareas hay. La inversión en publicidad se paga aparte. Puedes empezar con una consulta de una hora por 180 €.</p></details>
     <details><summary>¿Cuál es la duración mínima?</summary><p>La duración mínima es de 3 meses. El crecimiento tarda en notarse en los números: el primer mes lo dedico a revisar y ponerlo todo en marcha, y a partir de ahí se ve qué funciona.</p></details>
     <details><summary>¿Necesito una auditoría antes?</summary><p>No necesitas una auditoría previa: la revisión de tus números forma parte del primer mes. Si ya hiciste conmigo la auditoría y puesta en marcha de 6 semanas, seguimos donde terminamos, sin un mes de revisión.</p></details>
-    <details><summary>¿Con quién voy a hablar?</summary><p>Vas a hablar directamente conmigo: al principio revisamos juntos los números, los objetivos y el plan. A medida que crecen las tareas y la comunicación, se incorpora un gestor personal que habla el idioma que prefieras y se ocupa del día a día. Yo sigo dirigiendo el trabajo, lo reviso todo y respondo de los resultados.</p></details>
+    <details><summary>¿Con quién voy a hablar?</summary><p>Vas a hablar directamente conmigo todo el tiempo, desde los números, los objetivos y el plan del principio hasta los informes de cada mes. Yo dirijo el trabajo y respondo de los resultados.</p></details>
     <details><summary>¿Con qué me quedo si dejamos de trabajar juntos?</summary><p>Si dejamos de trabajar juntos, te quedas con todo: cuentas de publicidad, analítica, informes, los procesos con IA y sus instrucciones. Lo configuro todo en tus propias cuentas.</p></details>
   </div>
 </section>
@@ -534,10 +542,6 @@ const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,`rgba(${b.c},.5
 requestAnimationFrame(f)}requestAnimationFrame(f)})();
 // finds sequence
 (function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});io.observe(document.querySelector('figure.photo'))})();
-// chat typing
-(function(){const el0=document.getElementById('typed');const txt=el0.dataset.full;el0.textContent='';
-const el=document.getElementById('typed'),chat=document.getElementById('chat');let done=false;
-const io=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!done){done=true;chat.classList.add('on');let i=0;const s=setInterval(()=>{el.textContent=txt.slice(0,++i);if(i>=txt.length)clearInterval(s)},22)}},{threshold:.4});io.observe(chat)})();
 </script>
 <script src="/form.js" defer></script>
 </body>
