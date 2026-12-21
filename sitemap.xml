@@ -2,110 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://fedina-potanina.ru/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/en/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/es/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/"/>
   </url>
   <url><loc>https://fedina-potanina.ru/obo-mne/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/obo-mne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/about/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/sobre-mi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/about/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/en/about/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/obo-mne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/about/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/sobre-mi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/about/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/es/sobre-mi/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/obo-mne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/about/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/sobre-mi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/sobre-mi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/about/"/>
   </url>
   <url><loc>https://fedina-potanina.ru/vedenie-marketinga/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/vedenie-marketinga/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/growth-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/marketing-de-crecimiento/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/growth-marketing/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/en/growth-marketing/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/vedenie-marketinga/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/growth-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/marketing-de-crecimiento/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/growth-marketing/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/es/marketing-de-crecimiento/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/vedenie-marketinga/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/growth-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/marketing-de-crecimiento/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/growth-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/growth-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/marketing-de-crecimiento/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/growth-marketing/"/>
   </url>
   <url><loc>https://fedina-potanina.ru/samoobuchayushchijsya-marketing/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/samoobuchayushchijsya-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/self-learning-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/marketing-que-aprende/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/self-learning-marketing/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/en/self-learning-marketing/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/samoobuchayushchijsya-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/self-learning-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/marketing-que-aprende/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/self-learning-marketing/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/es/marketing-que-aprende/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/samoobuchayushchijsya-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/self-learning-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/marketing-que-aprende/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/self-learning-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/self-learning-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/marketing-que-aprende/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/self-learning-marketing/"/>
   </url>
   <url><loc>https://fedina-potanina.ru/blog/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/blog/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/en/blog/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/blog/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/es/blog/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/blog/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/blog/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/blog/"/>
   </url>
   <url><loc>https://fedina-potanina.ru/blog/ii-v-marketinge/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/blog/ii-v-marketinge/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/blog/ai-in-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/blog/ia-en-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/blog/ai-in-marketing/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/en/blog/ai-in-marketing/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/blog/ii-v-marketinge/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/blog/ai-in-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/blog/ia-en-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/blog/ai-in-marketing/"/>
-  </url>
-  <url><loc>https://fedina-potanina.ru/es/blog/ia-en-marketing/</loc><lastmod>2026-12-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/blog/ii-v-marketinge/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.ru/en/blog/ai-in-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.ru/es/blog/ia-en-marketing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.ru/en/blog/ai-in-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/blog/ai-in-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/blog/ia-en-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/blog/ai-in-marketing/"/>
   </url>
 </urlset>
