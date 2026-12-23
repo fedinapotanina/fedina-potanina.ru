@@ -130,7 +130,7 @@ section.dark{background:#111;color:#fff;border-top:0}
 .steps div{border-top:1px solid var(--ink);padding-top:22px}
 .steps div:before{counter-increment:s;content:"0" counter(s);display:block;font-size:14px;color:var(--muted);margin-bottom:14px}
 .steps .key{border-top-color:var(--accent)}.steps .key h3{color:var(--accent)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.cards.four{grid-template-columns:repeat(4,1fr)}@media(max-width:860px){.cards.four{grid-template-columns:1fr 1fr}}@media(max-width:560px){.cards.four{grid-template-columns:1fr}}
 .cards div{background:var(--soft);padding:32px 28px;border-radius:4px}
 .quote{font:300 clamp(30px,3.4vw,46px)/1.25 var(--fd);max-width:980px;margin:0}
 .quote em{font-style:italic;color:var(--accent)}
@@ -307,7 +307,7 @@ figure.photo{position:relative}
   <div class="w">
     <h2>Как разделить уходящих клиентов <em>по сроку тишины</em></h2>
     <p class="lead">Тому, кто стал отправлять реже, и тому, кто молчит полгода, нужен разный повод вернуться. Вопрос «Что случилось?» мы задали всем, а промокод дали только тем, кто молчит больше трех месяцев, и только во втором письме.</p>
-    <div class="cards">
+    <div class="cards four">
       <div><h3>Реже</h3><p>Еще отправляют, но реже, чем в свой лучший квартал</p></div>
       <div><h3>1–3 месяца</h3><p>Молчат от одного до трех месяцев</p></div>
       <div><h3>3–6 месяцев</h3><p>Молчат от трех до шести месяцев</p></div>
