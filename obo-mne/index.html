@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/lang.js"></script>
 <title>Анастасия Федина · руководитель маркетинга и продукта</title>
-<meta name="description" content="Анастасия Федина: семь лет во главе маркетинга и продукта международной интернет-торговли, до этого Mail.Ru Group и Яндекс. Удержание, новые бренды и сценарии покупки, маркетинг на AI-агентах.">
+<meta name="description" content="Анастасия Федина: семь лет во главе маркетинга и продукта международной интернет-торговли, до этого Mail.Ru Group и Яндекс. Удержание, новые бренды и сценарии покупки, маркетинг на ИИ-агентах.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://fedina-potanina.ru/obo-mne/">
 <link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/obo-mne/">
@@ -25,7 +25,7 @@
  "@context": "https://schema.org",
  "@graph": [
   {"@type": "ProfilePage", "@id": "https://fedina-potanina.ru/obo-mne/#page", "url": "https://fedina-potanina.ru/obo-mne/", "name": "Анастасия Федина · руководитель маркетинга и продукта", "inLanguage": "ru", "dateModified": "2026-12-16T12:00:00+01:00", "isPartOf": {"@id": "https://fedina-potanina.ru/#site"}, "mainEntity": {"@id": "https://fedina-potanina.ru/#founder"}},
-  {"@type": "Person", "@id": "https://fedina-potanina.ru/#founder", "name": "Анастасия Федина", "jobTitle": "Руководитель маркетинга и продукта, AI-first Growth Marketing", "url": "https://fedina-potanina.ru/obo-mne/", "email": "mailto:fedina.sabe@gmail.com", "sameAs": ["https://t.me/fablethread", "https://www.linkedin.com/in/anastasia-fedina-49b6a135"], "alumniOf": [{"@type": "Organization", "name": "Яндекс"}, {"@type": "Organization", "name": "Mail.Ru Group"}, {"@type": "CollegeOrUniversity", "name": "Государственный университет управления"}], "knowsLanguage": ["ru", "en", "es"], "knowsAbout": ["управление продуктом", "маркетинговая стратегия", "удержание клиентов", "программы лояльности", "юнит-экономика", "запуск новых брендов", "AI-агенты в маркетинге", "e-commerce"]},
+  {"@type": "Person", "@id": "https://fedina-potanina.ru/#founder", "name": "Анастасия Федина", "jobTitle": "Руководитель маркетинга и продукта, Growth-маркетинг с ИИ", "url": "https://fedina-potanina.ru/obo-mne/", "email": "mailto:fedina.sabe@gmail.com", "sameAs": ["https://t.me/fablethread", "https://www.linkedin.com/in/anastasia-fedina-49b6a135"], "alumniOf": [{"@type": "Organization", "name": "Яндекс"}, {"@type": "Organization", "name": "Mail.Ru Group"}, {"@type": "CollegeOrUniversity", "name": "Государственный университет управления"}], "knowsLanguage": ["ru", "en", "es"], "knowsAbout": ["управление продуктом", "маркетинговая стратегия", "удержание клиентов", "программы лояльности", "юнит-экономика", "запуск новых брендов", "ИИ-агенты в маркетинге", "e-commerce"]},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://fedina-potanina.ru/"}, {"@type": "ListItem", "position": 2, "name": "Обо мне", "item": "https://fedina-potanina.ru/obo-mne/"}]}
  ]
 }</script>
@@ -151,7 +151,83 @@ figure.photo{position:relative}
 .chat .note{position:relative;font:400 12px var(--fm);color:#8A8A99;margin-top:8px}
 .rev{opacity:0;transform:translateY(22px);transition:1s cubic-bezier(.2,.7,.1,1)}.rev.on{opacity:1;transform:none}
 @media(max-width:860px){.chip{font-size:11px;padding:7px 12px 7px 9px}.finds{left:4%;right:4%;top:auto;bottom:5%;max-width:none}.find:nth-child(n+3){display:none}.ai{grid-template-columns:1fr;gap:30px}}
-</style>
+/*chrome*/
+/* --- site header & footer --- */
+.hero .lang,main>.lang{display:none}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+header.site.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 30px -22px rgba(30,25,60,.35)}
+header.site .in{max-width:1240px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;gap:28px}
+header.site a{text-decoration:none;color:var(--ink)}
+header.site .brand{display:flex;flex-direction:column;line-height:1.1;font:500 18px 'Geist',sans-serif;letter-spacing:-.02em;white-space:nowrap}
+header.site .brand small{font:400 11px var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+header.site .menu{display:flex;align-items:center;gap:4px;margin-left:auto;font-size:15px}
+header.site .menu>a,header.site .dd-nav>button{padding:9px 14px;border-radius:999px;transition:background .15s}
+header.site .menu>a:hover,header.site .dd-nav>button:hover,header.site .dd-nav.open>button{background:var(--soft)}
+header.site .menu>a[aria-current]{background:var(--soft)}
+.dd-nav{position:relative}
+.dd-nav>button{display:flex;align-items:center;gap:6px;border:0;background:none;font:inherit;color:var(--ink);cursor:pointer}
+.dd-nav>button svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .2s}
+.dd-nav.open>button svg{transform:rotate(180deg)}
+.dd-nav .panel{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);width:min(560px,92vw);display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 60px -20px rgba(30,25,60,.3);opacity:0;visibility:hidden;transition:.18s}
+.dd-nav.open .panel{opacity:1;visibility:visible;transform:translateX(-50%)}
+.dd-nav .panel a{display:block;padding:14px 16px;border-radius:14px;transition:background .15s}
+.dd-nav .panel a:hover,.dd-nav .panel a[aria-current]{background:var(--soft)}
+.dd-nav .panel b{display:block;font-weight:500;font-size:16px;margin-bottom:2px}
+.dd-nav .panel span{font-size:13px;color:var(--muted)}
+.dd-nav .panel a:nth-child(1) b{color:#6B5BFF}
+header.site .right{display:flex;align-items:center;gap:14px}
+header.site .langs{display:flex;gap:2px;font:500 12px var(--fm);letter-spacing:.06em}
+header.site .langs a,header.site .langs span{padding:6px 8px;border-radius:999px;color:var(--muted)}
+header.site .langs span{color:var(--ink);background:rgba(17,17,17,.07)}
+header.site .cta{background:var(--ink);color:#fff!important;padding:10px 20px;border-radius:999px;font-size:15px;font-weight:500;white-space:nowrap;transition:background .15s}
+header.site .cta:hover{background:var(--accent)}
+.burger{display:none;width:42px;height:42px;border:0;border-radius:50%;background:var(--soft);cursor:pointer;position:relative}
+.burger i{position:absolute;left:12px;right:12px;height:1.6px;background:var(--ink);transition:.2s}
+.burger i:first-child{top:16px}.burger i:last-child{top:24px}
+header.site.open .burger i:first-child{top:20px;transform:rotate(45deg)}
+header.site.open .burger i:last-child{top:20px;transform:rotate(-45deg)}
+@media(max-width:980px){
+ header.site .in{padding:10px 20px;gap:12px;flex-wrap:wrap}
+ header.site .right{margin-left:auto}
+ header.site .langs{display:none}
+ .burger{display:block}
+ header.site .menu{display:none;order:9;width:100%;flex-direction:column;align-items:stretch;margin:6px 0 10px;font-size:18px}
+ header.site.open .menu{display:flex}
+ header.site.open .langs{display:flex;order:10;width:100%;padding-bottom:10px}
+ .dd-nav>button{width:100%;justify-content:space-between}
+ .dd-nav .panel{position:static;transform:none!important;width:auto;grid-template-columns:1fr;box-shadow:none;border:0;padding:0 0 0 8px;display:none;opacity:1;visibility:visible}
+ .dd-nav.open .panel{display:grid}
+}
+@media(max-width:420px){header.site .cta{padding:9px 14px;font-size:14px}header.site .brand small{display:none}}
+
+footer.site{border-top:1px solid var(--line);background:var(--soft);color:var(--muted);font-size:15px;padding:0;display:block}
+footer.site .in{max-width:1180px;margin:0 auto;padding:64px 32px 36px}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer.site .brand{font:500 22px 'Geist',sans-serif;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+footer.site .about p{margin:0 0 18px;max-width:300px;line-height:1.5}
+footer.site h4{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:4px 0 16px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer.site a{color:var(--ink);text-decoration:none;margin:0}
+footer.site a:hover{color:var(--accent)}
+footer.site .cta{display:inline-block;background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-weight:500}
+footer.site .cta:hover{background:var(--accent);color:#fff}
+footer.site .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;border-top:1px solid #E2DFD9;margin-top:48px;padding-top:22px;font-size:13px}
+@media(max-width:860px){footer.site .cols{grid-template-columns:1fr 1fr;gap:32px}footer.site .about{grid-column:1/-1}footer.site .in{padding:48px 20px 28px}}
+footer.site div{display:block;row-gap:0}
+footer.site .cols{display:grid}
+footer.site .bottom{display:flex}
+footer.site .about .brand{font-size:22px}
+header.site .langs{position:static}
+.burger{flex:none}
+header.site .menu .m-cta{display:none}
+@media(max-width:980px){
+ header.site .in{flex-wrap:wrap}
+ header.site .right .cta{display:none}
+ header.site .brand{font-size:17px}
+ header.site.open .langs{order:0;width:auto;padding:0}
+ header.site .menu .m-cta{display:block;margin-top:10px;text-align:center;background:var(--ink);color:#fff;border-radius:999px;padding:13px 20px;font-weight:500}
+}
+/*/chrome*/</style>
 
 <style>
 header.top .nav a{margin-left:26px}
@@ -208,25 +284,55 @@ header.top .nav a{margin-left:26px}
 <script src="/consent.js" defer></script>
 </head>
 <body>
-
+<header class="site" id="top">
+  <div class="in">
+    <a class="brand" href="/">Анастасия Федина<small>маркетинг для бизнеса</small></a>
+    <nav class="menu" aria-label="Меню">
+      <div class="dd-nav">
+        <button type="button" aria-expanded="false" aria-haspopup="true">Услуги <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="panel">
+          <a href="/#konsultaciya"><b>Консультация</b><span>час разбора вашей ситуации</span></a>
+          <a href="/marketingovyj-audit/"><b>Маркетинговый аудит</b><span>6 недель: нахожу, где теряются деньги, и исправляю</span></a>
+          <a href="/vedenie-marketinga/"><b>Ведение маркетинга</b><span>веду маркетинг вашей компании постоянно</span></a>
+          <a href="/samoobuchayushchijsya-marketing/"><b>Самообучающийся маркетинг на ИИ-агентах</b><span>система на ваших цифрах</span></a>
+        </div>
+      </div>
+      <a href="/#kejsy">Кейсы</a>
+      <a href="/blog/">Блог</a>
+      <a href="/obo-mne/" aria-current="page">Обо мне</a>
+      <a class="m-cta" href="/#anketa">Обсудить задачу</a>
+    </nav>
+    <div class="right">
+      <nav class="langs lang" aria-label="Язык"><span>RU</span><a href="https://fedina-potanina.com/en/about/" hreflang="en" lang="en">EN</a><a href="https://fedina-potanina.com/es/sobre-mi/" hreflang="es" lang="es">ES</a></nav>
+      <a class="cta" href="/#anketa">Обсудить задачу</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
 
 <main>
 <div class="hero me">
   <canvas id="aurora" aria-hidden="true"></canvas>
-  <nav class="lang" aria-label="Язык"><span>RU</span><a href="https://fedina-potanina.com/en/about/" hreflang="en" lang="en">EN</a><a href="https://fedina-potanina.com/es/sobre-mi/" hreflang="es" lang="es">ES</a></nav>
-  <div class="w narrow">
-    <h1>Анастасия <span class="grad">Федина</span></h1>
-    <p class="role">Руководитель маркетинга и продукта,<br>AI-first Growth Marketing</p>
+  <style>.hero.me{background:#F1EEFF;text-align:left;padding:72px 0}.hero.me canvas{display:none}.me-ed{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:64px;align-items:end;max-width:1080px}.me-ed img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:4px}.me-ed .me-k{font:500 12px var(--fm);letter-spacing:.12em;text-transform:uppercase;color:#6B5BFF;margin:0 0 18px}.me-ed h1{font-size:clamp(48px,6vw,88px);line-height:.98;margin:0 0 20px;color:#111}.me-ed h1 .grad{background:none;-webkit-text-fill-color:#111;color:#111}.me-ed .role{font:400 clamp(20px,2vw,24px)/1.35 var(--fd);color:#333;margin:0 0 28px}.me-ed .facts{border-top:1px solid #DCD6FA;padding-top:18px;margin:0 0 30px;font-size:16px;color:#55514a;max-width:none}.me-ed .btn-me{display:inline-flex;align-items:center;gap:10px;background:#6B5BFF;color:#fff;text-decoration:none;border-radius:999px;padding:18px 32px;font-weight:600;font-size:18px;box-shadow:0 10px 24px -8px rgba(107,91,255,.55);transition:transform .15s,box-shadow .15s,background .15s}.btn-me i{font-style:normal;transition:transform .15s}.btn-me:hover{background:#5A4AF0;transform:translateY(-2px);box-shadow:0 14px 28px -8px rgba(107,91,255,.6)}.btn-me:hover i{transform:translateX(4px)}@media(max-width:860px){.hero.me{padding:40px 0 48px}.me-ed{grid-template-columns:1fr;gap:28px}.me-ed img{max-width:300px}}</style>
+  <div class="w me-ed">
+    <img src="/img/anastasia-fedina.jpg" alt="Анастасия Федина" width="375" height="500">
+    <div>
+      <p class="me-k">обо мне</p>
+      <h1>Анастасия <span class="grad">Федина</span></h1>
+      <p class="role">Руководитель маркетинга и продукта,<br>Growth-маркетинг с ИИ</p>
+      <p class="facts">20 лет в маркетинге · 7 лет руководила маркетингом и продуктом · раньше Яндекс и Mail.Ru Group</p>
+      <a class="btn-me" href="/#anketa">Разобрать мой маркетинг <i>→</i></a>
+    </div>
   </div>
 </div>
 
 <section class="prose">
   <div class="w narrow">
-    <p>Семь лет я руководила маркетингом и продуктом в группе из трех брендов международной интернет-торговли. Я пришла в начале 2019 года, когда маркетинг в компании только начали собирать, и к концу года возглавила его. Посылок к 2025 году стало в 2,5 раза больше, чем в 2018-м, до моего прихода, а 2025 год стал рекордным за всю историю компании. Компания пережила ковид и санкции, а в 2026 году меньше чем за год я перекрыла объем ушедшего крупного оптового клиента: посылок, которые клиенты заказали на склад, стало больше, чем в рекордном 2025-м. С компанией на следующий год оставались 96% оптовых клиентов.</p>
-    <p>Два бренда из трех я запустила с нуля, и один из них вырос до 65% отправлений группы. Продакт-менеджера в компании не было, поэтому продукт я тоже вела сама: новые главные страницы сайтов, переработанный личный кабинет, программа лояльности со статусами, кешбэком и достижениями, а из новых сценариев покупки аукционы eBay и заказ с доставкой одной покупкой. Доля клиентов, которые возвращаются в течение года, выросла на 13 процентных пунктов: с 36% в 2018 году до 49% в 2025-м. Вторую посылку в первый год стали отправлять 48% новых клиентов, на 10 пунктов больше, чем до моего прихода.</p>
-    <p>Деньги часто теряются в самом конце, на оплате. Я показала на странице оплаты в личном кабинете курс, все комиссии и итоговую сумму, и доля успешных платежей выросла с 56% до 69%, а доля отказов снизилась с 29% до 19%. Для перепродавцов сделала отдельную регистрацию и обучение: начав работать, такой клиент отправлял в 3,5 раза больше посылок, чем частный.</p>
+    <p>Семь лет я руководила маркетингом и продуктом в группе из трех брендов международной интернет-торговли. Я пришла в начале 2019 года, когда маркетинг в компании только начали собирать, и к концу года возглавила его. Посылок к 2025 году стало в 2,5 раза больше, чем в 2018-м, до моего прихода, а 2025 год стал рекордным за всю историю компании. Компания пережила ковид и санкции. В 2026 году ушел крупный оптовый клиент, и меньше чем за год я перекрыла его объем: клиенты заказали на склад больше посылок, чем в рекордном 2025-м. С компанией на следующий год оставались 96% оптовых клиентов.</p>
+    <p>Два бренда из трех я запустила с нуля, и один из них вырос до 65% посылок компании. Продакт-менеджера в компании не было, поэтому продукт я тоже вела сама: новые главные страницы сайтов, переработанный личный кабинет, программа лояльности со статусами, кешбэком и достижениями, а из новых сценариев покупки аукционы eBay и заказ с доставкой одной покупкой. Доля клиентов, которые возвращаются в течение года, выросла на 13 процентных пунктов: с 36% в 2018 году до 49% в 2025-м. Вторую посылку в первый год стали отправлять 48% новых клиентов, на 10 пунктов больше, чем до моего прихода.</p>
+    <p>Деньги часто теряются в самом конце, на оплате. Я показала на странице оплаты в личном кабинете курс, все комиссии и итоговую сумму, и доля успешных платежей выросла с 56% до 69%, а доля отказов снизилась с 29% до 19%. Для реселлеров (тех, кто покупает для перепродажи) сделала отдельную регистрацию и обучение: начав работать, такой клиент отправлял в 3,5 раза больше посылок, чем частный.</p>
     <p>Мне всегда доставались продукты, которые сложно продвигать: в Mail.Ru Group бесплатная почта, где ценность неосязаема, облачное хранилище, которое вышло на рынок позже Яндекс Диска, Google Drive и iCloud, а потом международная доставка, где клиенту сначала нужно объяснить, что это и зачем.</p>
-    <p>Для меня маркетинг это система: гипотезы, которые мы проверяем, и проверенные шаги, которым следуем. Задачу я считаю сделанной, когда она сработала на цифрах, а не когда показана презентация. За последний год я внедрила AI-агентов в маркетинг и научила команду ставить им задачи. Сбор данных, анализ, сверки, отчеты, рассылки по клиентам, статьи для SEO, посты для SMM делали агенты, а часы, которые уходили на эту рутину, команда тратила на гипотезы, разбор клиентов и стратегию. Только на сборе данных и отчетах это экономило до 8 человеко-часов в неделю. Посты собирала и публиковала система, которую я создала, а лендинги и рассылки агенты делали по моим правилам: в стиле бренда и с проверкой фактов.</p>
+    <p>Для меня маркетинг это система: гипотезы, которые мы проверяем, и проверенные шаги, которым следуем. Задачу я считаю сделанной, когда она сработала на цифрах, а не когда показана презентация. За последний год я внедрила ИИ-агентов в маркетинг и научила команду ставить им задачи. Сбор данных, сверки, отчеты, рассылки по клиентам, статьи для SEO, посты для SMM готовили агенты, а часы, которые уходили на эту рутину, команда тратила на гипотезы, разбор клиентов и стратегию. Только на сборе данных и отчетах это экономило до 8 человеко-часов в неделю. Посты собирала и публиковала система, которую я создала, а лендинги и рассылки агенты делали по моим правилам: в стиле бренда и с проверкой фактов.</p>
     <p>Если вам нужен человек, который разберется, разметит, откопает, посчитает, запустит, измерит, отключит, сэкономит, вырастит и внедрит в вашу работу ИИ, это я.</p>
   </div>
 </section>
@@ -235,10 +341,10 @@ header.top .nav a{margin-left:26px}
   <div class="w narrow">
     <h2>Что умею</h2>
     <p><b>Привлечение.</b> Реклама в Яндекс Директе, VK, Google Ads, Meta* (Facebook и Instagram) и Telegram Ads, ретаргетинг, посевы в Telegram-каналах, работа с блогерами, партнерские программы, SEO, ASO и PR. Медиапланирование, управление бюджетом, командой и подрядчиками, креативы и брифы на дизайн и видео.</p>
-    <p><b>Аналитика.</b> Разметка трафика, сквозная аналитика, в том числе в Roistat, расчет CAC, LTV и ROMI, когортный анализ, A/B-тесты. Google Таблицы. SQL-запросы и дашборды с помощью AI.</p>
+    <p><b>Аналитика.</b> Разметка трафика, сквозная аналитика, в том числе в Roistat, расчет CAC, LTV и ROMI, когортный анализ, A/B-тесты. Google Таблицы. SQL-запросы и дашборды с помощью ИИ.</p>
     <p><b>Удержание.</b> CRM-маркетинг: сегментация базы, автоматические цепочки писем, <a href="/blog/kak-vernut-klientov/">реактивация</a> и программы лояльности. Воронки и автоворонки, чат-боты в Telegram.</p>
-    <p><b>Продукт.</b> Custdev, CJM и JTBD, опросы клиентов, анализ конкурентов. Roadmap, бэклог, прототипы в Figma и с помощью AI-агентов, PRD и user stories, Agile и Scrum. Позиционирование, ценообразование и ценовые тесты, запуск новых брендов.</p>
-    <p><b>Своими руками.</b> Верстка сайтов, лендингов и писем (HTML, CSS). Системы AI-агентов для контента, рассылок, аналитики и автоматизации процессов.</p>
+    <p><b>Продукт.</b> Custdev, CJM и JTBD, опросы клиентов, анализ конкурентов. Roadmap, бэклог, прототипы в Figma и с помощью ИИ-агентов, PRD и user stories, Agile и Scrum. Позиционирование, ценообразование и ценовые тесты, запуск новых брендов.</p>
+    <p><b>Своими руками.</b> Верстка сайтов, лендингов и писем (HTML, CSS). Системы ИИ-агентов для контента, рассылок, аналитики и автоматизации процессов.</p>
     <p class="note" style="font-size:15px;color:#777">* Meta признана в России экстремистской организацией и запрещена.</p>
   </div>
 </section>
@@ -256,12 +362,50 @@ header.top .nav a{margin-left:26px}
 
 <section class="prose final-me">
   <div class="w narrow">
-    <p>Консультация стоит 15 000 ₽ за час, записаться можно <a href="/#anketa">через форму на главной</a>. Удобнее всего написать мне в <a href="https://t.me/fablethread">Telegram</a> или на <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
+    <p>Начните с консультации за 14 990 ₽: записаться на нее можно <a href="/#anketa">через форму на главной</a>. Если после нее вы закажете аудит, ведение или настройку самообучающегося маркетинга, я вычту 11 542 ₽ (77% стоимости консультации) из первого счета. Если нужно, чтобы маркетингом занималась я, смотрите <a href="/marketingovyj-audit/">аудит с внедрением</a> и <a href="/vedenie-marketinga/">ведение маркетинга</a>. Удобнее всего написать мне в <a href="https://t.me/fablethread">Telegram</a> или на <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
   </div>
 </section>
 </main>
 
-<footer><div><a href="https://t.me/fablethread">Telegram</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a><a href="/">Маркетинговый аудит</a><a href="/samoobuchayushchijsya-marketing/">Самообучающийся маркетинг</a><a href="/blog/">Блог</a></div><span>© 2026 Федина-Потанина</span><span style="width:100%;font-size:13px">Чтобы считать заходы, сайт использует Яндекс Метрику и ее cookie, но только с вашего согласия.</span></footer>
+<footer class="site">
+  <div class="in">
+    <div class="cols">
+      <div class="about">
+        <p class="brand">Анастасия Федина</p>
+        <p>Консультации по маркетингу и ведение маркетинга для малого и среднего бизнеса. Удаленно по всей России.</p>
+        <a class="cta" href="/#anketa">Обсудить задачу</a>
+      </div>
+      <div>
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="/#konsultaciya">Консультация</a></li>
+          <li><a href="/marketingovyj-audit/">Маркетинговый аудит</a></li>
+          <li><a href="/vedenie-marketinga/">Ведение маркетинга</a></li>
+          <li><a href="/samoobuchayushchijsya-marketing/">Самообучающийся маркетинг на ИИ-агентах</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Материалы</h4>
+        <ul>
+          <li><a href="/#kejsy">Кейсы</a></li>
+          <li><a href="/blog/">Блог</a></li>
+          <li><a href="/obo-mne/">Обо мне</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Связаться</h4>
+        <ul>
+          <li><a href="https://t.me/fablethread">Telegram</a></li>
+          <li><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Анастасия Федина · маркетинг для малого и среднего бизнеса</span>
+      <span>Чтобы считать посещения, сайт использует Яндекс Метрику и ее cookie, но только с вашего согласия.</span>
+    </div>
+  </div>
+</footer>
 <script>
 (function(){const c=document.getElementById('aurora'),x=c.getContext('2d');let w,h,t0=performance.now();
 function rs(){w=c.width=c.offsetWidth*devicePixelRatio;h=c.height=c.offsetHeight*devicePixelRatio}rs();addEventListener('resize',rs);
@@ -271,5 +415,6 @@ B.forEach((b,i)=>{const cx=w*(b.ox+.12*Math.sin(k*b.sx+i)),cy=h*(b.oy+.12*Math.c
 const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,`rgba(${b.c},.55)`);g.addColorStop(1,`rgba(${b.c},0)`);x.fillStyle=g;x.fillRect(0,0,w,h)});
 requestAnimationFrame(f)}requestAnimationFrame(f)})();
 </script>
+<script src="/hubnav.js" defer></script>
 </body>
 </html>

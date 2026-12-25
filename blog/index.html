@@ -255,14 +255,185 @@ figure.photo{position:relative}
 .form.sent .msg-ok{display:block}.form.err .msg-err{display:block}
 .alt{margin-top:26px;color:var(--muted);font-size:16px}
 @media(max-width:860px){.price .offer,.form .row2{grid-template-columns:1fr}.lang{top:14px;right:12px}}
-</style>
+
+/* --- hub (главная-витрина) --- */
+.hub-hero{padding:96px 32px 84px}
+.hub-hero h1{font-size:clamp(38px,6.4vw,92px);max-width:1100px;margin:22px auto 26px}
+.hub-hero p{max-width:720px}
+.creds{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
+.creds span{background:rgba(255,255,255,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(17,17,17,.07);border-radius:999px;padding:8px 16px;font-size:15px;color:#333}
+.creds b{font-weight:500;color:var(--ink)}
+.route{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.route .r{--c:#6B5BFF;--bg:#F1EEFF;text-decoration:none;color:inherit;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.route .r2{--c:#E0704F;--bg:#FFEDE6}.route .r3{--c:#2E9E6E;--bg:#E3F5EC}.route .r0{--c:#5E5E5E;--bg:var(--soft)}
+.route .r:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(30,25,60,.35)}
+.route .bad{margin:0;padding:24px 26px 20px;font:400 22px/1.3 var(--fd);letter-spacing:-.02em;flex:1}
+.route .good{margin:0;padding:16px 26px 20px;background:var(--bg);font-size:16px;line-height:1.45;color:#333}
+.route .good b{display:block;font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.route i,.svc .more i,.case .more i,.all i{font-style:normal;display:inline-block;transition:transform .2s;color:var(--c,var(--accent))}
+.route .r:hover i,.svc .more:hover i,.case:hover .more i,.all a:hover i{transform:translateX(4px)}
+.konsult{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center;padding:34px 36px;border-radius:22px;background:linear-gradient(150deg,#F4F1FF,#FFF4F8);border:1px solid rgba(107,91,255,.22);margin-bottom:18px;scroll-margin-top:90px}
+.konsult .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#6B5BFF}
+.konsult .sum{font:400 clamp(44px,5vw,66px)/1 var(--fd);letter-spacing:-.04em;margin-top:12px}
+.konsult .sum small{font:400 18px var(--fb);letter-spacing:0;color:var(--muted);white-space:nowrap}
+.konsult p{margin:0 0 20px;color:#333}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc article{--c:#6B5BFF;--bg:#F1EEFF;display:flex;flex-direction:column;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px 8px 22px 22px;padding:28px 26px 26px;background:#fff;transition:transform .25s,box-shadow .25s}
+.svc article:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px var(--c)}
+.svc .s2{--c:#E0704F;--bg:#FFEDE6}.svc .s3{--c:#2E9E6E;--bg:#E3F5EC}
+.svc .ico{width:48px;height:48px;border-radius:14px;background:var(--c);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 10px 22px -10px var(--c)}
+.svc .ico svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font:400 26px/1.15 var(--fd)!important;letter-spacing:-.03em;margin:0 0 16px}
+.svc dl{margin:0 0 20px;flex:1}
+.svc dt{font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:14px 0 4px}
+.svc dt:first-child{margin-top:0}
+.svc dd{margin:0;color:#444;font-size:16px;line-height:1.5}
+.svc .price-line{background:var(--bg);border-radius:14px;padding:14px 16px;margin-bottom:16px}
+.svc .price-line b{display:block;font:400 24px/1.1 var(--fd);letter-spacing:-.03em}
+.svc .price-line span{display:block;font-size:14px;color:#555;margin-top:4px;line-height:1.4}
+.svc .more{font-weight:500;text-decoration:none;color:var(--c)}
+.vs .me{border-top-color:#A99CFF}
+.vs h3{font-size:clamp(24px,2.2vw,30px)!important}
+.case{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:24px;padding:36px;transition:transform .25s,box-shadow .25s}
+.case:hover{transform:translateY(-3px);box-shadow:0 22px 50px -28px rgba(30,25,60,.4)}
+.case .tag{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#2E9E6E}
+.case h3{font:400 clamp(26px,2.6vw,36px)/1.15 var(--fd)!important;letter-spacing:-.03em;margin:12px 0 14px}
+.case p{margin:0 0 18px;color:#444}
+.case .more{font-weight:500;color:#2E9E6E;--c:#2E9E6E}
+.case-num{background:#E3F5EC;border-radius:18px;padding:26px}
+.case-num .bar{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;margin-bottom:18px}
+.case-num .bar span{grid-column:1/-1;font-size:14px;color:#335}
+.case-num .bar i{display:block;height:14px;border-radius:8px;background:linear-gradient(90deg,#2E9E6E,#6FD3A4);width:var(--v)}
+.case-num .b2 i{background:#B9D9C9}
+.case-num .bar b{font:400 30px/1 var(--fd);letter-spacing:-.03em;color:#1E4D36}
+.case-num small{font:500 11px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#2E9E6E}
+.all{margin:22px 0 0}.all a{font-weight:500;text-decoration:none;--c:var(--accent)}
+.steps.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:980px){.svc{grid-template-columns:1fr}.konsult,.case{grid-template-columns:1fr;gap:24px}}
+@media(max-width:860px){.route{grid-template-columns:1fr}.route .bad{font-size:19px}.hub-hero{padding:56px 20px 56px}.konsult,.case{padding:26px 22px}.steps.three{grid-template-columns:1fr}}
+section[id]{scroll-margin-top:80px}
+
+/* --- blog cards --- */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.post{--c:#E0704F;--bg:#FFEDE6;display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px 8px 22px 22px;padding:28px 28px 24px;transition:transform .25s,box-shadow .25s}
+.post.p2{--c:#6B5BFF;--bg:#F1EEFF}
+.post:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px var(--c)}
+.post .ptag{align-self:flex-start;font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--c);background:var(--bg);border-radius:99px;padding:6px 12px}
+.post h3{font:400 clamp(24px,2.4vw,30px)/1.15 var(--fd);letter-spacing:-.02em;margin:18px 0 12px}
+.post p{margin:0 0 22px;color:var(--muted);font-size:17px;line-height:1.5;flex:1}
+.post .pmeta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--muted)}
+.post .pmeta b{font-weight:500;color:var(--ink)}
+.post .pmeta i{font-style:normal;display:inline-block;color:var(--c);transition:transform .2s}
+.post:hover .pmeta i{transform:translateX(4px)}
+/*chrome*/
+/* --- site header & footer --- */
+.hero .lang,main>.lang{display:none}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+header.site.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 30px -22px rgba(30,25,60,.35)}
+header.site .in{max-width:1240px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;gap:28px}
+header.site a{text-decoration:none;color:var(--ink)}
+header.site .brand{display:flex;flex-direction:column;line-height:1.1;font:500 18px 'Geist',sans-serif;letter-spacing:-.02em;white-space:nowrap}
+header.site .brand small{font:400 11px var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+header.site .menu{display:flex;align-items:center;gap:4px;margin-left:auto;font-size:15px}
+header.site .menu>a,header.site .dd-nav>button{padding:9px 14px;border-radius:999px;transition:background .15s}
+header.site .menu>a:hover,header.site .dd-nav>button:hover,header.site .dd-nav.open>button{background:var(--soft)}
+header.site .menu>a[aria-current]{background:var(--soft)}
+.dd-nav{position:relative}
+.dd-nav>button{display:flex;align-items:center;gap:6px;border:0;background:none;font:inherit;color:var(--ink);cursor:pointer}
+.dd-nav>button svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .2s}
+.dd-nav.open>button svg{transform:rotate(180deg)}
+.dd-nav .panel{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);width:min(560px,92vw);display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 60px -20px rgba(30,25,60,.3);opacity:0;visibility:hidden;transition:.18s}
+.dd-nav.open .panel{opacity:1;visibility:visible;transform:translateX(-50%)}
+.dd-nav .panel a{display:block;padding:14px 16px;border-radius:14px;transition:background .15s}
+.dd-nav .panel a:hover,.dd-nav .panel a[aria-current]{background:var(--soft)}
+.dd-nav .panel b{display:block;font-weight:500;font-size:16px;margin-bottom:2px}
+.dd-nav .panel span{font-size:13px;color:var(--muted)}
+.dd-nav .panel a:nth-child(1) b{color:#6B5BFF}
+header.site .right{display:flex;align-items:center;gap:14px}
+header.site .langs{display:flex;gap:2px;font:500 12px var(--fm);letter-spacing:.06em}
+header.site .langs a,header.site .langs span{padding:6px 8px;border-radius:999px;color:var(--muted)}
+header.site .langs span{color:var(--ink);background:rgba(17,17,17,.07)}
+header.site .cta{background:var(--ink);color:#fff!important;padding:10px 20px;border-radius:999px;font-size:15px;font-weight:500;white-space:nowrap;transition:background .15s}
+header.site .cta:hover{background:var(--accent)}
+.burger{display:none;width:42px;height:42px;border:0;border-radius:50%;background:var(--soft);cursor:pointer;position:relative}
+.burger i{position:absolute;left:12px;right:12px;height:1.6px;background:var(--ink);transition:.2s}
+.burger i:first-child{top:16px}.burger i:last-child{top:24px}
+header.site.open .burger i:first-child{top:20px;transform:rotate(45deg)}
+header.site.open .burger i:last-child{top:20px;transform:rotate(-45deg)}
+@media(max-width:980px){
+ header.site .in{padding:10px 20px;gap:12px;flex-wrap:wrap}
+ header.site .right{margin-left:auto}
+ header.site .langs{display:none}
+ .burger{display:block}
+ header.site .menu{display:none;order:9;width:100%;flex-direction:column;align-items:stretch;margin:6px 0 10px;font-size:18px}
+ header.site.open .menu{display:flex}
+ header.site.open .langs{display:flex;order:10;width:100%;padding-bottom:10px}
+ .dd-nav>button{width:100%;justify-content:space-between}
+ .dd-nav .panel{position:static;transform:none!important;width:auto;grid-template-columns:1fr;box-shadow:none;border:0;padding:0 0 0 8px;display:none;opacity:1;visibility:visible}
+ .dd-nav.open .panel{display:grid}
+}
+@media(max-width:420px){header.site .cta{padding:9px 14px;font-size:14px}header.site .brand small{display:none}}
+
+footer.site{border-top:1px solid var(--line);background:var(--soft);color:var(--muted);font-size:15px;padding:0;display:block}
+footer.site .in{max-width:1180px;margin:0 auto;padding:64px 32px 36px}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer.site .brand{font:500 22px 'Geist',sans-serif;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+footer.site .about p{margin:0 0 18px;max-width:300px;line-height:1.5}
+footer.site h4{font:500 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:4px 0 16px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer.site a{color:var(--ink);text-decoration:none;margin:0}
+footer.site a:hover{color:var(--accent)}
+footer.site .cta{display:inline-block;background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-weight:500}
+footer.site .cta:hover{background:var(--accent);color:#fff}
+footer.site .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;border-top:1px solid #E2DFD9;margin-top:48px;padding-top:22px;font-size:13px}
+@media(max-width:860px){footer.site .cols{grid-template-columns:1fr 1fr;gap:32px}footer.site .about{grid-column:1/-1}footer.site .in{padding:48px 20px 28px}}
+footer.site div{display:block;row-gap:0}
+footer.site .cols{display:grid}
+footer.site .bottom{display:flex}
+footer.site .about .brand{font-size:22px}
+header.site .langs{position:static}
+.burger{flex:none}
+header.site .menu .m-cta{display:none}
+@media(max-width:980px){
+ header.site .in{flex-wrap:wrap}
+ header.site .right .cta{display:none}
+ header.site .brand{font-size:17px}
+ header.site.open .langs{order:0;width:auto;padding:0}
+ header.site .menu .m-cta{display:block;margin-top:10px;text-align:center;background:var(--ink);color:#fff;border-radius:999px;padding:13px 20px;font-weight:500}
+}
+/*/chrome*/</style>
 <script src="/consent.js" defer></script>
 </head>
 <body>
+<header class="site" id="top">
+  <div class="in">
+    <a class="brand" href="/">Анастасия Федина<small>маркетинг для бизнеса</small></a>
+    <nav class="menu" aria-label="Меню">
+      <div class="dd-nav">
+        <button type="button" aria-expanded="false" aria-haspopup="true">Услуги <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="panel">
+          <a href="/#konsultaciya"><b>Консультация</b><span>час разбора вашей ситуации</span></a>
+          <a href="/marketingovyj-audit/"><b>Маркетинговый аудит</b><span>6 недель: нахожу, где теряются деньги, и исправляю</span></a>
+          <a href="/vedenie-marketinga/"><b>Ведение маркетинга</b><span>веду маркетинг вашей компании постоянно</span></a>
+          <a href="/samoobuchayushchijsya-marketing/"><b>Самообучающийся маркетинг на ИИ-агентах</b><span>система на ваших цифрах</span></a>
+        </div>
+      </div>
+      <a href="/#kejsy">Кейсы</a>
+      <a href="/blog/" aria-current="page">Блог</a>
+      <a href="/obo-mne/">Обо мне</a>
+      <a class="m-cta" href="/#anketa">Обсудить задачу</a>
+    </nav>
+    <div class="right">
+      <nav class="langs lang" aria-label="Язык"><span>RU</span><a href="https://fedina-potanina.com/en/blog/" hreflang="en" lang="en">EN</a><a href="https://fedina-potanina.com/es/blog/" hreflang="es" lang="es">ES</a></nav>
+      <a class="cta" href="/#anketa">Обсудить задачу</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
 <main>
 <div class="hero">
   <canvas id="aurora" aria-hidden="true"></canvas>
-  <nav class="lang" aria-label="Язык"><span>RU</span><a href="https://fedina-potanina.com/en/blog/" hreflang="en" lang="en">EN</a><a href="https://fedina-potanina.com/es/blog/" hreflang="es" lang="es">ES</a></nav>
   <div class="kicker">блог</div>
   <h1>Блог о маркетинге<br><span class="grad">с ИИ</span></h1>
   <p>Пишу о том, что проверила на реальных цифрах: как ИИ помогает в маркетинге, что работает в рассылках, SEO и аналитике.</p>
@@ -270,15 +441,53 @@ figure.photo{position:relative}
 
 <section>
   <div class="w">
-    <div class="list">
-      <div><h3><a href="/blog/kak-vernut-klientov/">Как вернуть клиентов, которые перестали покупать: кейс с письмом «что случилось?»</a></h3><p>Как найти тех, кто уходит, что им написать и что показало сравнение между теми, кто вступил в диалог, и теми, кто промолчал. 23 декабря 2026.</p></div>
-      <div><h3><a href="/blog/ii-v-marketinge/">ИИ в маркетинге: что он умеет на практике и как его внедрить</a></h3><p>Что уже можно отдать ИИ-агентам, где они ошибаются и как внедрить ИИ в маркетинг небольшой компании по шагам. 17 декабря 2026.</p></div>
+    <div class="posts">
+      <a class="post p1" href="/blog/kak-vernut-klientov/"><span class="ptag">Кейс</span><h3>Как вернуть клиентов, которые перестали покупать: кейс с письмом «что случилось?»</h3><p>Как найти тех, кто уходит, что им написать и что показало сравнение между теми, кто вступил в диалог, и теми, кто промолчал.</p><span class="pmeta"><time datetime="2026-12-23">23 декабря 2026</time><b>Читать <i>→</i></b></span></a>
+      <a class="post p2" href="/blog/ii-v-marketinge/"><span class="ptag">Статья</span><h3>ИИ в маркетинге: что он умеет на практике и как его внедрить</h3><p>Что уже можно отдать ИИ-агентам, где они ошибаются и как внедрить ИИ в маркетинг небольшой компании по шагам.</p><span class="pmeta"><time datetime="2026-12-17">17 декабря 2026</time><b>Читать <i>→</i></b></span></a>
     </div>
   </div>
 </section>
 </main>
 
-<footer><div><a href="/">Маркетинговый аудит</a><a href="/vedenie-marketinga/">Ведение маркетинга</a><a href="/samoobuchayushchijsya-marketing/">Самообучающийся маркетинг</a><a href="/obo-mne/">Обо мне</a><a href="https://t.me/fablethread">Telegram</a><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></div><span>© 2026 Федина-Потанина</span><span style="width:100%;font-size:13px">Чтобы считать заходы, сайт использует Яндекс Метрику и ее cookie, но только с вашего согласия.</span></footer>
+<footer class="site">
+  <div class="in">
+    <div class="cols">
+      <div class="about">
+        <p class="brand">Анастасия Федина</p>
+        <p>Консультации по маркетингу и ведение маркетинга для малого и среднего бизнеса. Удаленно по всей России.</p>
+        <a class="cta" href="/#anketa">Обсудить задачу</a>
+      </div>
+      <div>
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="/#konsultaciya">Консультация</a></li>
+          <li><a href="/marketingovyj-audit/">Маркетинговый аудит</a></li>
+          <li><a href="/vedenie-marketinga/">Ведение маркетинга</a></li>
+          <li><a href="/samoobuchayushchijsya-marketing/">Самообучающийся маркетинг на ИИ-агентах</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Материалы</h4>
+        <ul>
+          <li><a href="/#kejsy">Кейсы</a></li>
+          <li><a href="/blog/">Блог</a></li>
+          <li><a href="/obo-mne/">Обо мне</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Связаться</h4>
+        <ul>
+          <li><a href="https://t.me/fablethread">Telegram</a></li>
+          <li><a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Анастасия Федина · маркетинг для малого и среднего бизнеса</span>
+      <span>Чтобы считать посещения, сайт использует Яндекс Метрику и ее cookie, но только с вашего согласия.</span>
+    </div>
+  </div>
+</footer>
 
 <script>
 if (location.protocol === 'http:' && location.hostname === 'localhost') {
@@ -296,8 +505,9 @@ B.forEach((b,i)=>{const cx=w*(b.ox+.12*Math.sin(k*b.sx+i)),cy=h*(b.oy+.12*Math.c
 const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,`rgba(${b.c},.55)`);g.addColorStop(1,`rgba(${b.c},0)`);x.fillStyle=g;x.fillRect(0,0,w,h)});
 requestAnimationFrame(f)}requestAnimationFrame(f)})();
 // finds sequence
-(function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});io.observe(document.querySelector('figure.photo'))})();
+(function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});const ph=document.querySelector('figure.photo');if(ph)io.observe(ph)})();
 </script>
 <script src="/form.js" defer></script>
+<script src="/hubnav.js" defer></script>
 </body>
 </html>

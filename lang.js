@@ -5,7 +5,8 @@
   var RU_H = 'https://fedina-potanina.ru', COM_H = 'https://fedina-potanina.com';
   var PAGES = [
     { ru: RU_H + '/', en: COM_H + '/en/', es: COM_H + '/es/' },
-    { ru: RU_H + '/obo-mne/', en: COM_H + '/en/about/', es: COM_H + '/es/sobre-mi/' }
+    { ru: RU_H + '/obo-mne/', en: COM_H + '/en/about/', es: COM_H + '/es/sobre-mi/' },
+    { ru: RU_H + '/marketingovyj-audit/', en: COM_H + '/en/marketing-audit/', es: COM_H + '/es/auditoria-de-marketing/' }
   ];
   var RU = ['RU', 'BY', 'KZ', 'KG', 'AM', 'UZ', 'TJ', 'AZ', 'MD', 'TM'];
   var ES = ['ES', 'MX', 'AR', 'CO', 'CL', 'PE', 'VE', 'EC', 'GT', 'CU', 'BO', 'DO', 'HN',

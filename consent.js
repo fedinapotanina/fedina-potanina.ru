@@ -26,8 +26,8 @@
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text) x.textContent = text; return x; }
   function show() {
     var css = document.createElement('style');
-    css.textContent = '.cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:720px;margin:0 auto;background:#fff;border:1px solid #E7E5E1;border-radius:16px;box-shadow:0 20px 60px rgba(20,15,50,.18);padding:18px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font:400 15px/1.5 "Golos Text",sans-serif;color:#111}' +
-      '.cc p{margin:0;flex:1 1 320px}.cc .b{display:flex;gap:10px}.cc button{font:500 15px "Golos Text",sans-serif;border-radius:999px;padding:10px 20px;cursor:pointer;border:1px solid #111;background:#fff;color:#111}.cc button.y{background:#111;color:#fff}';
+    css.textContent = '.cc{position:fixed;left:0;right:0;bottom:0;z-index:50;max-width:none;margin:0;background:#fff;border-top:1px solid #E7E5E1;border-radius:0;box-shadow:0 -8px 30px rgba(20,15,50,.08);padding:10px max(16px,calc(50vw - 560px));display:flex;gap:16px;align-items:center;flex-wrap:wrap;font:400 14px/1.45 "Golos Text",sans-serif;color:#111}' +
+      '.cc p{margin:0;flex:1 1 320px}.cc .b{display:flex;gap:10px}.cc button{font:500 14px "Golos Text",sans-serif;border-radius:999px;padding:8px 18px;cursor:pointer;border:1px solid #111;background:#fff;color:#111}.cc button.y{background:#111;color:#fff}';
     document.head.appendChild(css);
     var d = el('div', 'cc');
     d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Cookies');

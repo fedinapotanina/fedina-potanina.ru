@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://fedina-potanina.ru/</loc><lastmod>2026-12-21</lastmod>
+  <url><loc>https://fedina-potanina.ru/</loc><lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/"/>
+  </url>
+  <url><loc>https://fedina-potanina.ru/marketingovyj-audit/</loc><lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/marketingovyj-audit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fedina-potanina.com/en/marketing-audit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fedina-potanina.com/es/auditoria-de-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fedina-potanina.com/en/marketing-audit/"/>
   </url>
   <url><loc>https://fedina-potanina.ru/obo-mne/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/obo-mne/"/>
