@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <link rel="preload" as="image" href="/img/abs3.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Geologica:wght@400;500&family=Golos+Text:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -31,7 +31,7 @@
   {"@type": "Service", "@id": "https://fedina-potanina.ru/samoobuchayushchijsya-marketing/#service", "name": "Настройка самообучающегося маркетинга", "serviceType": "Автоматизация маркетинга с ИИ", "description": "Настройка системы, которая проверяет SEO, рассылки, посты и лендинги на цифрах бизнеса и предлагает правила. В работу идут только те, что я проверила. Модули по отдельности или вместе с общим журналом гипотез.", "provider": {"@id": "https://fedina-potanina.ru/#org"}, "areaServed": ["RU", "Worldwide"], "audience": {"@type": "BusinessAudience", "name": "Малый и средний бизнес"}},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://fedina-potanina.ru/"}, {"@type": "ListItem", "position": 2, "name": "Самообучающийся маркетинг", "item": "https://fedina-potanina.ru/samoobuchayushchijsya-marketing/"}]},
   {"@type": "FAQPage", "mainEntity": [
-   {"@type": "Question", "name": "Что такое самообучающийся маркетинг?", "acceptedAnswer": {"@type": "Answer", "text": "Самообучающийся маркетинг это система, которая после каждого действия записывает, чего ждали, через 2–4 недели сверяет результат с цифрами и предлагает правила: что делать дальше, а что перестать делать. В работу правило идет после моей проверки. Так маркетинг опирается на ваши данные, а не на чужие советы."}},
+   {"@type": "Question", "name": "Что такое самообучающийся маркетинг?", "acceptedAnswer": {"@type": "Answer", "text": "Самообучающийся маркетинг это система, которая после каждого действия записывает, чего ждали, через 2–4 недели сверяет результат с цифрами и предлагает правила: что делать дальше, а что перестать делать. В работу правило идет после моей проверки. Так маркетинг опирается на ваши данные."}},
    {"@type": "Question", "name": "Сколько стоит настройка самообучающегося маркетинга?", "acceptedAnswer": {"@type": "Answer", "text": "Стоимость настройки самообучающегося маркетинга зависит от модулей и от того, где лежат ваши данные. Сумму называю после разбора вашего сайта и каналов."}},
    {"@type": "Question", "name": "Можно ли запустить систему самому, без вас?", "acceptedAnswer": {"@type": "Answer", "text": "Запустить систему самому можно, но без присмотра она учится на шуме: на накрученных реакциях, на сезонных всплесках, на выборке из пяти писем. Я настраиваю, откуда она берет цифры, что считать нормой и какие правила пускать в работу, и проверяю каждое правило до того, как вы по нему действуете."}},
    {"@type": "Question", "name": "Можно ли взять один модуль, например только рассылки?", "acceptedAnswer": {"@type": "Answer", "text": "Да, каждый модуль самообучающегося маркетинга работает отдельно. Все вместе они ведут общий журнал, поэтому видно, как лендинг, письмо и пост работают в одной связке."}},
@@ -414,6 +414,158 @@ header.site .menu .m-cta{display:none}
 }
 /*/chrome*/</style>
 <script src="/consent.js" defer></script>
+<style id="clean">/* 28.12.2026: снимаем «нейрослоп» (список из 20 признаков), сайт остается сиреневым.
+   Оставлено по решению Насти: скругление, тонкая обводка и легкая тень у карточек, стеклянная картинка abs3.jpg.
+   Плюс правки дизайнера (5 быстрых побед + заливка только у главного, цены не рвутся, сиреневые подписи на стекле).
+   Цвет: сплошной сиреневый #6B5BFF и светлый #F1EEFF, без градиентов. Шрифт: только Geist.
+   Подключается последним стилем (id=clean) на всех страницах через apply_chrome.py. */
+
+/* переменные: один акцент, один шрифт, без кремового */
+*{--accent:#6B5BFF!important;--soft:#fff!important;--fm:'Geist',sans-serif!important;--fd:'Geist',sans-serif!important;--fb:'Geist',sans-serif!important}
+body,body *:not(svg):not(svg *){font-family:'Geist',sans-serif!important}
+
+/* 1. градиенты: ни в фоне, ни в тексте */
+*:not(select),*::before,*::after{background-image:none!important}
+.grad,h1 span,h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
+.keep h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#aurora,.chat::before,.chat:before{display:none!important}
+.hero{background:#F1EEFF!important}
+footer.site{background:#fff!important}
+
+/* 2. тени: огромных нет, у карточек легкая (ниже) */
+*,*::before,*::after{box-shadow:none!important;text-shadow:none!important}
+.chip{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+
+/* 3. скругления: карточки 16px, кнопки-таблетки, поля 8px */
+body *:not(form):not(form *){border-radius:0!important}
+.route .r,.svc article,.konsult,.price .card,.pipe .ph,.cards div,.case-num,.pgroups>div,.fixes>div,.case,.pipe .pre,.pipe .next,.case-num .bar i{border-radius:16px!important}
+.svc .price-line{border-radius:12px!important}
+.btn,.btn-me,a.cta,.cta,button,form button{border-radius:999px!important}
+form input:not([type=checkbox]):not([type=radio]),form select,form textarea,form .dd *{border-radius:8px!important}
+
+/* 4. обводки и тонкие линии над заголовками у блоков убираем (форма, FAQ, таблицы остаются) */
+main *:not(form):not(form *):not(details):not(summary):not(table):not(thead):not(tbody):not(tr):not(th):not(td):not(hr):not(blockquote),
+main section,section.svc-sec,section.faq,section.final{border:0!important}
+
+/* 5. карточки: обычные белые с тонкой сиреневой обводкой и легкой тенью; заливка только у главного */
+.route .r,.svc article,.pgroups>div,.tiles>div,.r0,.r1,.r2,.r3,.s1,.s2,.s3{--c:#6B5BFF!important;--bg:#F1EEFF!important}
+.route .r,.svc article,.pipe .ph,.cards div,.pgroups>div,.fixes>div,.case,.price .card:not(.main),.pipe .pre,.pipe .next{background:#fff!important;border:1px solid #E4DFFC!important}
+.good,.route .good,.fix .good,.pgroups li,.chip{background:transparent!important}
+.route .r,.svc article,.konsult,.price .card,.pipe .ph,.cards div,.case,.pgroups>div,.fixes>div{box-shadow:0 1px 2px rgba(30,25,60,.04),0 10px 24px -14px rgba(30,25,60,.18)!important}
+/* главное в разделе: светло-сиреневая заливка */
+.konsult,.price .card.main,.case-num,.svc .price-line{background:#F1EEFF!important;border:1px solid #E4DFFC!important}
+.svc .price-line{border:0!important}
+#korotko .w{background:#F1EEFF;border-radius:24px!important;padding:32px 40px!important;box-sizing:border-box}
+#korotko li{font-size:18px}
+/* одна карточка на страницу сплошным сиреневым: «Внедрение» на аудите, «Маркетолог с ИИ-агентами» на ведении */
+.pipe .key,section:has(+ #ekonomiya) .cards>div:last-child{background:#6B5BFF!important;border-color:#6B5BFF!important;color:#fff!important}
+.pipe .key p,.pipe .key .wk,.pipe .key h3,section:has(+ #ekonomiya) .cards>div:last-child h3,section:has(+ #ekonomiya) .cards>div:last-child p{color:#fff!important}
+.good,.route .good,.fix .good,.pipe .end .wk,.pipe .p2 .wk{color:#333!important}
+.case .more,.case .more i{color:#6B5BFF!important}
+.case-num .bar b{color:#111!important}
+.case-num .bar i{background:#6B5BFF!important}
+.case-num .b2 i{background:#C9C0FF!important}
+.route .r:hover,.svc article:hover,.case:hover,.pgroups>div:hover,.pipe .ph:hover,.find:hover,.fix:hover{transform:none!important}
+.pipe .span{display:none!important}
+
+/* стеклянные карточки на картинке (вернули 28.12), подписи сиреневые */
+.find{background:rgba(255,255,255,.72)!important;backdrop-filter:blur(18px) saturate(160%)!important;-webkit-backdrop-filter:blur(18px) saturate(160%)!important;border:1px solid rgba(255,255,255,.9)!important;box-shadow:0 20px 50px rgba(30,25,60,.12),inset 0 1px 0 #fff!important;border-radius:16px!important}
+.find b,.find.warn b{color:#6B5BFF!important;font-size:14px!important;font-weight:500!important}
+
+/* кнопки сиреневые */
+.btn,a.cta,header.site .cta,footer.site .cta,form button[type=submit],form .btn{background:#6B5BFF!important;color:#fff!important;border:0!important}
+.btn:hover,a.cta:hover,header.site .cta:hover,footer.site .cta:hover,form button[type=submit]:hover{background:#5A4AF0!important}
+
+/* 6. иконки, цветные точки, номера шагов 01-03 */
+.ico,.svc .ico,.pgroups .pic,.chip i,.find b::before,.find b:before,.fix .bad::before,.fix .bad:before,.pgroups li::before,.pgroups li:before,.steps div::before,.steps div:before{display:none!important}
+
+/* 7. подписи капсом над заголовками убираем; подписи внутри блоков обычным текстом, тише заголовков */
+.kicker,.me-k,.hero .kicker{display:none!important}
+*{text-transform:none!important}
+.find b,.good b,.route .good b,.tag,.case .tag,dl dt,.keep .n,.case-num small,.pipe .wk,.msg .who,.ptag,.chat .note,
+header.site .brand small,footer.site h4,header.site .langs{letter-spacing:0!important}
+.good b,.route .good b,.fix .good b,.tag,.case .tag,.case-num small,.pipe .wk,.ptag{font-size:14px!important;font-weight:500!important;color:#6B5BFF!important}
+dl dt{font-size:15px!important;font-weight:500!important;color:#111!important}
+.keep .n{font-size:14px!important;font-weight:500!important;color:#A99CFF!important}
+footer.site h4{font-size:14px!important;font-weight:600!important}
+.steps .key h3{color:inherit!important}
+.hero .chip:not(:has(a)){display:none!important}
+.chip{display:block!important;border:0!important;padding:0!important;font:400 15px 'Geist',sans-serif!important;letter-spacing:0!important;color:#5E5E5E!important}
+
+/* ===== дизайнер, быстрая победа 1: вес заголовков ===== */
+main h2{font-weight:500!important;font-size:clamp(34px,4.4vw,56px)!important;line-height:1.05!important;letter-spacing:-.03em!important}
+main h3{font-weight:500!important;font-size:22px!important;line-height:1.25!important;letter-spacing:-.01em!important}
+.steps h3,.cards h3,.tiles h3,.mods h3,.fixes .bad,.fix .bad,.route .bad{font-weight:500!important;font-size:20px!important;color:#111!important;letter-spacing:-.01em!important}
+.keep h3{font-size:clamp(24px,2.2vw,30px)!important}
+section.faq summary{font-weight:500!important;font-size:20px!important}
+
+/* быстрая победа 2: главная цена крупная сиреневая, вторая черная и меньше */
+.sum{font-weight:500!important;letter-spacing:-.03em!important;line-height:1!important}
+.sum small{font-size:16px!important;font-weight:400!important;color:#5E5E5E!important;letter-spacing:0!important;white-space:nowrap!important}
+.konsult .sum,.price .card.main .sum{font-size:64px!important;color:#6B5BFF!important}
+.price .card.main .sum~.sum{font-size:48px!important;color:#111!important}
+.price .card:not(.main) .sum{font-size:48px!important;color:#111!important}
+#ekonomiya .card:not(.main) .sum{font-size:36px!important;font-weight:400!important;color:#5E5E5E!important}
+.svc .price-line b{font-size:28px!important;font-weight:500!important;color:#6B5BFF!important;line-height:1.15!important}
+.svc .s2 .price-line b{font-size:20px!important}
+.svc .s3 .price-line b{font-size:20px!important;color:#111!important}
+
+/* быстрая победа 3: пример отчета на «Ведении» виден и в палитре сайта */
+.chat.rev{opacity:1!important;transform:none!important}
+.chat{background:#F1EEFF!important;border:1px solid #E4DFFC!important;border-radius:24px!important;color:#111!important}
+.chat .bar i{background:#C9C0FF!important;border-radius:50%!important}
+.chat .msg{background:#fff!important;color:#111!important;font-size:16px!important;border:0!important;border-radius:16px!important}
+.chat .msg.u{background:#6B5BFF!important;color:#fff!important}
+.chat .who{font-size:14px!important;font-weight:500!important;color:#6B5BFF!important}
+.chat .caret{background:#6B5BFF!important}
+.chat .note{color:#5E5E5E!important;font-size:13px!important}
+
+/* быстрая победа 5: форма главный блок страницы */
+section.final .form{background:#F1EEFF;border-radius:32px!important;padding:56px 64px!important;max-width:840px;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
+section.final .form input:not([type=checkbox]):not([type=radio]),section.final .form select,section.final .form textarea{background:#fff!important;border:1px solid #E4DFFC!important}
+section.final .form input:not([type=checkbox]):not([type=radio]),section.final .form select{min-height:52px}
+section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!important;font-weight:500!important}
+
+/* быстрая победа 4: телефон */
+@media(max-width:980px){
+  header.site .right .cta{display:inline-flex!important;align-items:center;height:40px;padding:0 16px!important;font-size:15px!important;font-weight:500!important;white-space:nowrap}
+  header.site:not(.open) .in{flex-wrap:nowrap!important}
+  header.site.open .right .cta{display:none!important}
+  header.site .menu .m-cta{background:#6B5BFF!important;color:#fff!important;border-radius:999px!important}
+}
+@media(max-width:420px){
+  header.site .brand{font-size:16px!important;white-space:nowrap}
+  header.site .right .cta{padding:0 14px!important;font-size:14px!important;height:38px}
+  header.site:not(.open) .in{gap:10px!important}
+}
+@media(max-width:700px){
+  .hero h1{font-size:44px!important;line-height:1!important}
+  .hub-hero h1{font-size:40px!important}
+  main h2{font-size:30px!important}
+  main h3{font-size:20px!important}
+  main .btn,main .btn-me,.hero .btn,.hero .btn-me{display:flex!important;width:100%!important;box-sizing:border-box;justify-content:center;align-items:center;white-space:nowrap;min-height:60px;padding:0 20px!important;font-size:17px!important;font-weight:500!important}
+  .konsult .sum,.price .card.main .sum{font-size:44px!important}
+  .price .card.main .sum~.sum,.price .card:not(.main) .sum{font-size:36px!important}
+  section.final .form{padding:24px 20px!important;border-radius:24px!important}
+  section.final .form button.btn{width:100%;min-width:0}
+  #korotko .w{padding:24px 20px!important}
+}
+
+/* 28.12: облако сигналов на стеклянной картинке вместо трех карточек и подписи «пример того, как выглядит работа» */
+.alerts{position:absolute;inset:0;pointer-events:none}
+.al{position:absolute;left:var(--x);top:var(--y);width:min(380px,44%);box-sizing:border-box;padding:14px 18px 15px;
+  background:rgba(255,255,255,.8)!important;backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);
+  border:1px solid rgba(255,255,255,.95)!important;border-radius:16px!important;box-shadow:0 18px 44px rgba(30,25,60,.14)!important;
+  font-size:16px;line-height:1.35;color:#111;opacity:0;transform:translateY(-70vh) rotate(var(--r));
+  transition:transform .9s cubic-bezier(.3,1.25,.5,1),opacity .3s,top .7s cubic-bezier(.2,.7,.1,1),left .7s cubic-bezier(.2,.7,.1,1),width .7s cubic-bezier(.2,.7,.1,1),border-color .4s}
+.al.in{opacity:1;transform:translateY(0) rotate(var(--r))}
+.al.done{left:var(--fx);top:var(--fy);width:var(--fw);transform:none;border-color:#E4DFFC!important}
+.al i{display:flex;align-items:center;gap:8px;font-style:normal;font-size:13px;font-weight:500;color:#5E5E5E;margin-bottom:4px}
+.al i::before{content:"";width:8px;height:8px;border-radius:50%;background:#B9B4C8;flex:none}
+.al.done i{color:#6B5BFF}.al.done i::before{background:#6B5BFF}
+.al .s{display:none}.al.done .p{display:none}.al.done .s{display:block}
+@media(max-width:700px){figure.photo:has(.alerts){height:600px!important}.al{width:88%}.al:nth-child(n+5){display:none}}
+</style>
 </head>
 <body>
 <header class="site" id="top">
@@ -453,13 +605,16 @@ header.site .menu .m-cta{display:none}
 </div>
 
 <figure class="photo"><img src="/img/abs3.jpg" alt="Самообучающийся маркетинг: стеклянные панели интерфейса" width="1600" height="900" fetchpriority="high">
-  <div class="finds" aria-hidden="true">
-    <div class="find warn"><b>Правило</b>Повтор письма через 1–4 дня приносит в 2,7 раза меньше выручки</div>
-    <div class="find"><b>Проверено</b>Подборку скидок пересылают на 60% чаще, чем обычный пост</div>
-    <div class="find"><b>Сделала система</b>Новые страницы отправлены в Яндекс и Google на обход</div>
-    <small>правила из настоящих рассылок и постов в международной интернет-торговле</small>
+  <div class="alerts" aria-hidden="true">
+    <div class="al" style="--x:4%;--y:8%;--r:-6deg"><i>SEO</i><span class="p">Поиск плохо показывает сайт</span><span class="s">Система находит ошибки на сайте и отправляет новые страницы в поиск</span></div>
+    <div class="al" style="--x:31%;--y:3%;--r:5deg"><i>Рассылки</i><span class="p">Непонятно, какие письма приносят деньги</span><span class="s">Система разбирает историю писем и показывает, какие темы приносят деньги</span></div>
+    <div class="al" style="--x:13%;--y:30%;--r:3deg"><i>Посты</i><span class="p">Посты выходят, а отклика почти нет</span><span class="s">Система отсекает накрутку и находит рубрики, которые пересылают и обсуждают</span></div>
+    <div class="al" style="--x:39%;--y:25%;--r:-4deg"><i>Лендинги</i><span class="p">Запустили страницу, а сравнить не с чем</span><span class="s">Через несколько недель система сравнивает заявки с теми, что дают похожие страницы</span></div>
+    <div class="al" style="--x:6%;--y:52%;--r:5deg"><i>Правила</i><span class="p">Маркетинг держится на советах и привычках</span><span class="s">В работу идут только правила, которые я проверила на ваших цифрах</span></div>
   </div>
 </figure>
+
+
 
 <section class="def" id="chto-takoe">
   <div class="w box">
@@ -494,7 +649,7 @@ header.site .menu .m-cta{display:none}
 <section>
   <div class="w">
     <h2>Все вместе: <em>общий журнал</em></h2>
-    <p class="lead">Когда модули работают вместе, они пишут в один журнал. Видно не только, сработало ли письмо, но и сработала ли связка целиком.</p>
+    <p class="lead">Когда модули работают вместе, они пишут в один журнал. Видно, сработало ли письмо и сработала ли связка целиком.</p>
     <div class="steps">
       <div><h3>Лендинг</h3><p>Новая страница под акцию сама уходит в Яндекс и Google.</p></div>
       <div><h3>Письмо и пост</h3><p>Ведут на эту страницу. В журнале записано, чего мы ждем от каждого.</p></div>
@@ -510,8 +665,8 @@ header.site .menu .m-cta{display:none}
     <p class="lead">Самообучающаяся система без присмотра учится на шуме. Вот что я видела на реальных данных.</p>
     <div class="cards">
       <div><h3>Накрутка</h3><p>Реакции в канале выглядели живыми, но часть ставили боты. Без чистки система решила бы, что надо писать как раз то, что накручивали.</p></div>
-      <div><h3>Ложная причина</h3><p>Посты в понедельник казались слабыми. На деле по понедельникам выходил шаблонный пост, и дело было в нем, а не в дне.</p></div>
-      <div><h3>Маленькая выборка</h3><p>Пять удачных писем еще не правило. В работу идет только то, что повторилось несколько раз, а не сработало случайно.</p></div>
+      <div><h3>Ложная причина</h3><p>Посты в понедельник казались слабыми. На деле по понедельникам выходил шаблонный пост, и дело было в нем, а день был ни при чем.</p></div>
+      <div><h3>Маленькая выборка</h3><p>Пять удачных писем еще не правило. В работу идет только то, что повторилось несколько раз.</p></div>
     </div>
   </div>
 </section>
@@ -520,7 +675,7 @@ header.site .menu .m-cta{display:none}
   <div class="w">
     <h2>Как устроена <em>настройка</em></h2>
     <div class="steps">
-      <div><h3>Консультация</h3><p>Час созвона за 14 990 ₽: смотрим, какие у вас каналы и где лежат цифры. Выбираем модули.</p></div>
+      <div><h3>Консультация</h3><p>Час созвона за 14 990 ₽: смотрим, какие у вас каналы и где лежат цифры. Выбираем модули.</p></div>
       <div><h3>Подключение</h3><p>Подключаю ваши аккаунты, выгружаю историю, задаю обычные для вас цифры, с которыми система будет сравнивать результат.</p></div>
       <div class="key"><h3>Первые правила</h3><p>Система учится на вашей истории. Каждое правило я проверяю и объясняю простыми словами.</p></div>
       <div><h3>Дальше</h3><p>Система сама собирает цифры, а новые правила в работу пускаю я. Если нужно, веду ее дальше в рамках <a href="/vedenie-marketinga/">ведения маркетинга</a>.</p></div>
@@ -556,8 +711,8 @@ header.site .menu .m-cta{display:none}
       </div>
       <div class="card">
         <div class="tag">Консультация</div>
-        <div class="sum">14 990 ₽ <small>· 1 час</small></div>
-        <p>Не уверены, какие модули нужны? За час разберем ваши каналы, и я скажу, с чего начать. Если после консультации вы закажете настройку, я вычту 11 542 ₽ (77% стоимости консультации) из первого счета за настройку.</p>
+        <div class="sum">14 990 ₽ <small>· 1 час</small></div>
+        <p>Не уверены, какие модули нужны? За час разберем ваши каналы, и я скажу, с чего начать. Если после консультации вы закажете настройку, я вычту 11 542 ₽ (77% стоимости консультации) из первого счета за настройку.</p>
       </div>
     </div>
   </div>
@@ -566,7 +721,7 @@ header.site .menu .m-cta{display:none}
 <section class="faq">
   <div class="w">
     <h2>Вопросы о самообучающемся маркетинге</h2>
-    <details><summary>Что такое самообучающийся маркетинг?</summary><p>Самообучающийся маркетинг это система, которая после каждого действия записывает, чего ждали, через 2–4 недели сверяет результат с цифрами и предлагает правила: что делать дальше, а что перестать делать. В работу правило идет после моей проверки. Так маркетинг опирается на ваши данные, а не на чужие советы.</p></details>
+    <details><summary>Что такое самообучающийся маркетинг?</summary><p>Самообучающийся маркетинг это система, которая после каждого действия записывает, чего ждали, через 2–4 недели сверяет результат с цифрами и предлагает правила: что делать дальше, а что перестать делать. В работу правило идет после моей проверки. Так маркетинг опирается на ваши данные.</p></details>
     <details><summary>Сколько стоит настройка самообучающегося маркетинга?</summary><p>Стоимость настройки самообучающегося маркетинга зависит от модулей и от того, где лежат ваши данные. Сумму называю после разбора вашего сайта и каналов.</p></details>
     <details><summary>Можно ли запустить систему самому, без вас?</summary><p>Запустить систему самому можно, но без присмотра она учится на шуме: на накрученных реакциях, на сезонных всплесках, на выборке из пяти писем. Я настраиваю, откуда она берет цифры, что считать нормой и какие правила пускать в работу, и проверяю каждое правило до того, как вы по нему действуете.</p></details>
     <details><summary>Можно ли взять один модуль, например только рассылки?</summary><p>Да, каждый модуль самообучающегося маркетинга работает отдельно. Все вместе они ведут общий журнал, поэтому видно, как лендинг, письмо и пост работают в одной связке.</p></details>
@@ -588,7 +743,7 @@ header.site .menu .m-cta{display:none}
       <div class="row2">
         <label>Что вас интересует
           <select name="Интерес">
-            <option>Консультация, 1 час (14 990 ₽)</option>
+            <option>Консультация, 1 час (14 990 ₽)</option>
             <option>Маркетинговый аудит</option>
             <option>Ведение маркетинга</option>
             <option selected>Самообучающийся маркетинг: все модули</option>
@@ -602,9 +757,9 @@ header.site .menu .m-cta{display:none}
         <label>Сколько в месяц тратите на маркетинг
           <select name="Бюджет">
             <option>Не знаю</option>
-            <option>До 100 000 ₽</option>
-            <option>100 000 – 500 000 ₽</option>
-            <option>500 000 – 2 млн ₽</option>
+            <option>До 100 000 ₽</option>
+            <option>100 000 – 500 000 ₽</option>
+            <option>500 000 – 2 млн ₽</option>
             <option>Больше 2 млн ₽</option>
           </select></label>
       </div>
@@ -679,6 +834,7 @@ requestAnimationFrame(f)}requestAnimationFrame(f)})();
 (function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});const ph=document.querySelector('figure.photo');if(ph)io.observe(ph)})();
 </script>
 <script src="/form.js" defer></script>
+<script src="/alerts.js" defer></script>
 <script src="/hubnav.js" defer></script>
 </body>
 </html>
