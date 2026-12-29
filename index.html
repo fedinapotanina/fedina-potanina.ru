@@ -1275,8 +1275,7 @@ requestAnimationFrame(f)}requestAnimationFrame(f)})();
 <style id="theme">/* 29.12.2026: оформление «как iPhone» (Настя выбрала вариант A из razbor/koncepty-dizajna-v2-2026-12-29.html).
    Белые и светло-серые (#F5F5F7) секции, белые карточки со скруглением 28, крупные плотные заголовки,
    первый экран: текст по центру стопкой, график роста полосой под ним. Цвета и кнопки-таблетки прежние.
-   Подключается ПОСЛЕДНИМ стилем страницы (перед <script src="/hubnav.js" defer></script>
-</body>) через apply_chrome.py, поэтому перебивает clean.css. */
+   Подключается ПОСЛЕДНИМ стилем страницы (в конце body) через apply_chrome.py, поэтому перебивает clean.css. */
 
 /* шрифт: на Mac и iPhone системный SF Pro, на остальных Geist */
 html body,html body *:not(svg):not(svg *){font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Geist",sans-serif!important}
@@ -1419,6 +1418,10 @@ html body main .posts .pmeta b{color:#6B5BFF!important;font-weight:500!important
 
 /* ===== «Обо мне»: разделы чередуются белым и светло-серым ===== */
 html body main section.prose:nth-of-type(even){background:#F5F5F7!important}
+
+/* меню «Услуги»: невидимый мостик между кнопкой и списком, чтобы наведение не терялось */
+html body header.site .dd-nav .panel::before{content:"";position:absolute;left:0;right:0;top:-18px;height:18px}
 </style>
+<script src="/hubnav.js" defer></script>
 </body>
 </html>

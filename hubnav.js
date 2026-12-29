@@ -1,12 +1,15 @@
 (function(){
   var h=document.querySelector('header.site'); if(!h) return;
   var dd=h.querySelector('.dd-nav'), btn=dd&&dd.querySelector('button'), bg=h.querySelector('.burger');
-  function setDD(on){ if(!dd) return; dd.classList.toggle('open',on); btn.setAttribute('aria-expanded',on); }
+  var hover=matchMedia('(hover:hover) and (min-width:981px)').matches, t;
+  function setDD(on){ if(!dd) return; clearTimeout(t); dd.classList.toggle('open',on); btn.setAttribute('aria-expanded',on); }
   if(btn){
-    btn.addEventListener('click',function(e){ e.stopPropagation(); setDD(!dd.classList.contains('open')); });
-    if(matchMedia('(hover:hover) and (min-width:981px)').matches){
+    // на компьютере клик по «Услуги» только открывает (наведение уже могло открыть), на телефоне открывает и закрывает
+    btn.addEventListener('click',function(e){ e.stopPropagation(); setDD(hover ? true : !dd.classList.contains('open')); });
+    if(hover){
       dd.addEventListener('mouseenter',function(){ setDD(true); });
-      dd.addEventListener('mouseleave',function(){ setDD(false); });
+      // закрываем с задержкой, чтобы меню не пропадало, пока мышь идет от кнопки к списку
+      dd.addEventListener('mouseleave',function(){ clearTimeout(t); t=setTimeout(function(){ setDD(false); },300); });
     }
   }
   if(bg) bg.addEventListener('click',function(){ var on=!h.classList.contains('open'); h.classList.toggle('open',on); bg.setAttribute('aria-expanded',on); });
