@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/lang.js"></script>
 <title>Анастасия Федина: маркетолог для бизнеса с опытом 20 лет</title>
-<meta name="description" content="Анастасия Федина, маркетолог для бизнеса с опытом 20 лет: последние 8 лет руководила маркетингом и продуктом. Веду маркетинг вместе с ИИ-агентами: аудит, рост продаж, удержание клиентов.">
+<meta name="description" content="Анастасия Федина, маркетолог для бизнеса с опытом 20 лет: последние 8 лет руководила маркетингом и продуктом. Аудит маркетинга, рост продаж, повторные покупки. Рутину делают ИИ-агенты, решения принимаю я.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://fedina-potanina.ru/obo-mne/">
 <link rel="alternate" hreflang="ru" href="https://fedina-potanina.ru/obo-mne/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Федина-Потанина">
 <meta property="og:title" content="Анастасия Федина: маркетолог для бизнеса с опытом 20 лет">
-<meta property="og:description" content="Маркетолог для бизнеса с опытом 20 лет. Веду маркетинг вместе с ИИ-агентами: аудит, рост продаж, удержание клиентов.">
+<meta property="og:description" content="Маркетолог для бизнеса с опытом 20 лет. Аудит маркетинга, рост продаж, повторные покупки. Рутину делают ИИ-агенты, решения принимаю я.">
 <meta property="og:url" content="https://fedina-potanina.ru/obo-mne/">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:image" content="https://fedina-potanina.ru/img/og.jpg">
@@ -294,9 +294,16 @@ body,body *:not(svg):not(svg *){font-family:'Geist',sans-serif!important}
 
 /* 1. градиенты: ни в фоне, ни в тексте */
 *:not(select),*::before,*::after{background-image:none!important}
-.grad,h1 span,h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
+h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
 .keep h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
 #aurora,.chat::before,.chat:before{display:none!important}
+/* главный заголовок: один акцент градиентом, читаемый размер и межстрочный */
+h1 .grad{background-image:linear-gradient(100deg,#111 20%,#6B5BFF 50%,#C76B98 70%,#111 90%)!important;background-size:220% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;animation:sheen 7s ease-in-out infinite!important;font-style:normal!important}
+@keyframes sheen{50%{background-position:100% 0}}
+@media(prefers-reduced-motion:reduce){h1 .grad{animation:none!important;background-position:40% 0!important}}
+.hero h1{letter-spacing:-.02em!important;line-height:1.04!important}
+.hub-hero h1{font-size:clamp(38px,4.4vw,60px)!important;max-width:1100px!important}
+.hub-hero h1 .grad{display:block}
 .hero{background:#F1EEFF!important}
 footer.site{background:#fff!important}
 
@@ -408,7 +415,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 }
 @media(max-width:700px){
   .hero h1{font-size:44px!important;line-height:1!important}
-  .hub-hero h1{font-size:40px!important}
+  .hub-hero h1{font-size:34px!important;line-height:1.08!important}
   main h2{font-size:30px!important}
   main h3{font-size:20px!important}
   main .btn,main .btn-me,.hero .btn,.hero .btn-me{display:flex!important;width:100%!important;box-sizing:border-box;justify-content:center;align-items:center;white-space:nowrap;min-height:60px;padding:0 20px!important;font-size:17px!important;font-weight:500!important}
@@ -433,6 +440,37 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 .al.done i{color:#6B5BFF}.al.done i::before{background:#6B5BFF}
 .al .s{display:none}.al.done .p{display:none}.al.done .s{display:block}
 @media(max-width:700px){figure.photo:has(.alerts){height:600px!important}.al{width:88%}.al:nth-child(n+5){display:none}}
+
+/* первый экран главной: ситуация клиента слева, фото справа */
+.hero-me{text-align:center!important;padding:72px 32px 80px!important}
+.hero-me .hm{position:relative;max-width:1180px;margin:0 auto;display:block}
+.hero-me .hm-txt{max-width:960px;margin:0 auto}
+.hero-me h1{margin:0 0 24px!important;max-width:none!important;font-size:clamp(40px,4.6vw,64px)!important;line-height:1.06!important}
+.hero-me h1 .grad{display:inline!important}
+.hero-me p{margin:0 auto 32px!important;max-width:640px!important;font-size:21px!important;line-height:1.5}
+.hero-me .hm-photo{margin:0;justify-self:end;width:100%;max-width:360px}
+.hero-me .hm-photo img{display:block;width:100%;height:auto;border-radius:16px!important}
+.hero-me figcaption{margin-top:12px;font-size:15px;color:#5E5E5E}
+@media(max-width:860px){
+  .hero-me{padding:28px 20px 44px!important}
+  .hero-me .hm{grid-template-columns:1fr;gap:22px}
+  .hero-me .hm-photo{order:-1;justify-self:start;display:flex;align-items:center;gap:14px;max-width:none}
+  .hero-me .hm-photo img{width:72px;height:72px;object-fit:cover;object-position:50% 18%;border-radius:999px!important;flex:none}
+  .hero-me figcaption{margin:0;font-size:16px;color:#111}
+  .hero-me h1{font-size:36px!important;line-height:1.08!important}
+  .hero-me p{font-size:18px!important}
+}
+
+/* карточки услуг: выгода первой строкой, цена обычным пунктом списка; консультация без крупной цены */
+.svc .gain{font-size:20px;line-height:1.4;color:#111;font-weight:500;margin:6px 0 20px}
+.konsult .sum{font-size:24px!important;color:#111!important;font-weight:500!important;line-height:1.3!important}
+.konsult .hook{color:#6B5BFF;font-size:18px;font-weight:500;margin-top:10px;line-height:1.35;max-width:340px}
+/* цена простым текстом, без крупных цифр (28.12) */
+.sum,.konsult .sum,.price .card.main .sum,.price .card.main .sum~.sum,.price .card:not(.main) .sum{font:500 20px/1.35 var(--fb)!important;letter-spacing:0!important;color:#111!important;margin:10px 0 8px!important}
+.sum small{font-size:inherit!important;font-weight:400!important;color:#5E5E5E!important;white-space:normal!important}
+/* заголовки внутренних страниц и статей как на главной, не 117px (28.12) */
+.hero:not(.hero-me) h1{font-size:clamp(36px,4.6vw,62px)!important;line-height:1.06!important;letter-spacing:-.02em!important}
+@media(max-width:860px){.hero:not(.hero-me) h1{font-size:34px!important;line-height:1.1!important}}
 </style>
 </head>
 <body>
@@ -443,13 +481,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
       <div class="dd-nav">
         <button type="button" aria-expanded="false" aria-haspopup="true">Услуги <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="panel">
-          <a href="/#konsultaciya"><b>Консультация</b><span>час разбора вашей ситуации</span></a>
+          <a href="/#konsultaciya"><b>Консультация</b><span>изучу бизнес и пришлю план аудита и ведения</span></a>
           <a href="/marketingovyj-audit/"><b>Маркетинговый аудит</b><span>6 недель: нахожу, где теряются деньги, и исправляю</span></a>
-          <a href="/vedenie-marketinga/"><b>Ведение маркетинга</b><span>веду маркетинг вашей компании постоянно</span></a>
-          <a href="/samoobuchayushchijsya-marketing/"><b>Самообучающийся маркетинг на ИИ-агентах</b><span>система на ваших цифрах</span></a>
+          <a href="/vedenie-marketinga/"><b>Ведение маркетинга</b><span>от 3 месяцев: реклама, сайт, рассылки и отчеты</span></a>
+          <a href="/samoobuchayushchijsya-marketing/"><b>Самообучающийся маркетинг</b><span>рутину делают ИИ‑агенты</span></a>
         </div>
       </div>
-      <a href="/#kejsy">Кейсы</a>
       <a href="/blog/">Блог</a>
       <a href="/obo-mne/" aria-current="page">Обо мне</a>
       <a class="m-cta" href="/#anketa">Обсудить задачу</a>
@@ -471,9 +508,9 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <div>
       <p class="me-k">обо мне</p>
       <h1>Анастасия <span class="grad">Федина</span></h1>
-      <p class="role">Growth-маркетинг:<br>маркетинг, который растит ваши продажи</p>
+      <p class="role">Маркетинг, который растит ваши продажи</p>
       <p class="facts">Опыт 20 лет · последние 8 лет руководила маркетингом и продуктом в международной интернет-торговле · раньше работала в Яндексе и Mail.Ru Group</p>
-      <a class="btn-me" href="/#anketa">Разобрать мой маркетинг <i>→</i></a>
+      <a class="btn-me" href="/#anketa">Записаться на консультацию <i>→</i></a>
     </div>
   </div>
 </div>
@@ -481,35 +518,35 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section class="prose">
   <div class="w narrow">
     <h2>Чем я занимаюсь сейчас</h2>
-    <p>Я веду маркетинг малого и среднего бизнеса вместе со своими ИИ-агентами: рутину делают они, а решения, проверку и ответственность за результат я оставляю себе. Агенты собирают данные, сверяют цифры, готовят отчеты, статьи для SEO, рассылки, посты и лендинги по моим правилам: в стиле бренда и с проверкой фактов.</p>
-    <p>Начинаю с маркетингового аудита и нахожу, где теряются деньги. Потом сама внедряю решения: ставлю цели, запускаю, измеряю и отключаю то, что не окупается. Для компании это руководитель маркетинга, которого не нужно брать в штат.</p>
+    <p>Я работаю с малым и средним бизнесом вместе со своими ИИ‑агентами: рутину делают они, а решения, проверку и ответственность за результат я оставляю себе. Агенты собирают и сверяют цифры, готовят отчеты, тексты для сайта, рассылки и посты по моим правилам и проверяют факты.</p>
+    <p>Начинаю с маркетингового аудита и нахожу, где теряются деньги. Потом берусь за работу: ставлю цели, запускаю, измеряю и отключаю то, что не окупается. Для компании это руководитель маркетинга, которого не нужно брать в штат.</p>
     <p>Эту систему могу настроить и под ваш сайт: агенты записывают, что сработало, а что нет, и учитывают это в следующих задачах. Если у вас есть маркетологи, научу их ставить задачи агентам и проверять их работу.</p>
-    <p>Для меня маркетинг это система: гипотезы, которые я проверяю, и проверенные шаги, которые остаются в работе. Я считаю задачу сделанной, когда результат виден в цифрах. Работаю сама, напрямую с владельцем бизнеса, по договору как самозанятая. Говорю на русском, английском и испанском.</p>
-    <p>С 2018 года у меня небольшая частная практика: консалтинг и аудит маркетинга для малого и среднего бизнеса, запуск маркетинга для новых проектов и стартапов. Сейчас я развиваю ее как основное дело.</p>
-    <p>Если вам нужен человек, который разберется, где теряются деньги, проверит это на цифрах, запустит то, что окупается, отключит то, что нет, и встроит ИИ в вашу работу, это я.</p>
+    <p>Для меня маркетинг это система: я проверяю идеи на цифрах и оставляю в работе только то, что приносит деньги. Я считаю задачу сделанной, когда результат можно измерить. Работаю напрямую с владельцем бизнеса, по договору как самозанятая.</p>
+    <p>Я частный маркетолог и работаю с малым и средним бизнесом.</p>
+    <p>Нужно найти, где теряются деньги, оставить только то, что окупается, и подключить ИИ к вашей работе? Я это сделаю.</p>
   </div>
 </section>
 
 <section class="prose">
   <div class="w narrow">
     <h2>Что я уже сделала</h2>
-    <p>Последние восемь лет я руководила маркетингом и продуктом в международной интернет-торговле, в компании с тремя брендами. Я пришла туда в начале 2019 года, когда маркетинг только начинали собирать, и к концу года возглавила его. К 2025 году посылок стало в 2,5 раза больше, чем в 2018-м, когда меня в компании еще не было, и 2025 год стал рекордным за всю историю компании. Компания пережила ковид и санкции. Когда ушел крупный оптовый клиент, меньше чем за год, в 2026-м, я перекрыла его объем: клиенты заказали на склад больше посылок, чем в рекордном 2025-м. Оптовые клиенты (от 100 посылок в год) держались: 96% из них оставались с компанией и на следующий год.</p>
-    <p>Два бренда из трех я запустила с нуля, и один из них вырос до 65% всех отправок группы. Отдельного человека на продукт не было, и продукт я тоже взяла на себя: новые главные страницы сайтов, переработанный личный кабинет, программа лояльности со статусами, кешбэком и достижениями, аукционы eBay и заказ с доставкой одной покупкой.</p>
-    <p>Клиенты стали чаще возвращаться: доля тех, кто возвращается в течение года, выросла с 36% в 2018 году до 49% в 2025-м. Рассылки и ретаргетинг помогали новичкам дойти до второго заказа, и вторую посылку в первый год стали отправлять 48% новых клиентов, на 10 пунктов больше, чем до моего прихода.</p>
-    <p>Деньги часто теряются в самом конце, на оплате. На странице, где клиент пополнял баланс, чтобы оплатить заказ или доставку, я показала курс, все комиссии и итоговую сумму. Доля успешных платежей выросла с 56% до 69%, а доля отказов снизилась с 29% до 19%. Для реселлеров (тех, кто покупает для перепродажи) сделала отдельную регистрацию и обучение. Когда такой клиент начинал работать, он отправлял в 3,5 раза больше посылок, чем частный.</p>
-    <p>В последний год я внедрила ИИ-агентов в маркетинг и научила команду ставить им задачи. Агенты собирали данные, делали сверки и отчеты, готовили рассылки по клиентам, статьи для SEO и посты для SMM, а команда занималась гипотезами, разбором клиентов и стратегией. Только на сборе данных и отчетах это экономило команде до 8 человеко-часов каждую неделю. Перед уходом я написала для ИИ-агентов свод правил дизайна трех брендов (MCP-сервер): по нему агенты собирают страницы и экраны личного кабинета по общим шаблонам и сами проверяют их до публикации.</p>
-    <p>Мне часто доставались продукты, которые сложно продвигать. В Mail.Ru Group это бесплатная почта, ценность которой трудно показать, и облачное хранилище, которое вышло на рынок позже Яндекс Диска, Google Drive и iCloud. Потом международная доставка, где клиенту сначала нужно объяснить, что это и зачем.</p>
+    <p>Последние восемь лет я руководила маркетингом и продуктом в международной интернет-торговле. Я пришла туда в начале 2019 года, когда маркетинг только начинали собирать, и к концу года возглавила его. 2025 год стал рекордным за всю историю компании. Когда ушел крупный оптовый клиент, я меньше чем за год перекрыла его объем. Оптовые клиенты не уходили и оставались с компанией из года в год.</p>
+    <p>Два бренда я запустила с нуля, и один из них стал самым крупным в компании. Я отвечала и за продукт: новые главные страницы сайтов, переработанный личный кабинет, программа лояльности со статусами, кешбэком и достижениями, аукционы eBay и заказ с доставкой одной покупкой.</p>
+    <p>Клиенты стали чаще возвращаться. Рассылки и реклама для тех, кто уже был на сайте, помогали новичкам дойти до второго заказа.</p>
+    <p>Деньги часто теряются в самом конце, на оплате. На странице, где клиент пополнял баланс, чтобы оплатить заказ или доставку, я показала курс, все комиссии и итоговую сумму, и успешных платежей стало больше. Для тех, кто покупает на перепродажу, я сделала отдельную регистрацию и обучение.</p>
+    <p>В последний год я внедрила ИИ‑агентов в маркетинг и научила команду ставить им задачи. Агенты собирали и сверяли данные, готовили отчеты, рассылки, статьи для сайта и посты для соцсетей, а команда проверяла идеи, разбиралась в клиентах и занималась стратегией. Я написала для ИИ‑агентов свод правил дизайна: по нему агенты собирают страницы сайта и личного кабинета по общим шаблонам и сами проверяют их до публикации.</p>
+    <p>Я часто бралась за продукты, которые сложно продвигать. В Mail.Ru Group это бесплатная почта, ценность которой трудно показать, и облачное хранилище, которое вышло на рынок позже Яндекс Диска, Google Drive и iCloud. Потом международная доставка, где клиенту сначала нужно объяснить, что это и зачем.</p>
   </div>
 </section>
 
 <section class="prose">
   <div class="w narrow">
     <h2>Что умею</h2>
-    <p><b>Привлечение.</b> Реклама в Яндекс Директе, VK, Google Ads, Meta* (Facebook и Instagram) и Telegram Ads, ретаргетинг, посевы в Telegram-каналах, работа с блогерами, партнерские программы, SEO, ASO и PR. Медиапланирование, управление бюджетом, командой и подрядчиками, креативы и брифы на дизайн и видео.</p>
-    <p><b>Аналитика.</b> Разметка трафика, сквозная аналитика, в том числе в Roistat, расчет CAC, LTV и ROMI, когортный анализ, A/B-тесты. Google Таблицы. SQL-запросы и дашборды с помощью ИИ.</p>
-    <p><b>Удержание.</b> CRM-маркетинг: сегментация базы, автоматические цепочки писем, <a href="/blog/kak-vernut-klientov/">реактивация</a> и программы лояльности. Воронки и автоворонки, чат-боты в Telegram.</p>
-    <p><b>Продукт.</b> Custdev, CJM и JTBD, опросы клиентов, анализ конкурентов. Roadmap, бэклог, прототипы в Figma и с помощью ИИ-агентов, PRD и user stories, Agile и Scrum. Позиционирование, ценообразование и ценовые тесты, запуск новых брендов.</p>
-    <p><b>Своими руками.</b> Верстка сайтов, лендингов и писем (HTML, CSS). Системы ИИ-агентов для контента, рассылок, аналитики и автоматизации процессов.</p>
+    <p><b>Привлечение.</b> Реклама в Яндекс Директе, VK, Google, Meta* (Facebook и Instagram) и Telegram, реклама у блогеров и в Telegram-каналах, партнерские программы, продвижение в поиске и PR. Распределяю бюджет, ставлю задачи команде, подрядчикам, дизайнерам и видеографам.</p>
+    <p><b>Аналитика.</b> Настраиваю учет, чтобы было видно, какая реклама приводит покупателей, сколько стоит каждый новый клиент, сколько он приносит за все время и окупается ли реклама. Сравниваю варианты страниц и писем на живых покупателях. Собираю отчеты по данным с помощью ИИ.</p>
+    <p><b>Удержание.</b> Делю покупателей на группы, настраиваю автоматические письма, <a href="/blog/kak-vernut-klientov/">возвращаю тех, кто перестал покупать</a>, запускаю программы лояльности и чат-ботов в Telegram.</p>
+    <p><b>Продукт.</b> Интервью и опросы клиентов, анализ конкурентов, план развития продукта, прототипы в Figma и с помощью ИИ‑агентов, задачи для разработчиков. Позиционирование, цены и их проверка, запуск новых брендов.</p>
+    <p><b>Своими руками.</b> Верстаю сайты, страницы и письма. Собираю ИИ‑агентов, которые пишут тексты, готовят рассылки и отчеты и берут на себя рутину.</p>
     <p class="note" style="font-size:15px;color:#777">* Meta признана в России экстремистской организацией и запрещена.</p>
   </div>
 </section>
@@ -517,18 +554,18 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section class="prose">
   <div class="w narrow">
     <h2>Где работала</h2>
-    <p><b>2018 · сейчас.</b> Небольшая частная практика: консалтинг и аудит маркетинга для малого и среднего бизнеса, запуск маркетинга для новых проектов и стартапов. Сейчас развиваю ее как основное дело.</p>
-    <p><b>2019 · 2026.</b> Руководитель маркетинга и product owner в группе из трех брендов международной интернет-торговли.</p>
+    <p><b>Сейчас.</b> Частная практика: консалтинг и аудит маркетинга для малого и среднего бизнеса, запуск маркетинга для новых проектов и стартапов.</p>
+    <p><b>2019 · 2026.</b> Руководитель маркетинга и продукта в международной интернет-торговле.</p>
     <p><b>2017 · 2018.</b> Старший маркетолог персональных сервисов Яндекса: Диск, Почта.</p>
     <p><b>2011 · 2017.</b> Бренд-менеджер Почты Mail.Ru: Почта, Облако, Календарь, Artisto.</p>
-    <p><b>2006 · 2010.</b> Маркетолог, потом продюсер в «Акелле», издателе компьютерных игр.</p>
-    <p>Государственный университет управления, социология. Английский B2, испанский B1.</p>
+    <p><b>2006 · 2010.</b> Маркетолог, потом продюсер в издательстве компьютерных игр.</p>
+    <p>Государственный университет управления, социология.</p>
   </div>
 </section>
 
 <section class="prose final-me">
   <div class="w narrow">
-    <p>Начните с консультации за 14 990 ₽: записаться на нее можно <a href="/#anketa">через форму на главной</a>. Если после нее вы закажете аудит, ведение или настройку самообучающегося маркетинга, я вычту 11 542 ₽ (77% стоимости консультации) из первого счета. Если нужно, чтобы маркетингом занималась я, смотрите <a href="/marketingovyj-audit/">аудит с внедрением</a> и <a href="/vedenie-marketinga/">ведение маркетинга</a>. Удобнее всего написать мне в <a href="https://t.me/fablethread">Telegram</a> или на <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
+    <p>Начните с консультации за 14 990 ₽: записаться на нее можно <a href="/#anketa">через форму на главной</a>. Если потом закажете аудит, ведение или настройку самообучающегося маркетинга, получите скидку 77% на консультацию. Если нужно, чтобы маркетингом занималась я, смотрите <a href="/marketingovyj-audit/">аудит с внедрением</a> и <a href="/vedenie-marketinga/">ведение маркетинга</a>. Удобнее всего написать мне в <a href="https://t.me/fablethread">Telegram</a> или на <a href="mailto:fedina.sabe@gmail.com">fedina.sabe@gmail.com</a>.</p>
   </div>
 </section>
 </main>
@@ -547,13 +584,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
           <li><a href="/#konsultaciya">Консультация</a></li>
           <li><a href="/marketingovyj-audit/">Маркетинговый аудит</a></li>
           <li><a href="/vedenie-marketinga/">Ведение маркетинга</a></li>
-          <li><a href="/samoobuchayushchijsya-marketing/">Самообучающийся маркетинг на ИИ-агентах</a></li>
+          <li><a href="/samoobuchayushchijsya-marketing/">Самообучающийся маркетинг</a></li>
         </ul>
       </div>
       <div>
         <h4>Материалы</h4>
         <ul>
-          <li><a href="/#kejsy">Кейсы</a></li>
           <li><a href="/blog/">Блог</a></li>
           <li><a href="/obo-mne/">Обо мне</a></li>
         </ul>
@@ -582,5 +618,152 @@ const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,`rgba(${b.c},.5
 requestAnimationFrame(f)}requestAnimationFrame(f)})();
 </script>
 <script src="/hubnav.js" defer></script>
+<style id="theme">/* 29.12.2026: оформление «как iPhone» (Настя выбрала вариант A из razbor/koncepty-dizajna-v2-2026-12-29.html).
+   Белые и светло-серые (#F5F5F7) секции, белые карточки со скруглением 28, крупные плотные заголовки,
+   первый экран: текст по центру стопкой, график роста полосой под ним. Цвета и кнопки-таблетки прежние.
+   Подключается ПОСЛЕДНИМ стилем страницы (перед </body>) через apply_chrome.py, поэтому перебивает clean.css. */
+
+/* шрифт: на Mac и iPhone системный SF Pro, на остальных Geist */
+html body,html body *:not(svg):not(svg *){font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Geist",sans-serif!important}
+html body h1,html body h2,html body h3,html body h1 *,html body h2 *,html body h3 *,html body .bs-c .s,html body .flow .fs b,html body summary{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Geist",sans-serif!important}
+html body{color:#1D1D1F;-webkit-font-smoothing:antialiased}
+
+/* заголовки */
+/* :not(#_) поднимает вес селектора выше классов страниц (.svc-v2 .kv2 h3 и т.п.) */
+html body main h2:not(#_){font-weight:600!important;font-size:clamp(30px,3.9vw,48px)!important;line-height:1.08!important;letter-spacing:-.032em!important;color:#1D1D1F}
+html body main h3:not(#_){font-weight:600!important;letter-spacing:-.02em!important}
+html body main .lead{color:#6E6E73;font-size:21px;line-height:1.45}
+html body h1 .grad{background-image:linear-gradient(95deg,#6B5BFF 0%,#8F82FF 45%,#C76B98 100%)!important;background-size:100% 100%!important;background-position:0 0!important;animation:none!important}
+
+/* кнопки-таблетки прежние, чуть плотнее */
+html body main .btn{font-weight:500!important;letter-spacing:-.005em}
+
+/* шапка: белая полупрозрачная, тонкая линия снизу */
+html body header.site{background:rgba(255,255,255,.86)!important;border-bottom:1px solid #E8E8ED!important}
+html body header.site .brand{font-weight:600!important;letter-spacing:-.02em!important}
+html body header.site .menu{font-size:14px}
+
+/* секции */
+html body main section{padding-top:104px;padding-bottom:104px}
+html body main section.final{background:#F5F5F7!important}
+html body main section.final .form{background:#fff!important;border-radius:28px!important}
+html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
+html body main section.dark{background:#000!important;color:#F5F5F7}
+html body main section.dark h2:not(#_),html body main section.dark h3:not(#_){color:#F5F5F7!important}
+html body main section.dark p{color:#A1A1A6!important}
+/* блог на главной: серая секция, белая карточка */
+html body main section#blog{background:#F5F5F7!important}
+html body main section#blog .case{background:#fff!important;border:0!important;border-radius:28px!important;box-shadow:none!important}
+html body main section#blog .case h3:not(#_){font-size:clamp(24px,2.4vw,32px)!important}
+
+/* ===== первый экран ===== */
+html body .hx6{position:relative;background:#fff!important;text-align:center;padding:72px 0 0;overflow:hidden}
+html body .hx6::before,html body .hx6::after{display:none!important}
+html body .hx6 .hx-txt{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 32px}
+html body .hx6 h1{font-size:clamp(40px,5.3vw,76px)!important;line-height:1.03!important;font-weight:600!important;letter-spacing:-.045em!important;color:#1D1D1F!important;margin:0 auto 22px!important;max-width:1120px!important;text-wrap:balance}
+html body .hx6 .hx-txt p{font-size:clamp(18px,1.55vw,22px)!important;line-height:1.45!important;color:#6E6E73!important;max-width:780px!important;margin:0 auto 32px!important;text-wrap:balance}
+html body .hx6 .btn{padding:17px 32px!important;font-size:18px!important}
+/* поле графика в тех же пропорциях, что и экран: линия и свечение не сплющиваются */
+/* график подтянут под кнопку: правый верхний край линии заходит на уровень кнопки, кнопку не перекрывает */
+html body .hx6 .g6{position:relative;z-index:1;margin-top:-5vw;pointer-events:none}
+html body .hx6 .g6 svg{display:block;width:100%;overflow:visible}
+html body .hx6 .g6 .g6d{height:auto;aspect-ratio:1440/300}
+html body .hx6 .g6 .g6m{display:none}
+@media(max-width:640px){html body .hx6 .g6{margin-top:4px}html body .hx6 .g6 .g6d{display:none}html body .hx6 .g6 .g6m{display:block;height:clamp(190px,54vw,250px)}}
+html body .hx6 .ln{stroke-dasharray:100;stroke-dashoffset:100;animation:g6ln 2.4s cubic-bezier(.3,.6,.2,1) .25s forwards!important}
+html body .hx6 .ar{opacity:0;animation:g6fd 1.2s ease 1.1s forwards!important}
+html body .hx6 .br{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:g6br .9s cubic-bezier(.3,.7,.2,1) forwards!important}
+@keyframes g6ln{to{stroke-dashoffset:0}}
+@keyframes g6fd{to{opacity:1}}
+@keyframes g6br{to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){html body .hx6 .ln{stroke-dashoffset:0;animation:none!important}html body .hx6 .ar{opacity:1;animation:none!important}html body .hx6 .br{transform:none;animation:none!important}}
+@media(max-width:640px){html body .hx6{padding-top:64px}html body .hx6 .hx-txt{padding:0 20px}html body .hx6 .btn{width:100%;justify-content:center}}
+
+/* ===== «Кому подходит»: строки «ситуация → решение» ===== */
+html body .pains-v2 .row{border-top:1px solid #E8E8ED!important;background:none!important;border-radius:0!important;padding:30px 0!important;gap:56px}
+html body .pains-v2 .pl .row:last-child{border-bottom:1px solid #E8E8ED!important}
+html body .pains-v2 .row .pb{color:#6E6E73!important;font-size:18px!important;font-weight:400!important}
+html body .pains-v2 .row .ps{color:#1D1D1F!important;font-size:23px!important;font-weight:600!important;letter-spacing:-.018em!important}
+
+/* ===== главная, «С чем ко мне приходят»: боли слева, черта, услуга справа ===== */
+html body .flow{gap:0!important}
+html body .flow .grp{grid-template-columns:1fr 64px 1.1fr!important;padding:34px 0;border-top:1px solid #E8E8ED!important}
+html body .flow .grp:last-child{border-bottom:1px solid #E8E8ED!important}
+html body .flow .fp{grid-auto-rows:auto!important;gap:10px!important}
+html body .flow .fp p{background:none!important;padding:0!important;border-radius:0!important;font-size:17px!important;color:#6E6E73!important}
+html body .flow .fc{align-self:center!important;height:2px!important;background:#B9AEFF!important;margin:0 14px;border-radius:2px!important}
+html body .flow .fc::before,html body .flow .fc::after{display:none!important}
+html body .flow .fs{display:block!important;background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+html body .flow .fs::before{display:none!important}
+html body .flow .fs b{display:block;font-size:30px!important;font-weight:600!important;letter-spacing:-.025em!important;color:#1D1D1F!important;margin:0 0 8px}
+html body .flow .fs p{font-size:19px!important;font-weight:400!important;line-height:1.4!important;letter-spacing:0!important;color:#1D1D1F!important;margin:0 0 10px!important}
+html body .flow .fs i{display:inline-block;font-size:17px!important;color:#6B5BFF!important}
+html body .flow .grp:hover .fs{background:none!important}
+html body .flow .grp:hover .fs b{color:#6B5BFF!important}
+html body .pains-v2 .pcta{background:#F5F5F7!important;border-radius:28px!important;margin-top:40px;box-shadow:none!important}
+html body .pains-v2 .pcta:hover{background:#EEEEF2!important}
+html body .pains-v2 .pcta .pb{color:#6E6E73!important;font-size:15px!important}
+html body .pains-v2 .pcta .ps{color:#424245!important;font-size:17px!important}
+html body .pains-v2 .pcta .ps b{display:block!important;color:#1D1D1F!important;font-size:26px!important;font-weight:600!important;letter-spacing:-.02em;margin:4px 0 4px!important}
+html body .pains-v2 .pcta .pbtn{background:#6B5BFF!important;color:#fff!important;border-radius:999px!important;padding:15px 26px!important;font-weight:500}
+@media(max-width:900px){html body .flow .grp{grid-template-columns:1fr!important;gap:16px}html body .flow .fc{width:48px;margin:0}html body .flow .fs b{font-size:24px!important}}
+
+/* ===== услуги на главной и «Как устроена работа» ===== */
+html body .svc-v2 .kv2{background:#F5F5F7!important;border-radius:28px!important}
+html body .svc-v2 .kv-disc{background:#fff!important;color:#4B3CE0!important}
+html body .svc-v2 .kv-path::before{background:#D2D2D7!important}
+html body .svc-v2 .sv article{background:#F5F5F7!important;border:0!important;border-radius:28px!important;box-shadow:none!important}
+html body .svc-v2 .sv h3{font-size:34px!important;font-weight:600!important}
+html body .svc-v2 .gain{color:#1D1D1F}
+html body .svc-v2 .sv-d p{color:#424245}
+
+/* ===== страницы услуг ===== */
+html body .vd-inc .il>div{border-top:1px solid #E8E8ED!important}
+html body .vd-inc h3{font-weight:600!important}
+html body .vd-inc .il p{color:#424245!important}
+html body .vd-note{background:#F5F5F7!important;border:0!important;border-radius:28px!important;color:#424245!important}
+html body .vd-note b{color:#1D1D1F!important;font-weight:600!important}
+html body .vd-price .pg{background:#F5F5F7!important;border-radius:28px!important}
+
+/* ===== вопросы ===== */
+html body section.faq details{border-top:1px solid #E8E8ED!important}
+html body section.faq details:last-child{border-bottom:1px solid #E8E8ED!important}
+html body section.faq summary{font-weight:600!important;font-size:20px!important;letter-spacing:-.015em;color:#1D1D1F}
+html body section.faq p{color:#6E6E73!important}
+
+/* ===== подвал ===== */
+html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!important}
+
+/* ===== первый экран «Обо мне», блога и статей: белый, крупный плотный заголовок ===== */
+html body .hero{background:#fff!important}
+html body .hero canvas{display:none!important}
+html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
+html body .hero p{color:#6E6E73}
+
+/* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
+html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}
+html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):hover{transform:none!important;box-shadow:none!important}
+html body main .pipe .key,html body main section:has(+ #ekonomiya) .cards>div:last-child:not(#_){border-radius:28px!important;box-shadow:none!important;background:#6B5BFF!important}
+html body main .fix .bad{font-weight:400!important;color:#6E6E73!important}
+html body main .fix .bad::before{display:none!important}
+html body main .fix .good{color:#1D1D1F!important;font-size:18px!important;font-weight:500!important}
+html body main .fix .good b{color:#6B5BFF!important;font-weight:500!important}
+html body main .price .card .sum{font-weight:600!important;letter-spacing:-.03em!important}
+html body .hero.me h1:not(#_){font-size:clamp(40px,5vw,68px)!important}
+html body #korotko .w{background:#F5F5F7!important;border-radius:28px!important}
+
+/* ===== блог: карточки статей светло-серые, метка «Кейс/Статья» мелким сиреневым текстом ===== */
+html body main .hero + section{padding-top:24px}
+html body main .posts .post{background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important;padding:36px 36px 32px!important;transition:background .2s}
+html body main .posts .post:hover{background:#EEEEF2!important;transform:none!important}
+html body main .posts .ptag{background:none!important;padding:0!important;border:0!important;color:#6B5BFF!important;font-size:12px!important;font-weight:600!important;letter-spacing:.06em!important;text-transform:uppercase}
+html body main .posts .post h3:not(#_){font-size:clamp(21px,1.9vw,26px)!important;line-height:1.2!important;color:#1D1D1F!important}
+html body main .posts .post p{color:#6E6E73!important}
+html body main .posts .pmeta{color:#86868B!important}
+html body main .posts .pmeta b{color:#6B5BFF!important;font-weight:500!important}
+
+/* ===== «Обо мне»: разделы чередуются белым и светло-серым ===== */
+html body main section.prose:nth-of-type(even){background:#F5F5F7!important}
+</style>
 </body>
 </html>

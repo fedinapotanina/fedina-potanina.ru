@@ -30,10 +30,10 @@
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://fedina-potanina.ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://fedina-potanina.ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "ИИ в маркетинге", "item": "https://fedina-potanina.ru/blog/ii-v-marketinge/"}]},
   {"@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": "Заменит ли ИИ маркетолога?", "acceptedAnswer": {"@type": "Answer", "text": "ИИ не заменит маркетолога, но возьмет на себя большую часть его рутины: сбор данных, отчеты, черновики текстов. Решать, что делать с выводами, и отвечать за деньги все равно должен человек. Меняется другое: ИИ делает выгрузки, а маркетолог тратит время на решения."}},
-   {"@type": "Question", "name": "С чего начать внедрение ИИ в маркетинг?", "acceptedAnswer": {"@type": "Answer", "text": "Внедрение ИИ в маркетинг лучше начинать с еженедельного отчета по цифрам. Это самая понятная рутина: видно, сколько времени она съедала, и легко проверить, не ошибся ли ИИ. Дальше по той же схеме переходите к внешним источникам, а затем к рассылкам, текстам и проверке сайта."}},
+   {"@type": "Question", "name": "С чего начать внедрение ИИ в маркетинг?", "acceptedAnswer": {"@type": "Answer", "text": "Внедрение ИИ в маркетинг лучше начинать с еженедельного отчета по цифрам. Это самая понятная рутина: видно, сколько времени она съедала, и легко проверить, не ошибся ли ИИ. Дальше по той же схеме отдайте ИИ сбор цен конкурентов и отзывов, а затем рассылки, тексты и проверку сайта."}},
    {"@type": "Question", "name": "Какие инструменты ИИ нужны для маркетинга?", "acceptedAnswer": {"@type": "Answer", "text": "Для маркетинга с ИИ нужны две вещи: сама модель (ChatGPT, Claude, Gemini или YandexGPT) и доступ модели к вашим данным: аналитике, рекламным кабинетам, сервису рассылок, сайту. Без доступа к данным ИИ пишет общие советы, а с доступом работает с вашими цифрами."}},
    {"@type": "Question", "name": "Чем ИИ-агенты в маркетинге отличаются от чата с нейросетью?", "acceptedAnswer": {"@type": "Answer", "text": "ИИ-агенты в маркетинге отличаются от чата тем, что сами ходят за данными и делают работу по расписанию: собирают цифры, готовят отчет, отправляют страницы в поиск. Чат отвечает только на то, что вы в него вставили."}},
-   {"@type": "Question", "name": "Сколько стоит внедрить ИИ в маркетинг?", "acceptedAnswer": {"@type": "Answer", "text": "Стоимость внедрения ИИ в маркетинг складывается из подписки на модель и времени на настройку. Цена подписки указана на сайте выбранной модели. Цена настройки зависит от того, сколько у вас каналов и где лежат ваши данные. Начать можно с часовой консультации за 14 990 ₽."}}
+   {"@type": "Question", "name": "Сколько стоит внедрить ИИ в маркетинг?", "acceptedAnswer": {"@type": "Answer", "text": "Стоимость внедрения ИИ в маркетинг складывается из подписки на модель и времени на настройку. Цена подписки указана на сайте выбранной модели. Цена настройки зависит от того, сколько у вас рекламы, рассылок и соцсетей и где лежат ваши данные. Начать можно с часовой консультации за 14 990 ₽."}}
   ]}
  ]
 }</script>
@@ -423,9 +423,16 @@ body,body *:not(svg):not(svg *){font-family:'Geist',sans-serif!important}
 
 /* 1. градиенты: ни в фоне, ни в тексте */
 *:not(select),*::before,*::after{background-image:none!important}
-.grad,h1 span,h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
+h2 em,h2 span,.keep h3{color:inherit!important;-webkit-text-fill-color:currentColor!important;animation:none!important;font-style:normal!important}
 .keep h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
 #aurora,.chat::before,.chat:before{display:none!important}
+/* главный заголовок: один акцент градиентом, читаемый размер и межстрочный */
+h1 .grad{background-image:linear-gradient(100deg,#111 20%,#6B5BFF 50%,#C76B98 70%,#111 90%)!important;background-size:220% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;animation:sheen 7s ease-in-out infinite!important;font-style:normal!important}
+@keyframes sheen{50%{background-position:100% 0}}
+@media(prefers-reduced-motion:reduce){h1 .grad{animation:none!important;background-position:40% 0!important}}
+.hero h1{letter-spacing:-.02em!important;line-height:1.04!important}
+.hub-hero h1{font-size:clamp(38px,4.4vw,60px)!important;max-width:1100px!important}
+.hub-hero h1 .grad{display:block}
 .hero{background:#F1EEFF!important}
 footer.site{background:#fff!important}
 
@@ -537,7 +544,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 }
 @media(max-width:700px){
   .hero h1{font-size:44px!important;line-height:1!important}
-  .hub-hero h1{font-size:40px!important}
+  .hub-hero h1{font-size:34px!important;line-height:1.08!important}
   main h2{font-size:30px!important}
   main h3{font-size:20px!important}
   main .btn,main .btn-me,.hero .btn,.hero .btn-me{display:flex!important;width:100%!important;box-sizing:border-box;justify-content:center;align-items:center;white-space:nowrap;min-height:60px;padding:0 20px!important;font-size:17px!important;font-weight:500!important}
@@ -562,6 +569,37 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 .al.done i{color:#6B5BFF}.al.done i::before{background:#6B5BFF}
 .al .s{display:none}.al.done .p{display:none}.al.done .s{display:block}
 @media(max-width:700px){figure.photo:has(.alerts){height:600px!important}.al{width:88%}.al:nth-child(n+5){display:none}}
+
+/* первый экран главной: ситуация клиента слева, фото справа */
+.hero-me{text-align:center!important;padding:72px 32px 80px!important}
+.hero-me .hm{position:relative;max-width:1180px;margin:0 auto;display:block}
+.hero-me .hm-txt{max-width:960px;margin:0 auto}
+.hero-me h1{margin:0 0 24px!important;max-width:none!important;font-size:clamp(40px,4.6vw,64px)!important;line-height:1.06!important}
+.hero-me h1 .grad{display:inline!important}
+.hero-me p{margin:0 auto 32px!important;max-width:640px!important;font-size:21px!important;line-height:1.5}
+.hero-me .hm-photo{margin:0;justify-self:end;width:100%;max-width:360px}
+.hero-me .hm-photo img{display:block;width:100%;height:auto;border-radius:16px!important}
+.hero-me figcaption{margin-top:12px;font-size:15px;color:#5E5E5E}
+@media(max-width:860px){
+  .hero-me{padding:28px 20px 44px!important}
+  .hero-me .hm{grid-template-columns:1fr;gap:22px}
+  .hero-me .hm-photo{order:-1;justify-self:start;display:flex;align-items:center;gap:14px;max-width:none}
+  .hero-me .hm-photo img{width:72px;height:72px;object-fit:cover;object-position:50% 18%;border-radius:999px!important;flex:none}
+  .hero-me figcaption{margin:0;font-size:16px;color:#111}
+  .hero-me h1{font-size:36px!important;line-height:1.08!important}
+  .hero-me p{font-size:18px!important}
+}
+
+/* карточки услуг: выгода первой строкой, цена обычным пунктом списка; консультация без крупной цены */
+.svc .gain{font-size:20px;line-height:1.4;color:#111;font-weight:500;margin:6px 0 20px}
+.konsult .sum{font-size:24px!important;color:#111!important;font-weight:500!important;line-height:1.3!important}
+.konsult .hook{color:#6B5BFF;font-size:18px;font-weight:500;margin-top:10px;line-height:1.35;max-width:340px}
+/* цена простым текстом, без крупных цифр (28.12) */
+.sum,.konsult .sum,.price .card.main .sum,.price .card.main .sum~.sum,.price .card:not(.main) .sum{font:500 20px/1.35 var(--fb)!important;letter-spacing:0!important;color:#111!important;margin:10px 0 8px!important}
+.sum small{font-size:inherit!important;font-weight:400!important;color:#5E5E5E!important;white-space:normal!important}
+/* заголовки внутренних страниц и статей как на главной, не 117px (28.12) */
+.hero:not(.hero-me) h1{font-size:clamp(36px,4.6vw,62px)!important;line-height:1.06!important;letter-spacing:-.02em!important}
+@media(max-width:860px){.hero:not(.hero-me) h1{font-size:34px!important;line-height:1.1!important}}
 </style>
 </head>
 <body>
@@ -572,13 +610,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
       <div class="dd-nav">
         <button type="button" aria-expanded="false" aria-haspopup="true">Услуги <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="panel">
-          <a href="/#konsultaciya"><b>Консультация</b><span>час разбора вашей ситуации</span></a>
+          <a href="/#konsultaciya"><b>Консультация</b><span>изучу бизнес и пришлю план аудита и ведения</span></a>
           <a href="/marketingovyj-audit/"><b>Маркетинговый аудит</b><span>6 недель: нахожу, где теряются деньги, и исправляю</span></a>
-          <a href="/vedenie-marketinga/"><b>Ведение маркетинга</b><span>веду маркетинг вашей компании постоянно</span></a>
-          <a href="/samoobuchayushchijsya-marketing/"><b>Самообучающийся маркетинг на ИИ-агентах</b><span>система на ваших цифрах</span></a>
+          <a href="/vedenie-marketinga/"><b>Ведение маркетинга</b><span>от 3 месяцев: реклама, сайт, рассылки и отчеты</span></a>
+          <a href="/samoobuchayushchijsya-marketing/"><b>Самообучающийся маркетинг</b><span>рутину делают ИИ‑агенты</span></a>
         </div>
       </div>
-      <a href="/#kejsy">Кейсы</a>
       <a href="/blog/">Блог</a>
       <a href="/obo-mne/">Обо мне</a>
       <a class="m-cta" href="/#anketa">Обсудить задачу</a>
@@ -597,7 +634,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
   <div class="chip"><i></i><a href="/blog/" style="color:inherit">Блог</a> · 17 декабря 2026</div>
   <div class="kicker">ИИ в маркетинге</div>
   <h1>ИИ в маркетинге:<br><span class="grad">что он умеет на практике</span></h1>
-  <p>Последний год я вела маркетинг вместе с ИИ-агентами. Внутри компании они работали с данными: базой клиентов, аналитикой, рассылками, статьями и сайтом. Вовне ходили в интернет и собирали то, что происходит вокруг: цены и условия конкурентов, отзывы о компании и о конкурентах, новости рынка. Рассказываю, что из этого работает, где ИИ ошибается и как внедрить его в маркетинг небольшой компании.</p>
+  <p>Последний год я вела маркетинг вместе с ИИ‑агентами. Внутри компании они работали с данными: базой клиентов, аналитикой, рассылками, статьями и сайтом. Вовне ходили в интернет и собирали то, что происходит вокруг: цены и условия конкурентов, отзывы о компании и о конкурентах, новости рынка. Рассказываю, что из этого работает, где ИИ ошибается и как внедрить его в маркетинг небольшой компании.</p>
   <a class="btn" href="#kak-vnedrit">Как внедрить по шагам</a>
 </div>
 
@@ -611,7 +648,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
       <dt>Что отдать ИИ</dt><dd>Отчеты, сбор данных, черновики текстов, проверку сайта, анализ рассылок и постов</dd>
       <dt>Что оставить себе</dt><dd>Стратегию, бюджет, решения по выводам, финальную проверку текстов</dd>
       <dt>С чего начать</dt><dd>С еженедельного отчета по самым важным цифрам</dd>
-      <dt>Что нужно</dt><dd>ИИ-модель и доступ к данным: аналитике, рекламе, рассылкам, сайту</dd>
+      <dt>Что нужно</dt><dd>ИИ‑модель и доступ к данным: аналитике, рекламе, рассылкам, сайту</dd>
     </dl>
   </div>
 </section>
@@ -619,13 +656,13 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section>
   <div class="w">
     <h2>Где ИИ уже работает в маркетинге</h2>
-    <p class="lead">Вот задачи, которые я отдавала ИИ-агентам в реальной работе. Все они повторяются каждую неделю и съедают время, но не требуют решений.</p>
+    <p class="lead">Вот задачи, которые я отдавала ИИ‑агентам в реальной работе. Все они повторяются каждую неделю и съедают время, но не требуют решений.</p>
     <div class="list">
-      <div><h3>Отчеты и аналитика</h3><p>Агент каждый понедельник собирает самые важные цифры из аналитики, рекламных кабинетов, рассылок и базы и пишет отчет простыми словами. Одни только отчеты и сбор данных экономили до 8 часов работы в неделю.</p></div>
-      <div><h3>Рассылки</h3><p>ИИ разбирает историю писем и находит, что приносит деньги. Например, он разобрал 500 писем и проверил, стоит ли слать письмо повторно тем, кто его не открыл. Повтор приносит почти втрое меньше выручки, чем первая отправка, а отписок дает почти столько же. Из этих цифр мы сделали вывод: больше одного повтора не делать.</p></div>
+      <div><h3>Отчеты и аналитика</h3><p>Агент каждый понедельник собирает самые важные цифры из аналитики, рекламных кабинетов, рассылок и базы и пишет отчет простыми словами.</p></div>
+      <div><h3>Рассылки</h3><p>ИИ разбирает историю писем и находит, что приносит деньги. Например, он разобрал 500 писем и проверил, стоит ли слать письмо повторно тем, кто его не открыл. Повтор приносит почти втрое меньше выручки, чем первая отправка, а отписок дает почти столько же. Из этих цифр я сделала вывод: больше одного повтора не делать.</p></div>
       <div><h3>Посты в соцсетях</h3><p>ИИ может готовить посты с дизайном, публиковать их по вашим правилам и разбирать, какие рубрики люди больше лайкают и чем делятся. В одном канале подборку скидок пересылали друзьям на 60% чаще, чем обычный пост того же месяца.</p></div>
-      <div><h3>SEO и сайт</h3><p>Агент обходит сайт и находит битые ссылки, дубли страниц и страницы, на которые нет ссылок. Новые страницы он перелинковывает и сам отправляет в Яндекс и Google, а потом проверяет, попали ли они в поиск.</p></div>
-      <div><h3>Спрос и тексты</h3><p>ИИ сверяет запросы из Wordstat со страницами сайта и показывает, на какие вопросы у вас нет ответа. Эту статью я написала после такой проверки своего сайта.</p></div>
+      <div><h3>SEO и сайт</h3><p>Агент обходит сайт и находит ссылки, которые никуда не ведут, страницы-повторы и страницы, на которые нельзя попасть с других страниц сайта. На новые страницы он ставит ссылки с похожих, сам отправляет их в Яндекс и Google и проверяет, появились ли они в поиске.</p></div>
+      <div><h3>Спрос и тексты</h3><p>ИИ сверяет, что люди ищут в Яндексе, со страницами сайта и показывает, на какие вопросы у вас нет ответа. Эту статью я написала после такой проверки своего сайта.</p></div>
       <div><h3>Цены конкурентов</h3><p>Агент по расписанию проверяет цены и условия конкурентов и сообщает, если что-то поменялось.</p></div>
     </div>
   </div>
@@ -636,8 +673,8 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <h2>Сколько экономит ИИ в маркетинге</h2>
     <p class="lead">Экономию от ИИ стоит считать в часах и в деньгах. Вот что видно на реальной работе.</p>
     <div class="cards">
-      <div><h3>Время команды</h3><p>Одни только отчеты и сбор данных экономили до 8 часов работы в неделю, то есть примерно рабочий день каждую неделю. Это время уходит на гипотезы и решения.</p></div>
-      <div><h3>Команда</h3><p>Рутину делают агенты, поэтому свой маркетолог успевает главное вместо выгрузок, а небольшой компании не приходится нанимать людей ради рутины.</p></div>
+      <div><h3>Время команды</h3><p>Одни только отчеты и сбор данных экономили команде примерно рабочий день каждую неделю. Это время уходит на гипотезы и решения.</p></div>
+      <div><h3>Команда</h3><p>Рутину делают агенты: свой маркетолог занимается главным, а не таблицами, и небольшой компании не нужно нанимать людей ради рутины.</p></div>
       <div><h3>Деньги на ошибках</h3><p>Агент замечает то, что человек пропустил бы: лишний повтор рассылки, после которого люди отписываются, или накрученные реакции, на которые нельзя опираться в решениях.</p></div>
     </div>
   </div>
@@ -645,11 +682,11 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 
 <section>
   <div class="w">
-    <h2>ИИ-агенты в маркетинге: <em>чем они отличаются от чата</em></h2>
-    <p class="lead">Большинство пользуется ИИ как чатом: полчаса сочиняют промт «ты маркетолог с 20-летним опытом, думай шаг за шагом», вставляют текст и получают ответ. Это полезно, но экономит минуты, если не считать полчаса на промт. Часы экономят ИИ-агенты.</p>
+    <h2>ИИ‑агенты в маркетинге: <em>чем они отличаются от чата</em></h2>
+    <p class="lead">Большинство пользуется ИИ как чатом: полчаса сочиняют промт «ты маркетолог с 20-летним опытом, думай шаг за шагом», вставляют текст и получают ответ. Это полезно, но экономит минуты, если не считать полчаса на промт. Часы экономят ИИ‑агенты.</p>
     <div class="cards">
       <div><h3>Чат</h3><p>Отвечает только на то, что вы в него вставили. Ваших цифр он не видит, поэтому даже «лучший маркетолог мира» из промта дает общие советы.</p></div>
-      <div><h3>ИИ-агент</h3><p>Сам ходит в аналитику, рекламный кабинет, сервис рассылок и на сайт. Работает по расписанию и приносит результат на проверку.</p></div>
+      <div><h3>ИИ‑агент</h3><p>Сам ходит в аналитику, рекламный кабинет, сервис рассылок и на сайт. Работает по расписанию и приносит результат на проверку.</p></div>
       <div><h3>Самообучающийся агент</h3><p>Записывает, чего ждали от каждого действия. Через несколько недель сверяет ожидания с цифрами и предлагает новые правила, а человек решает, какие оставить. Подробнее про <a href="/samoobuchayushchijsya-marketing/">самообучающийся маркетинг</a>.</p></div>
     </div>
   </div>
@@ -670,11 +707,11 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 
 <section id="vahty">
   <div class="w">
-    <h2>Правила для агентов: <em>как сделать, чтобы агенты не косячили</em></h2>
-    <p class="lead">Агента мало настроить один раз. Длинную работу мы отдаем агенту вместе со списком правил, проверкой на старте и человеком, без которого нельзя тратить деньги.</p>
+    <h2>Правила для агентов: <em>как сделать, чтобы они не ошибались</em></h2>
+    <p class="lead">Агента мало настроить один раз. Длинную работу я отдаю агенту вместе со списком правил, проверкой на старте и человеком, без которого нельзя тратить деньги.</p>
     <div class="cards">
-      <div><h3>Правила из ошибок</h3><p>Каждую ошибку, которую поймал человек, записываем в список правил. Агент читает его перед работой, поэтому человеку достаточно объяснить каждую ошибку один раз.</p></div>
-      <div><h3>Проверка на старте</h3><p>Перед работой агент решает пару задач, ответ на которые мы уже знаем. Не сошлось, значит работа не начинается: сначала чиним.</p></div>
+      <div><h3>Правила из ошибок</h3><p>Каждую ошибку, которую поймал человек, я записываю в список правил. Агент читает его перед работой, поэтому человеку достаточно объяснить каждую ошибку один раз.</p></div>
+      <div><h3>Проверка на старте</h3><p>Перед работой агент решает пару задач, ответ на которые я уже знаю. Не сошлось, значит работа не начинается: сначала я исправляю ошибку.</p></div>
       <div><h3>Перечитать правила по ходу</h3><p>В длинной работе агент забывает начало. Поэтому через каждые несколько задач он заново перечитывает правила.</p></div>
       <div><h3>Чужая цифра это гипотеза</h3><p>Если сумму посчитал другой скрипт или агент, агент пересчитывает ее с нуля и показывает, откуда взята каждая цифра. Что не проверено, помечается как предположение.</p></div>
       <div><h3>Деньги только через человека</h3><p>Агент приносит решение карточкой: суть, что уже сделано, что нужно решить. Деньги, письма клиентам и все, что нельзя отменить, он делает только после слова человека.</p></div>
@@ -685,14 +722,14 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section id="kak-vnedrit">
   <div class="w">
     <h2>Как внедрить ИИ в маркетинг <em>по шагам</em></h2>
-    <p class="lead">Так я внедряла ИИ в маркетинг международной интернет-торговли. Для небольшой компании схема та же, просто каналов меньше.</p>
+    <p class="lead">Так я внедряла ИИ в маркетинг международной интернет-торговли. Для небольшой компании схема та же, просто рекламы и рассылок меньше.</p>
     <div class="steps">
       <div><h3>1. Выпишите рутину</h3><p>Выпишите, что вы каждую неделю делаете одинаково: отчеты, выгрузки, письма, посты. Это и есть задачи для ИИ.</p></div>
       <div><h3>2. Начните с отчета</h3><p>Отдайте ИИ еженедельный отчет по цифрам. Его легко проверить, и сразу видно, сколько времени вы сэкономили.</p></div>
       <div class="key"><h3>3. Дайте доступ к данным</h3><p>Подключите аналитику, рекламу, рассылки и сайт. Без этого ИИ остается чатом с общими советами.</p></div>
       <div><h3>4. Проверяйте выводы</h3><p>Первые недели сверяйте каждую цифру и каждый вывод. Потом проверяйте выборочно.</p></div>
     </div>
-    <p style="margin-top:28px">Пятый шаг: записывайте, что поменяли и чего ждете, и через 2–4 недели сверяйтесь с цифрами. Тогда ИИ учится на вашем бизнесе. Если хотите, чтобы я настроила это под ваш сайт, посмотрите мои услуги: <a href="/samoobuchayushchijsya-marketing/">настройка самообучающегося маркетинга</a> или <a href="/vedenie-marketinga/">ведение маркетинга</a> целиком.</p>
+    <p style="margin-top:28px">Пятый шаг: записывайте, что поменяли и чего ждете, и через 2-4 недели сверяйтесь с цифрами. Тогда ИИ учится на вашем бизнесе. Если хотите, чтобы я настроила это под ваш сайт, посмотрите мои услуги: <a href="/samoobuchayushchijsya-marketing/">настройка самообучающегося маркетинга</a> или <a href="/vedenie-marketinga/">ведение маркетинга</a> целиком.</p>
   </div>
 </section>
 
@@ -713,10 +750,10 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
   <div class="w">
     <h2>Вопросы про ИИ в маркетинге</h2>
     <details><summary>Заменит ли ИИ маркетолога?</summary><p>ИИ не заменит маркетолога, но возьмет на себя большую часть его рутины: сбор данных, отчеты, черновики текстов. Решать, что делать с выводами, и отвечать за деньги все равно должен человек. Меняется другое: ИИ делает выгрузки, а маркетолог тратит время на решения.</p></details>
-    <details><summary>С чего начать внедрение ИИ в маркетинг?</summary><p>Внедрение ИИ в маркетинг лучше начинать с еженедельного отчета по цифрам. Это самая понятная рутина: видно, сколько времени она съедала, и легко проверить, не ошибся ли ИИ. Дальше по той же схеме переходите к внешним источникам, а затем к рассылкам, текстам и проверке сайта.</p></details>
+    <details><summary>С чего начать внедрение ИИ в маркетинг?</summary><p>Внедрение ИИ в маркетинг лучше начинать с еженедельного отчета по цифрам. Это самая понятная рутина: видно, сколько времени она съедала, и легко проверить, не ошибся ли ИИ. Дальше по той же схеме отдайте ИИ сбор цен конкурентов и отзывов, а затем рассылки, тексты и проверку сайта.</p></details>
     <details><summary>Какие инструменты ИИ нужны для маркетинга?</summary><p>Для маркетинга с ИИ нужны две вещи: сама модель (ChatGPT, Claude, Gemini или YandexGPT) и доступ модели к вашим данным: аналитике, рекламным кабинетам, сервису рассылок, сайту. Без доступа к данным ИИ пишет общие советы, а с доступом работает с вашими цифрами.</p></details>
-    <details><summary>Чем ИИ-агенты в маркетинге отличаются от чата с нейросетью?</summary><p>ИИ-агенты в маркетинге отличаются от чата тем, что сами ходят за данными и делают работу по расписанию: собирают цифры, готовят отчет, отправляют страницы в поиск. Чат отвечает только на то, что вы в него вставили.</p></details>
-    <details><summary>Сколько стоит внедрить ИИ в маркетинг?</summary><p>Стоимость внедрения ИИ в маркетинг складывается из подписки на модель и времени на настройку. Цена подписки указана на сайте выбранной модели. Цена настройки зависит от того, сколько у вас каналов и где лежат ваши данные. Начать можно с часовой консультации за 14 990 ₽.</p></details>
+    <details><summary>Чем ИИ‑агенты в маркетинге отличаются от чата с нейросетью?</summary><p>ИИ‑агенты в маркетинге отличаются от чата тем, что сами ходят за данными и делают работу по расписанию: собирают цифры, готовят отчет, отправляют страницы в поиск. Чат отвечает только на то, что вы в него вставили.</p></details>
+    <details><summary>Сколько стоит внедрить ИИ в маркетинг?</summary><p>Стоимость внедрения ИИ в маркетинг складывается из подписки на модель и времени на настройку. Цена подписки указана на сайте выбранной модели. Цена настройки зависит от того, сколько у вас рекламы, рассылок и соцсетей и где лежат ваши данные. Начать можно с часовой консультации за 14 990 ₽.</p></details>
   </div>
 </section>
 
@@ -724,7 +761,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
   <div class="w about">
     <h2>Кто написал</h2>
     <div>
-      <p>Анастасия Федина. Восемь лет руководила маркетингом и продуктом в международной интернет-торговле, до этого работала в Яндексе и Mail.Ru Group. За последний год перевела рутину маркетинга на ИИ-агентов: отчеты, рассылки, статьи и посты агенты готовили по ее правилам, а команда тратила освободившееся время на гипотезы и стратегию.</p>
+      <p>Анастасия Федина. Восемь лет руководила маркетингом и продуктом в международной интернет-торговле, до этого работала в Яндексе и Mail.Ru Group. За последний год перевела рутину маркетинга на ИИ‑агентов: отчеты, рассылки, статьи и посты агенты готовили по ее правилам, а команда тратила освободившееся время на гипотезы и стратегию.</p>
       <p><a href="/obo-mne/">Подробнее обо мне</a></p>
     </div>
   </div>
@@ -733,7 +770,7 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
 <section class="final" id="anketa">
   <div class="w">
     <h2>Хотите внедрить ИИ в свой маркетинг?</h2>
-    <p class="lead" style="margin:0 auto 34px">Расскажите, какие у вас каналы и что отнимает больше всего времени. Я отвечу, что можно отдать ИИ, и предложу время для разговора.</p>
+    <p class="lead" style="margin:0 auto 34px">Расскажите, где вы рекламируетесь и общаетесь с клиентами и что отнимает больше всего времени. Я отвечу, что можно отдать ИИ, и предложу время для разговора.</p>
     <form class="form" id="lead" data-lang="ru" novalidate>
       <div class="row2">
         <label>Как вас зовут *<input name="Имя" required autocomplete="name"></label>
@@ -754,8 +791,8 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
           <select name="Бюджет">
             <option>Не знаю</option>
             <option>До 100 000 ₽</option>
-            <option>100 000 – 500 000 ₽</option>
-            <option>500 000 – 2 млн ₽</option>
+            <option>от 100 000 до 500 000 ₽</option>
+            <option>от 500 000 ₽ до 2 млн ₽</option>
             <option>Больше 2 млн ₽</option>
           </select></label>
       </div>
@@ -785,13 +822,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
           <li><a href="/#konsultaciya">Консультация</a></li>
           <li><a href="/marketingovyj-audit/">Маркетинговый аудит</a></li>
           <li><a href="/vedenie-marketinga/">Ведение маркетинга</a></li>
-          <li><a href="/samoobuchayushchijsya-marketing/">Самообучающийся маркетинг на ИИ-агентах</a></li>
+          <li><a href="/samoobuchayushchijsya-marketing/">Самообучающийся маркетинг</a></li>
         </ul>
       </div>
       <div>
         <h4>Материалы</h4>
         <ul>
-          <li><a href="/#kejsy">Кейсы</a></li>
           <li><a href="/blog/">Блог</a></li>
           <li><a href="/obo-mne/">Обо мне</a></li>
         </ul>
@@ -819,7 +855,7 @@ if (location.protocol === 'http:' && location.hostname === 'localhost') {
 </script>
 <script>
 // aurora
-(function(){const c=document.getElementById('aurora'),x=c.getContext('2d');let w,h,t0=performance.now();
+(function(){const c=document.getElementById('aurora');if(!c)return;const x=c.getContext('2d');let w,h,t0=performance.now();
 function rs(){w=c.width=c.offsetWidth*devicePixelRatio;h=c.height=c.offsetHeight*devicePixelRatio}rs();addEventListener('resize',rs);
 const B=[{c:[169,156,255],r:.45,sx:.18,sy:.12,ox:.25,oy:.35},{c:[255,196,214],r:.4,sx:.13,sy:.17,ox:.75,oy:.3},{c:[190,226,255],r:.42,sx:.1,sy:.14,ox:.55,oy:.85}];
 function f(now){const k=(now-t0)/1000;x.clearRect(0,0,w,h);x.globalCompositeOperation='source-over';
@@ -830,6 +866,153 @@ requestAnimationFrame(f)}requestAnimationFrame(f)})();
 (function(){const F=[...document.querySelectorAll('.find')];const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){F.forEach((el,i)=>setTimeout(()=>el.classList.add('on'),400+i*900));io.disconnect()}},{threshold:.35});const ph=document.querySelector('figure.photo');if(ph)io.observe(ph)})();
 </script>
 <script src="/form.js" defer></script>
-<script src="/hubnav.js" defer></script>
+<style id="theme">/* 29.12.2026: оформление «как iPhone» (Настя выбрала вариант A из razbor/koncepty-dizajna-v2-2026-12-29.html).
+   Белые и светло-серые (#F5F5F7) секции, белые карточки со скруглением 28, крупные плотные заголовки,
+   первый экран: текст по центру стопкой, график роста полосой под ним. Цвета и кнопки-таблетки прежние.
+   Подключается ПОСЛЕДНИМ стилем страницы (перед <script src="/hubnav.js" defer></script>
+</body>) через apply_chrome.py, поэтому перебивает clean.css. */
+
+/* шрифт: на Mac и iPhone системный SF Pro, на остальных Geist */
+html body,html body *:not(svg):not(svg *){font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Geist",sans-serif!important}
+html body h1,html body h2,html body h3,html body h1 *,html body h2 *,html body h3 *,html body .bs-c .s,html body .flow .fs b,html body summary{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Geist",sans-serif!important}
+html body{color:#1D1D1F;-webkit-font-smoothing:antialiased}
+
+/* заголовки */
+/* :not(#_) поднимает вес селектора выше классов страниц (.svc-v2 .kv2 h3 и т.п.) */
+html body main h2:not(#_){font-weight:600!important;font-size:clamp(30px,3.9vw,48px)!important;line-height:1.08!important;letter-spacing:-.032em!important;color:#1D1D1F}
+html body main h3:not(#_){font-weight:600!important;letter-spacing:-.02em!important}
+html body main .lead{color:#6E6E73;font-size:21px;line-height:1.45}
+html body h1 .grad{background-image:linear-gradient(95deg,#6B5BFF 0%,#8F82FF 45%,#C76B98 100%)!important;background-size:100% 100%!important;background-position:0 0!important;animation:none!important}
+
+/* кнопки-таблетки прежние, чуть плотнее */
+html body main .btn{font-weight:500!important;letter-spacing:-.005em}
+
+/* шапка: белая полупрозрачная, тонкая линия снизу */
+html body header.site{background:rgba(255,255,255,.86)!important;border-bottom:1px solid #E8E8ED!important}
+html body header.site .brand{font-weight:600!important;letter-spacing:-.02em!important}
+html body header.site .menu{font-size:14px}
+
+/* секции */
+html body main section{padding-top:104px;padding-bottom:104px}
+html body main section.final{background:#F5F5F7!important}
+html body main section.final .form{background:#fff!important;border-radius:28px!important}
+html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
+html body main section.dark{background:#000!important;color:#F5F5F7}
+html body main section.dark h2:not(#_),html body main section.dark h3:not(#_){color:#F5F5F7!important}
+html body main section.dark p{color:#A1A1A6!important}
+/* блог на главной: серая секция, белая карточка */
+html body main section#blog{background:#F5F5F7!important}
+html body main section#blog .case{background:#fff!important;border:0!important;border-radius:28px!important;box-shadow:none!important}
+html body main section#blog .case h3:not(#_){font-size:clamp(24px,2.4vw,32px)!important}
+
+/* ===== первый экран ===== */
+html body .hx6{position:relative;background:#fff!important;text-align:center;padding:72px 0 0;overflow:hidden}
+html body .hx6::before,html body .hx6::after{display:none!important}
+html body .hx6 .hx-txt{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 32px}
+html body .hx6 h1{font-size:clamp(40px,5.3vw,76px)!important;line-height:1.03!important;font-weight:600!important;letter-spacing:-.045em!important;color:#1D1D1F!important;margin:0 auto 22px!important;max-width:1120px!important;text-wrap:balance}
+html body .hx6 .hx-txt p{font-size:clamp(18px,1.55vw,22px)!important;line-height:1.45!important;color:#6E6E73!important;max-width:780px!important;margin:0 auto 32px!important;text-wrap:balance}
+html body .hx6 .btn{padding:17px 32px!important;font-size:18px!important}
+/* поле графика в тех же пропорциях, что и экран: линия и свечение не сплющиваются */
+/* график подтянут под кнопку: правый верхний край линии заходит на уровень кнопки, кнопку не перекрывает */
+html body .hx6 .g6{position:relative;z-index:1;margin-top:-5vw;pointer-events:none}
+html body .hx6 .g6 svg{display:block;width:100%;overflow:visible}
+html body .hx6 .g6 .g6d{height:auto;aspect-ratio:1440/300}
+html body .hx6 .g6 .g6m{display:none}
+@media(max-width:640px){html body .hx6 .g6{margin-top:4px}html body .hx6 .g6 .g6d{display:none}html body .hx6 .g6 .g6m{display:block;height:clamp(190px,54vw,250px)}}
+html body .hx6 .ln{stroke-dasharray:100;stroke-dashoffset:100;animation:g6ln 2.4s cubic-bezier(.3,.6,.2,1) .25s forwards!important}
+html body .hx6 .ar{opacity:0;animation:g6fd 1.2s ease 1.1s forwards!important}
+html body .hx6 .br{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:g6br .9s cubic-bezier(.3,.7,.2,1) forwards!important}
+@keyframes g6ln{to{stroke-dashoffset:0}}
+@keyframes g6fd{to{opacity:1}}
+@keyframes g6br{to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){html body .hx6 .ln{stroke-dashoffset:0;animation:none!important}html body .hx6 .ar{opacity:1;animation:none!important}html body .hx6 .br{transform:none;animation:none!important}}
+@media(max-width:640px){html body .hx6{padding-top:64px}html body .hx6 .hx-txt{padding:0 20px}html body .hx6 .btn{width:100%;justify-content:center}}
+
+/* ===== «Кому подходит»: строки «ситуация → решение» ===== */
+html body .pains-v2 .row{border-top:1px solid #E8E8ED!important;background:none!important;border-radius:0!important;padding:30px 0!important;gap:56px}
+html body .pains-v2 .pl .row:last-child{border-bottom:1px solid #E8E8ED!important}
+html body .pains-v2 .row .pb{color:#6E6E73!important;font-size:18px!important;font-weight:400!important}
+html body .pains-v2 .row .ps{color:#1D1D1F!important;font-size:23px!important;font-weight:600!important;letter-spacing:-.018em!important}
+
+/* ===== главная, «С чем ко мне приходят»: боли слева, черта, услуга справа ===== */
+html body .flow{gap:0!important}
+html body .flow .grp{grid-template-columns:1fr 64px 1.1fr!important;padding:34px 0;border-top:1px solid #E8E8ED!important}
+html body .flow .grp:last-child{border-bottom:1px solid #E8E8ED!important}
+html body .flow .fp{grid-auto-rows:auto!important;gap:10px!important}
+html body .flow .fp p{background:none!important;padding:0!important;border-radius:0!important;font-size:17px!important;color:#6E6E73!important}
+html body .flow .fc{align-self:center!important;height:2px!important;background:#B9AEFF!important;margin:0 14px;border-radius:2px!important}
+html body .flow .fc::before,html body .flow .fc::after{display:none!important}
+html body .flow .fs{display:block!important;background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+html body .flow .fs::before{display:none!important}
+html body .flow .fs b{display:block;font-size:30px!important;font-weight:600!important;letter-spacing:-.025em!important;color:#1D1D1F!important;margin:0 0 8px}
+html body .flow .fs p{font-size:19px!important;font-weight:400!important;line-height:1.4!important;letter-spacing:0!important;color:#1D1D1F!important;margin:0 0 10px!important}
+html body .flow .fs i{display:inline-block;font-size:17px!important;color:#6B5BFF!important}
+html body .flow .grp:hover .fs{background:none!important}
+html body .flow .grp:hover .fs b{color:#6B5BFF!important}
+html body .pains-v2 .pcta{background:#F5F5F7!important;border-radius:28px!important;margin-top:40px;box-shadow:none!important}
+html body .pains-v2 .pcta:hover{background:#EEEEF2!important}
+html body .pains-v2 .pcta .pb{color:#6E6E73!important;font-size:15px!important}
+html body .pains-v2 .pcta .ps{color:#424245!important;font-size:17px!important}
+html body .pains-v2 .pcta .ps b{display:block!important;color:#1D1D1F!important;font-size:26px!important;font-weight:600!important;letter-spacing:-.02em;margin:4px 0 4px!important}
+html body .pains-v2 .pcta .pbtn{background:#6B5BFF!important;color:#fff!important;border-radius:999px!important;padding:15px 26px!important;font-weight:500}
+@media(max-width:900px){html body .flow .grp{grid-template-columns:1fr!important;gap:16px}html body .flow .fc{width:48px;margin:0}html body .flow .fs b{font-size:24px!important}}
+
+/* ===== услуги на главной и «Как устроена работа» ===== */
+html body .svc-v2 .kv2{background:#F5F5F7!important;border-radius:28px!important}
+html body .svc-v2 .kv-disc{background:#fff!important;color:#4B3CE0!important}
+html body .svc-v2 .kv-path::before{background:#D2D2D7!important}
+html body .svc-v2 .sv article{background:#F5F5F7!important;border:0!important;border-radius:28px!important;box-shadow:none!important}
+html body .svc-v2 .sv h3{font-size:34px!important;font-weight:600!important}
+html body .svc-v2 .gain{color:#1D1D1F}
+html body .svc-v2 .sv-d p{color:#424245}
+
+/* ===== страницы услуг ===== */
+html body .vd-inc .il>div{border-top:1px solid #E8E8ED!important}
+html body .vd-inc h3{font-weight:600!important}
+html body .vd-inc .il p{color:#424245!important}
+html body .vd-note{background:#F5F5F7!important;border:0!important;border-radius:28px!important;color:#424245!important}
+html body .vd-note b{color:#1D1D1F!important;font-weight:600!important}
+html body .vd-price .pg{background:#F5F5F7!important;border-radius:28px!important}
+
+/* ===== вопросы ===== */
+html body section.faq details{border-top:1px solid #E8E8ED!important}
+html body section.faq details:last-child{border-bottom:1px solid #E8E8ED!important}
+html body section.faq summary{font-weight:600!important;font-size:20px!important;letter-spacing:-.015em;color:#1D1D1F}
+html body section.faq p{color:#6E6E73!important}
+
+/* ===== подвал ===== */
+html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!important}
+
+/* ===== первый экран «Обо мне», блога и статей: белый, крупный плотный заголовок ===== */
+html body .hero{background:#fff!important}
+html body .hero canvas{display:none!important}
+html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
+html body .hero p{color:#6E6E73}
+
+/* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
+html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}
+html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):hover{transform:none!important;box-shadow:none!important}
+html body main .pipe .key,html body main section:has(+ #ekonomiya) .cards>div:last-child:not(#_){border-radius:28px!important;box-shadow:none!important;background:#6B5BFF!important}
+html body main .fix .bad{font-weight:400!important;color:#6E6E73!important}
+html body main .fix .bad::before{display:none!important}
+html body main .fix .good{color:#1D1D1F!important;font-size:18px!important;font-weight:500!important}
+html body main .fix .good b{color:#6B5BFF!important;font-weight:500!important}
+html body main .price .card .sum{font-weight:600!important;letter-spacing:-.03em!important}
+html body .hero.me h1:not(#_){font-size:clamp(40px,5vw,68px)!important}
+html body #korotko .w{background:#F5F5F7!important;border-radius:28px!important}
+
+/* ===== блог: карточки статей светло-серые, метка «Кейс/Статья» мелким сиреневым текстом ===== */
+html body main .hero + section{padding-top:24px}
+html body main .posts .post{background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important;padding:36px 36px 32px!important;transition:background .2s}
+html body main .posts .post:hover{background:#EEEEF2!important;transform:none!important}
+html body main .posts .ptag{background:none!important;padding:0!important;border:0!important;color:#6B5BFF!important;font-size:12px!important;font-weight:600!important;letter-spacing:.06em!important;text-transform:uppercase}
+html body main .posts .post h3:not(#_){font-size:clamp(21px,1.9vw,26px)!important;line-height:1.2!important;color:#1D1D1F!important}
+html body main .posts .post p{color:#6E6E73!important}
+html body main .posts .pmeta{color:#86868B!important}
+html body main .posts .pmeta b{color:#6B5BFF!important;font-weight:500!important}
+
+/* ===== «Обо мне»: разделы чередуются белым и светло-серым ===== */
+html body main section.prose:nth-of-type(even){background:#F5F5F7!important}
+</style>
 </body>
 </html>
