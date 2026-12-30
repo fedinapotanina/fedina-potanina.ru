@@ -929,12 +929,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <h2>Что изменится с моим приходом</h2>
     <div class="bs-stage">
     <div class="bs-board">
-      <div class="bs-c" style="--dx:58%;--dy:34%;--r:-7deg"><i>Отчеты</i><p class="p">Сотрудники вручную собирают и сверяют цифры</p><span class="ln"></span><div class="sw"><div><p class="s">Агент собирает цифры из разных сервисов, сверяет их и готовит отчет</p></div></div></div>
-      <div class="bs-c" style="--dx:4%;--dy:46%;--r:5deg"><i>Сайт и поиск</i><p class="p">Проверки сайта каждый раз отнимают время</p><span class="ln"></span><div class="sw"><div><p class="s">Агент регулярно проверяет сайт и находит ошибки, из-за которых Яндекс и Google хуже его показывают</p></div></div></div>
-      <div class="bs-c" style="--dx:-56%;--dy:30%;--r:-4deg"><i>Реклама</i><p class="p">Объявления и расходы приходится проверять вручную</p><span class="ln"></span><div class="sw"><div><p class="s">Агент каждый день проверяет объявления и расходы и сразу сообщает, что поправить</p></div></div></div>
-      <div class="bs-c" style="--dx:52%;--dy:-36%;--r:6deg"><i>Рассылки</i><p class="p">Подготовка писем отнимает время у команды</p><span class="ln"></span><div class="sw"><div><p class="s">Агент готовит письмо по заданию, а перед отправкой проверяет ссылки и факты</p></div></div></div>
-      <div class="bs-c" style="--dx:-6%;--dy:-44%;--r:-5deg"><i>Новые страницы</i><p class="p">Новые страницы долго не появляются в поиске</p><span class="ln"></span><div class="sw"><div><p class="s">Агент сообщает о них Яндексу и Google и проверяет, появились ли они в поиске</p></div></div></div>
-      <div class="bs-c" style="--dx:-60%;--dy:-30%;--r:4deg"><i>Посты</i><p class="p">Каждый пост пишут и публикуют вручную</p><span class="ln"></span><div class="sw"><div><p class="s">Агент готовит посты, а после вашего одобрения публикует их в Telegram по расписанию</p></div></div></div>
+      <div class="bs-c" style="--dx:58%;--dy:34%;--r:-7deg"><i>Отчеты</i><p class="p">Сотрудники вручную собирают и сверяют цифры</p><span class="ln"></span><div class="sw"><div><p class="s">Отчет с проверенными цифрами готов, а сотрудники заняты своей работой</p></div></div></div>
+      <div class="bs-c" style="--dx:4%;--dy:46%;--r:5deg"><i>Сайт и поиск</i><p class="p">Проверки сайта каждый раз отнимают время</p><span class="ln"></span><div class="sw"><div><p class="s">Об ошибках, которые мешают сайту в поиске, вы узнаете без ручных проверок</p></div></div></div>
+      <div class="bs-c" style="--dx:-56%;--dy:30%;--r:-4deg"><i>Реклама</i><p class="p">Объявления и расходы приходится проверять вручную</p><span class="ln"></span><div class="sw"><div><p class="s">Каждый день вы знаете, что поправить в рекламе, без ручных проверок</p></div></div></div>
+      <div class="bs-c" style="--dx:52%;--dy:-36%;--r:6deg"><i>Рассылки</i><p class="p">Подготовка писем отнимает время у команды</p><span class="ln"></span><div class="sw"><div><p class="s">Команда только дает задание и получает готовое проверенное письмо</p></div></div></div>
+      <div class="bs-c" style="--dx:-6%;--dy:-44%;--r:-5deg"><i>Новые страницы</i><p class="p">Новые страницы долго не появляются в поиске</p><span class="ln"></span><div class="sw"><div><p class="s">Новые страницы быстрее появляются в Яндексе и Google</p></div></div></div>
+      <div class="bs-c" style="--dx:-60%;--dy:-30%;--r:4deg"><i>Посты</i><p class="p">Каждый пост пишут и публикуют вручную</p><span class="ln"></span><div class="sw"><div><p class="s">Посты в Telegram выходят по расписанию, а вам остается только их одобрить</p></div></div></div>
     </div></div>
   </div>
 </section>
@@ -1119,6 +1119,10 @@ html body header.site .menu{font-size:14px}
 
 /* секции */
 html body main section{padding-top:104px;padding-bottom:104px}
+/* статьи блога: текст идет сплошным чтением, разделы ближе друг к другу */
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:40px;padding-bottom:40px}
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final) h2:not(#_){margin-bottom:20px}
+@media (max-width:760px){html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:28px;padding-bottom:28px}}
 html body main section.final{background:#F5F5F7!important}
 html body main section.final .form{background:#fff!important;border-radius:28px!important}
 html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
@@ -1213,7 +1217,7 @@ html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!imp
 html body .hero{background:#fff!important}
 html body .hero canvas{display:none!important}
 html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
-html body .hero p{color:#6E6E73}
+html body .hero p{color:#6E6E73;max-width:780px}
 
 /* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
 html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}

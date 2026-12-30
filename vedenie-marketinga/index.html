@@ -948,12 +948,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <h2>Что изменится с моим приходом</h2>
     <div class="bs-stage">
     <div class="bs-board">
-      <div class="bs-c" style="--dx:58%;--dy:34%;--r:-7deg"><i>Реклама</i><p class="p">Деньги на рекламу уходят непонятно куда</p><span class="ln"></span><div class="sw"><div><p class="s">Веду рекламу и каждую неделю убираю то, что тратит деньги впустую</p></div></div></div>
-      <div class="bs-c" style="--dx:4%;--dy:46%;--r:5deg"><i>Сайт</i><p class="p">Люди заходят на сайт, а заявок мало</p><span class="ln"></span><div class="sw"><div><p class="s">Правлю страницы, с которых люди уходят без заявки</p></div></div></div>
-      <div class="bs-c" style="--dx:-56%;--dy:30%;--r:-4deg"><i>Рассылки</i><p class="p">Покупатели берут один раз и пропадают</p><span class="ln"></span><div class="sw"><div><p class="s">Пишу письма тем, кто купил один раз или давно не возвращался</p></div></div></div>
-      <div class="bs-c" style="--dx:52%;--dy:-36%;--r:6deg"><i>Акции</i><p class="p">Акция принесла заказы, а прибыли нет</p><span class="ln"></span><div class="sw"><div><p class="s">Заранее считаю, окупится ли акция, и убыточную не запускаю</p></div></div></div>
-      <div class="bs-c" style="--dx:-6%;--dy:-44%;--r:-5deg"><i>Аналитика</i><p class="p">Не знаете, откуда приходят покупатели</p><span class="ln"></span><div class="sw"><div><p class="s">Показываю, сколько стоит каждый покупатель и откуда он пришел</p></div></div></div>
-      <div class="bs-c" style="--dx:-60%;--dy:-30%;--r:4deg"><i>Отчеты</i><p class="p">Отчеты приходят, но ничего не меняется</p><span class="ln"></span><div class="sw"><div><p class="s">Раз в неделю присылаю отчет и решаю, что делать дальше</p></div></div></div>
+      <div class="bs-c" style="--dx:58%;--dy:34%;--r:-7deg"><i>Реклама</i><p class="p">Деньги на рекламу уходят непонятно куда</p><span class="ln"></span><div class="sw"><div><p class="s">Деньги не уходят на рекламу, которая ничего не приносит</p></div></div></div>
+      <div class="bs-c" style="--dx:4%;--dy:46%;--r:5deg"><i>Сайт</i><p class="p">Люди заходят на сайт, а заявок мало</p><span class="ln"></span><div class="sw"><div><p class="s">Люди оставляют заявки там, где раньше уходили</p></div></div></div>
+      <div class="bs-c" style="--dx:-56%;--dy:30%;--r:-4deg"><i>Рассылки</i><p class="p">Покупатели берут один раз и пропадают</p><span class="ln"></span><div class="sw"><div><p class="s">Покупатели возвращаются после первой покупки</p></div></div></div>
+      <div class="bs-c" style="--dx:52%;--dy:-36%;--r:6deg"><i>Акции</i><p class="p">Акция принесла заказы, а прибыли нет</p><span class="ln"></span><div class="sw"><div><p class="s">Вы проводите только акции, которые окупаются</p></div></div></div>
+      <div class="bs-c" style="--dx:-6%;--dy:-44%;--r:-5deg"><i>Аналитика</i><p class="p">Не знаете, откуда приходят покупатели</p><span class="ln"></span><div class="sw"><div><p class="s">Вы знаете, откуда пришел каждый покупатель и во сколько он обошелся</p></div></div></div>
+      <div class="bs-c" style="--dx:-60%;--dy:-30%;--r:4deg"><i>Отчеты</i><p class="p">Отчеты приходят, но ничего не меняется</p><span class="ln"></span><div class="sw"><div><p class="s">После каждого отчета меняется то, что не работает</p></div></div></div>
     </div></div>
   </div>
 </section>
@@ -1138,6 +1138,10 @@ html body header.site .menu{font-size:14px}
 
 /* секции */
 html body main section{padding-top:104px;padding-bottom:104px}
+/* статьи блога: текст идет сплошным чтением, разделы ближе друг к другу */
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:40px;padding-bottom:40px}
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final) h2:not(#_){margin-bottom:20px}
+@media (max-width:760px){html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:28px;padding-bottom:28px}}
 html body main section.final{background:#F5F5F7!important}
 html body main section.final .form{background:#fff!important;border-radius:28px!important}
 html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
@@ -1232,7 +1236,7 @@ html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!imp
 html body .hero{background:#fff!important}
 html body .hero canvas{display:none!important}
 html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
-html body .hero p{color:#6E6E73}
+html body .hero p{color:#6E6E73;max-width:780px}
 
 /* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
 html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}

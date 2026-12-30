@@ -1054,12 +1054,12 @@ section.final .form button.btn{min-height:65px;min-width:320px;font-size:18px!im
     <h2>Что изменится с моим приходом</h2>
     <div class="bs-stage">
     <div class="bs-board">
-      <div class="bs-c" style="--dx:58%;--dy:34%;--r:-7deg"><i>Реклама</i><p class="p">Деньги на рекламу уходят непонятно куда</p><span class="ln"></span><div class="sw"><div><p class="s">Отключаю лишнюю рекламу и переношу бюджет туда, откуда приходят клиенты</p></div></div></div>
-      <div class="bs-c" style="--dx:4%;--dy:46%;--r:5deg"><i>Сайт</i><p class="p">На сайт заходят, но заявок почти нет</p><span class="ln"></span><div class="sw"><div><p class="s">Нахожу страницы, с которых люди уходят, и переделываю их</p></div></div></div>
-      <div class="bs-c" style="--dx:-56%;--dy:30%;--r:-4deg"><i>Повторные покупки</i><p class="p">Клиенты покупают один раз и не возвращаются</p><span class="ln"></span><div class="sw"><div><p class="s">Настраиваю рассылки, чтобы клиенты возвращались за новыми покупками</p></div></div></div>
-      <div class="bs-c" style="--dx:52%;--dy:-36%;--r:6deg"><i>Акции</i><p class="p">Акция принесла заказы, а прибыли нет</p><span class="ln"></span><div class="sw"><div><p class="s">Заранее считаю, окупится ли акция, и убыточную не запускаю</p></div></div></div>
-      <div class="bs-c" style="--dx:-6%;--dy:-44%;--r:-5deg"><i>Команда</i><p class="p">Свой маркетолог есть, а отдачи не видно</p><span class="ln"></span><div class="sw"><div><p class="s">Проверяю работу каждого и ставлю задачи под общую цель</p></div></div></div>
-      <div class="bs-c" style="--dx:-60%;--dy:-30%;--r:4deg"><i>Рутина</i><p class="p">Отчеты и проверки отнимают оплаченное время сотрудников</p><span class="ln"></span><div class="sw"><div><p class="s">Передаю рутину ИИ‑агентам: они делают ее не хуже людей и намного дешевле</p></div></div></div>
+      <div class="bs-c" style="--dx:58%;--dy:34%;--r:-7deg"><i>Реклама</i><p class="p">Деньги на рекламу уходят непонятно куда</p><span class="ln"></span><div class="sw"><div><p class="s">Деньги идут только на рекламу, которая приводит клиентов</p></div></div></div>
+      <div class="bs-c" style="--dx:4%;--dy:46%;--r:5deg"><i>Сайт</i><p class="p">На сайт заходят, но заявок почти нет</p><span class="ln"></span><div class="sw"><div><p class="s">Страницы, с которых люди уходили, приносят заявки</p></div></div></div>
+      <div class="bs-c" style="--dx:-56%;--dy:30%;--r:-4deg"><i>Повторные покупки</i><p class="p">Клиенты покупают один раз и не возвращаются</p><span class="ln"></span><div class="sw"><div><p class="s">Клиенты возвращаются за новыми покупками</p></div></div></div>
+      <div class="bs-c" style="--dx:52%;--dy:-36%;--r:6deg"><i>Акции</i><p class="p">Акция принесла заказы, а прибыли нет</p><span class="ln"></span><div class="sw"><div><p class="s">Вы проводите только акции, которые окупаются</p></div></div></div>
+      <div class="bs-c" style="--dx:-6%;--dy:-44%;--r:-5deg"><i>Команда</i><p class="p">Свой маркетолог есть, а отдачи не видно</p><span class="ln"></span><div class="sw"><div><p class="s">Команда работает на цель бизнеса, и видна отдача каждого</p></div></div></div>
+      <div class="bs-c" style="--dx:-60%;--dy:-30%;--r:4deg"><i>Рутина</i><p class="p">Отчеты и проверки отнимают оплаченное время сотрудников</p><span class="ln"></span><div class="sw"><div><p class="s">Отчеты и проверки больше не отнимают время сотрудников и стоят намного дешевле</p></div></div></div>
     </div></div>
   </div>
 </section>
@@ -1299,6 +1299,10 @@ html body header.site .menu{font-size:14px}
 
 /* секции */
 html body main section{padding-top:104px;padding-bottom:104px}
+/* статьи блога: текст идет сплошным чтением, разделы ближе друг к другу */
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:40px;padding-bottom:40px}
+html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final) h2:not(#_){margin-bottom:20px}
+@media (max-width:760px){html body main:has(.hero .chip a[href$="blog/"]) > section:not(.final):not(#korotko){padding-top:28px;padding-bottom:28px}}
 html body main section.final{background:#F5F5F7!important}
 html body main section.final .form{background:#fff!important;border-radius:28px!important}
 html body main section.final .form input:not([type=checkbox]):not([type=radio]),html body main section.final .form select,html body main section.final .form textarea{border:1px solid #D2D2D7!important;background:#fff!important}
@@ -1393,7 +1397,7 @@ html body footer.site{border-top:1px solid #E8E8ED!important;background:#fff!imp
 html body .hero{background:#fff!important}
 html body .hero canvas{display:none!important}
 html body .hero h1:not(#_){font-weight:600!important;letter-spacing:-.045em!important;line-height:1.04!important;color:#1D1D1F;text-wrap:balance}
-html body .hero p{color:#6E6E73}
+html body .hero p{color:#6E6E73;max-width:780px}
 
 /* ===== карточки старых страниц (аудит, обо мне, статьи): светло-серые, без рамок и теней, скругление 28 ===== */
 html body main :is(.fixes>div,.price .card,.pipe .ph,.route .r,.svc article,.konsult,.cards>div,.pgroups>div,.case-num):not(.key){background:#F5F5F7!important;border:0!important;box-shadow:none!important;border-radius:28px!important}
